@@ -1,0 +1,1517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 17 · Aggregate Demand · AP Macroeconomics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/course.css">
+<style>.page .bar{position:static;background:none;backdrop-filter:none}.page .bar-in{max-width:none;padding-inline:0}.page .wrap{max-width:none;padding-inline:0;padding-block:0 24px}.page .masthead{padding-block:10px 24px}</style></head>
+<body>
+<main class="page">
+<style>
+
+
+:root{
+  --paper:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef1f6;
+  --ink:#15181f;
+  --ink-2:#4d5566;
+  --ink-3:#737c8e;
+  --rule:#d6dae2;
+  --rule-strong:#b3bac7;
+  --accent:#1d4e89;
+  --accent-soft:#e6edf7;
+  --down:#a3372a;
+  --down-soft:#fbeeeb;
+  --up:#1a6b55;
+  --up-soft:#e6f2ee;
+  --flag:#7a5310;
+  --flag-soft:#f8f0e0;
+  --shadow:0 1px 2px rgba(21,24,31,.06), 0 8px 24px rgba(21,24,31,.05);
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1218;
+    --surface:#171b23;
+    --surface-2:#1e232d;
+    --ink:#e8ebf1;
+    --ink-2:#a3adc0;
+    --ink-3:#7e8799;
+    --rule:#2c323d;
+    --rule-strong:#3c4351;
+    --accent:#7dabe2;
+    --accent-soft:#1a2634;
+    --down:#e5907f;
+    --down-soft:#2a1d1a;
+    --up:#6cc4a7;
+    --up-soft:#16291f;
+    --flag:#d8b169;
+    --flag-soft:#2a2418;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1218;
+  --surface:#171b23;
+  --surface-2:#1e232d;
+  --ink:#e8ebf1;
+  --ink-2:#a3adc0;
+  --ink-3:#7e8799;
+  --rule:#2c323d;
+  --rule-strong:#3c4351;
+  --accent:#7dabe2;
+  --accent-soft:#1a2634;
+  --down:#e5907f;
+  --down-soft:#2a1d1a;
+  --up:#6cc4a7;
+  --up-soft:#16291f;
+  --flag:#d8b169;
+  --flag-soft:#2a2418;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.65;
+  margin:0;
+}
+.wrap{max-width:820px;margin:0 auto;padding-inline:18px;padding-block:0 72px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:40;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.bar-in{
+  max-width:820px;margin:0 auto;padding-inline:18px;
+  display:flex;align-items:center;gap:14px;min-height:50px;flex-wrap:wrap;
+}
+.bar-title{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.progress{flex:1 1 140px;min-width:120px;display:flex;align-items:center;gap:9px}
+.progress-track{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.progress-num{font-family:var(--mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar button{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:5px 10px;border-radius:4px;cursor:pointer;
+}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- masthead ---------- */
+.masthead{padding-block:40px 28px;border-bottom:2px solid var(--ink)}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 12px;
+}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(30px,6.4vw,44px);
+  line-height:1.1;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em;
+}
+.standfirst{font-size:17.5px;color:var(--ink-2);margin:0;max-width:62ch}
+.source-line{
+  font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:18px;
+  display:flex;gap:6px 18px;flex-wrap:wrap;
+}
+
+h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(21px,3.8vw,26px);
+  line-height:1.25;margin:0 0 10px;text-wrap:balance;
+}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:26px 0 8px;letter-spacing:.01em}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.section{padding-block:34px 4px}
+
+.kicker{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 8px;
+}
+
+/* ---------- entries ---------- */
+.entry{padding-block:34px 10px;border-top:1px solid var(--rule)}
+.entry-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.entry-num{
+  font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.entry h2{margin:0;flex:1 1 auto;min-width:0}
+.mark{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;white-space:nowrap;
+}
+.mark.exam{background:var(--accent-soft);color:var(--accent)}
+.mark.bg{background:var(--surface-2);color:var(--ink-3)}
+.defn{
+  background:var(--surface);border-left:3px solid var(--accent);
+  padding:14px 16px;border-radius:0 5px 5px 0;margin:14px 0 16px;box-shadow:var(--shadow);
+}
+.defn p{margin:0}
+.defn .lbl{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.reading{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:-6px 0 16px}
+
+.watch{
+  background:var(--down-soft);border:1px solid color-mix(in srgb, var(--down) 28%, transparent);
+  border-radius:5px;padding:13px 16px;margin:18px 0;
+}
+.watch p{margin:0;font-size:15.3px}
+.watch b{color:var(--down)}
+
+.notinbook{
+  background:var(--flag-soft);border:1px dashed color-mix(in srgb, var(--flag) 48%, transparent);
+  border-radius:5px;padding:13px 16px;margin:16px 0;
+}
+.notinbook p{margin:0;font-size:15.3px}
+.notinbook b{color:var(--flag)}
+
+.examples{margin:18px 0;display:flex;flex-direction:column;gap:12px}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.ex-n{
+  font-family:var(--mono);font-size:11px;font-weight:600;color:var(--ink-3);
+  border:1px solid var(--rule-strong);border-radius:3px;padding:1px 6px;margin-top:3px;white-space:nowrap;
+}
+.ex p{margin:0;font-size:15.3px}
+.ex .who{font-weight:600;color:var(--ink)}
+
+.connects{font-size:15.3px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:12px;margin-top:6px}
+.connects b{color:var(--ink)}
+
+/* ---------- check yourself ---------- */
+.check{margin:20px 0 6px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.check > .lbl{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);display:block;margin-bottom:10px;
+}
+.q{margin-bottom:12px}
+.q:last-child{margin-bottom:0}
+.q > p{margin:0 0 7px;font-size:15.3px}
+.q .qn{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:13.5px;margin-right:4px}
+details.reveal{border-top:1px dashed var(--rule)}
+details.reveal > summary{
+  list-style:none;cursor:pointer;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:7px 0 0;
+}
+details.reveal > summary::-webkit-details-marker{display:none}
+details.reveal > summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.reveal[open] > summary::before{content:"▾ "}
+details.reveal > summary:hover{text-decoration:underline}
+details.reveal .ans{font-size:15.3px;color:var(--ink-2);padding:6px 0 4px}
+details.reveal .ans p{margin:0 0 8px}
+details.reveal .ans p:last-child{margin:0}
+
+.got{
+  display:flex;align-items:center;gap:8px;margin-top:16px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+  cursor:pointer;user-select:none;
+}
+.got input{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:18px 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);background:var(--surface-2);font-weight:600;
+}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.tight td,.tight th{padding:8px 12px;font-size:14.5px}
+
+/* ---------- widgets ---------- */
+.widget{
+  background:var(--surface);border:1px solid var(--rule-strong);border-radius:8px;
+  padding:18px;margin:26px 0;box-shadow:var(--shadow);
+}
+.widget-title{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 4px;
+}
+.widget h3{margin-top:0}
+.widget-note{font-size:14.5px;color:var(--ink-2);margin:12px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1218}
+
+.cyclefig{width:100%;height:auto;display:block;overflow:visible}
+.figcap{font-size:14.5px;color:var(--ink-2);margin:10px 0 0;min-height:3em}
+.figcap b{color:var(--ink)}
+
+.svg-dim{opacity:.22;transition:opacity .2s}
+.svg-lit{opacity:1;transition:opacity .2s}
+
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:14px 0}
+.field label{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.field input[type=number]{
+  width:100%;font-family:var(--mono);font-size:16px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:5px;background:var(--paper);color:var(--ink);
+}
+.field input[type=range]{width:100%;accent-color:var(--accent)}
+.field input:focus-visible,.chip:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}
+.ro{background:var(--surface-2);padding:12px 14px}
+.ro .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:3px}
+.ro .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ro .v.hl{color:var(--accent)}
+
+/* ---------- quiz ---------- */
+.mcq{border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}
+.mcq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.mcq .stem{font-size:15.6px;margin:0 0 12px}
+.mcq .stem .qn{font-family:var(--mono);font-weight:600;color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  font-family:var(--sans);font-size:15.2px;line-height:1.5;color:var(--ink);
+  background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 13px;cursor:pointer;transition:border-color .15s,background .15s;
+}
+.opt:hover{border-color:var(--accent)}
+.opt .ltr{font-family:var(--mono);font-weight:600;color:var(--ink-3);flex:0 0 auto}
+.opt .why{display:block;font-size:14.3px;color:var(--ink-2);margin-top:6px}
+.opt[data-state="right"]{border-color:var(--up);background:var(--up-soft)}
+.opt[data-state="right"] .ltr{color:var(--up)}
+.opt[data-state="wrong"]{border-color:var(--down);background:var(--down-soft)}
+.opt[data-state="wrong"] .ltr{color:var(--down)}
+.opt[disabled]{cursor:default}
+.score{
+  font-family:var(--mono);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--rule-strong);border-radius:6px;padding:11px 14px;margin-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;
+}
+.score b{color:var(--ink);font-size:15px}
+
+.frq{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:15px 17px;margin:16px 0}
+.frq .stem{margin:0 0 6px;font-size:15.6px}
+.frq .pts{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rubric{margin:8px 0 0;padding:0;list-style:none}
+.rubric li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:7px 0;border-top:1px dotted var(--rule);font-size:15.2px}
+.rubric li .pt{font-family:var(--mono);font-size:11.5px;color:var(--up);white-space:nowrap;padding-top:3px}
+
+.closing{background:var(--accent-soft);border-radius:8px;padding:20px 22px;margin-top:28px}
+.closing h2{margin-top:0}
+.closing ol{margin:0;padding-left:20px}
+.closing li{margin-bottom:10px;font-size:15.5px}
+.closing li:last-child{margin-bottom:0}
+
+.toc{columns:2 220px;column-gap:26px;margin:16px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc .n{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.toc .m{font-size:11px;color:var(--ink-3);margin-left:5px}
+
+.footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media print{
+  .bar,.got,.chips{display:none}
+  body{background:#fff}
+  details.reveal > *{display:block!important}
+  .entry{break-inside:avoid-page}
+}
+@media (max-width:520px){
+  .toc{columns:1}
+  .ro .v{font-size:19px}
+}
+
+/* ---------- Module 3 supplement ---------- */
+.mark.flag{background:var(--flag-soft);color:var(--flag)}
+.ppc-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.ppc-wrap{grid-template-columns:1fr 210px}}
+.ppc-svg{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px;cursor:crosshair;touch-action:none}
+.ppc-side{display:flex;flex-direction:column;gap:10px}
+.status{font-family:var(--mono);font-size:12.5px;padding:9px 11px;border-radius:5px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);line-height:1.45}
+.status[data-s="on"]{border-color:color-mix(in srgb,var(--up) 45%,transparent);background:var(--up-soft);color:var(--up)}
+.status[data-s="in"]{border-color:var(--rule-strong);color:var(--ink-2)}
+.status[data-s="out"]{border-color:color-mix(in srgb,var(--down) 45%,transparent);background:var(--down-soft);color:var(--down)}
+.ppc-legend{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.6}
+.ppc-legend b{color:var(--ink-2);font-weight:600}
+.chips.tight{gap:6px}
+.tbl{overflow-x:auto;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0}
+.sumtable th,.sumtable td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+.sumtable th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.sumtable td.mk{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--accent)}
+.sumtable td.mk.bgm{color:var(--ink-3)}
+.sumtable td.mk.flagm{color:var(--flag)}
+.final{background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.final ol{margin:0;padding-left:20px}
+.final li{margin:0 0 9px}
+.final li:last-child{margin-bottom:0}
+
+/* ---------- PPC explorer svg ---------- */
+.ppc-svg .ax{stroke:var(--ink);stroke-width:1.6}
+.ppc-svg .tick{stroke:var(--ink-3);stroke-width:1.1}
+.ppc-svg .tl{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ppc-svg .al{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.ppc-svg .curve{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.ppc-svg .ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.8;stroke-dasharray:6 5}
+.ppc-svg .cl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.ppc-svg .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.ppc-svg .pt{stroke:var(--surface);stroke-width:2}
+.ppc-svg .pt-on{fill:var(--up)}
+.ppc-svg .pt-in{fill:var(--ink-3)}
+.ppc-svg .pt-out{fill:var(--down)}
+
+
+/* ---------- Module 4 supplement ---------- */
+.two-panel{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (min-width:640px){.ca-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ca-grid .field{display:flex;flex-direction:column;gap:5px}
+.ca-grid .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.ca-grid .field b{color:var(--ink-2);font-weight:600;text-transform:none;letter-spacing:0}
+.ca-grid input{font-family:var(--mono);font-size:15px;padding:7px 9px;width:100%;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.ca-grid input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.catab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px}
+.catab th,.catab td{border-bottom:1px solid var(--rule);padding:7px 9px;text-align:left}
+.catab th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600}
+.catab td.v{font-family:var(--mono);color:var(--ink)}
+.catab td.win{font-family:var(--mono);color:var(--up);font-weight:600}
+.dealrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 12px}
+.dealrow .field{display:flex;flex-direction:column;gap:5px;min-width:190px;flex:1}
+.dealrow .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.dealrow input{font-family:var(--mono);font-size:16px;padding:8px 10px;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.line-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.line-svg g[hidden]{display:none}
+.line-svg .band{fill:var(--up-soft);stroke:none}
+.line-svg .axl{stroke:var(--ink);stroke-width:1.6}
+.line-svg .tk{stroke:var(--ink-3);stroke-width:1.1}
+.line-svg .tlb{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.line-svg .edge{stroke:var(--up);stroke-width:2}
+.line-svg .edgel{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--up)}
+.line-svg .prop{stroke:var(--accent);stroke-width:2.4}
+.line-svg .propbad{stroke:var(--down);stroke-width:2.4}
+.line-svg .propl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.line-svg .propl.bad{fill:var(--down)}
+.two-panel .ax{stroke:var(--ink);stroke-width:1.6}
+.two-panel .tick{stroke:var(--ink-3);stroke-width:1.1}
+.two-panel .tl{font-family:var(--mono);font-size:10.5px;fill:var(--ink-3)}
+.two-panel .al{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink-2)}
+.two-panel .ph{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.two-panel .curve{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}
+.two-panel .slope{font-family:var(--mono);font-size:11px;fill:var(--accent)}
+.two-panel .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.two-panel .pt{stroke:var(--surface);stroke-width:2}
+.two-panel .pt-on{fill:var(--ink-2)}
+.two-panel .pt-out{fill:var(--up)}
+.two-panel .ptl{font-family:var(--mono);font-size:11px;fill:var(--ink-2)}
+.two-panel .ptl.good{fill:var(--up);font-weight:600}
+
+</style>
+<style>
+/* Module 5 additions: the movement-or-shift sorter */
+.sortrow{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;margin:0 0 10px;
+  background:var(--surface)}
+.sortrow .stem{margin:0 0 10px}
+.sortrow .opts{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.sortrow .opt{flex:1 1 220px;justify-content:center;text-align:center}
+.sortrow .why{display:block;margin:10px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.sortrow[data-done] .opt{cursor:default}
+#sorter-reset{font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer}
+#sorter-reset:hover{border-color:var(--accent);color:var(--accent)}
+</style>
+<style>
+/* Module 17 additions: the aggregate demand diagram, the drill's three answers */
+.ad-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.ad-svg g[hidden]{display:none}
+.ad-svg .ax{stroke:var(--ink);stroke-width:1.5;fill:none}
+.ad-svg .gl{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.ad-svg .curve{stroke:var(--accent);stroke-width:3;fill:none}
+.ad-svg .curve2{stroke:var(--down);stroke-width:3;stroke-dasharray:8 5;fill:none}
+.ad-svg .arr{stroke:var(--flag);stroke-width:2;fill:none}
+.ad-svg .pt{fill:var(--flag);stroke:var(--paper);stroke-width:2}
+.ad-svg .tk{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ad-svg .rl{font-family:var(--sans);font-size:13px;font-weight:600;fill:var(--ink)}
+.ad-svg .cl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink)}
+.ad-svg .ptl{font-family:var(--mono);font-size:11px;font-weight:600;fill:var(--ink)}
+.sortrow .opts .opt{flex:1 1 150px}
+</style>
+<style id="entry-toggle-css">
+/* collapsible term entries: build/collapsible.py */
+:where(button.entry-toggle){padding:0;margin:0}
+button.entry-toggle{font:inherit;color:inherit;background:none;border:0;width:100%;text-align:left;cursor:pointer}
+button.entry-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+button.entry-toggle::after{content:"\25BE";margin-left:auto;align-self:center;font-family:var(--mono);font-size:15px;color:var(--ink-3);padding-left:8px}
+.entry.closed button.entry-toggle::after{content:"\25B8"}
+.entry-sum{margin:2px 0 0;color:var(--ink-2);font-size:.97em}
+.entry-sum .entry-sum-l{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-right:8px}
+.entry-body[hidden],.entry-sum[hidden]{display:none!important}
+.entry.closed{padding-bottom:14px}
+.entry-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 18px}
+.entry-tools button{font:600 13px var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--rule-strong);border-radius:999px;padding:6px 14px;cursor:pointer}
+.entry-tools button:hover{border-color:var(--accent);color:var(--accent)}
+.entry-tools .entry-count{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-left:4px}
+@media print{.entry-body[hidden]{display:block!important}.entry-sum,.entry-tools{display:none!important}button.entry-toggle::after{content:none}}
+</style>
+
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="bar-title">Macro &middot; Module 17</span>
+    <span class="progress">
+      <span class="progress-track"><span class="progress-fill" id="pfill"></span></span>
+      <span class="progress-num" id="pnum">0 / 16</span>
+    </span>
+    <button type="button" id="resetBtn">Reset progress</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+<p class="eyebrow">AP Macroeconomics &middot; Unit 3 &middot; Student guide</p>
+  <h1>Aggregate Demand</h1>
+  <p class="standfirst">Sixteen terms from Module 17 of <i>Krugman&rsquo;s Economics for AP</i>: what the aggregate
+  demand curve shows, the three reasons it slopes down, the difference between moving along it and shifting it,
+  and what shifts it &mdash; including the third slope effect and the foreign shifters your exam asks for, which
+  this module of your textbook leaves out.</p>
+  <div class="source-line">
+    <span>Textbook pages 172&ndash;178</span><span>&middot;</span><span>16 terms</span><span>&middot;</span>
+    <span>Topic 3.1</span><span>&middot;</span><span>3 slope effects, 6 shifters</span>
+  </div>
+<section class="section" id="howto">
+  <h2>How to use this guide</h2>
+  <p>Read Module 17 in your textbook first. Entries 1 to 4 are the curve and how to read it; entries 5 to 7 are
+  why it slopes down; entries 8 to 15 are what shifts it and by how much; entry 16 is background.</p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <tbody>
+        <tr><td><span class="mark exam">&#9733; Exam</span></td><td><b>Exam term.</b> Define it, explain it and draw it. Fifteen of these.</td></tr>
+        <tr><td><span class="mark bg">&#9675; Background</span></td><td><b>Background.</b> Worth knowing, not tested. One of these.</td></tr>
+        <tr><td><span class="mark flag">&#9873; Not in the textbook</span></td><td><b>Learn it from here.</b> Your exam needs it and Module 17 does not have it. Three entries carry this flag.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>Every entry ends with two <b>Check yourself</b> questions. Answer them before opening the
+      answer, then tick <b>Got it</b>.</li>
+    <li>Use the diagram below with entries 1, 4, 8 and 15. Press every button and watch whether the point moves or
+      the curve moves.</li>
+    <li>Do the drill after entry 15, and again at the end.</li>
+  </ul>
+  <div class="flag">
+    <p><b>One question decides most AD answers.</b> Did the <b>price level</b> cause the change in spending? Then
+    the economy moves <b>along</b> the curve. Did something else change spending at every price level? Then the
+    curve <b>shifts</b> &mdash; right for more spending, left for less.</p>
+  </div>
+</section>
+
+<!-- ============ THE AD DIAGRAM ============ -->
+<section class="section" id="diagram">
+  <h2>Along the curve, or a new curve?</h2>
+  <p>Your textbook&rsquo;s aggregate demand curve for 1933, drawn through its two points. The first three buttons
+  change only the price level; the last two change spending for another reason. Watch what moves.</p>
+
+  <div class="widget">
+    <div class="widget-title">Choose a change</div>
+    <div class="chips">
+      <button type="button" class="chip" aria-pressed="false" data-show="base">1933</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="down">Price level falls</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="up">Price level rises</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="right">AD increases</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="left">AD decreases</button>
+    </div>
+<svg id="adfig" class="ad-svg" viewBox="0 0 700 400" role="img" aria-label="The aggregate demand curve, with movements along it and shifts of it">
+<text class="tk" x="80.0" y="356" text-anchor="middle">0</text>
+<text class="tk" x="225.0" y="356" text-anchor="middle">300</text>
+<text class="tk" x="370.0" y="356" text-anchor="middle">600</text>
+<text class="tk" x="515.0" y="356" text-anchor="middle">900</text>
+<text class="tk" x="660.0" y="356" text-anchor="middle">1200</text>
+<text class="tk" x="72" y="344.0" text-anchor="end">0</text>
+<text class="tk" x="72" y="269.0" text-anchor="end">3</text>
+<text class="tk" x="72" y="194.0" text-anchor="end">6</text>
+<text class="tk" x="72" y="119.0" text-anchor="end">9</text>
+<text class="tk" x="72" y="44.0" text-anchor="end">12</text>
+<path class="ax" d="M80 30 V340 H670"></path>
+<text class="rl" x="20" y="22">Price level</text>
+<text class="rl" x="670" y="380" text-anchor="end">Real GDP ($ billions)</text>
+<path class="curve" d="M285.7 52.5 L578.2 240.0"></path>
+<text class="cl" x="584.2" y="244.0">AD1</text>
+<g id="ad-base" hidden>
+<path class="gl" d="M80 142.5 H426.1 V340"></path>
+<circle class="pt" cx="426.1" cy="142.5" r="6"></circle>
+<text class="ptl" x="435.1" y="133.5">(716, 7.9)</text>
+</g>
+<g id="ad-down" hidden>
+<path class="arr" d="M426.1 142.5 L539.2 215.0"></path>
+<path class="gl" d="M80 215.0 H539.2 V340"></path>
+<circle class="pt" cx="539.2" cy="215.0" r="6"></circle>
+<text class="ptl" x="548.2" y="206.0">(950, 5)</text>
+</g>
+<g id="ad-up" hidden>
+<path class="arr" d="M426.1 142.5 L313.0 70.0"></path>
+<path class="gl" d="M80 70.0 H313.0 V340"></path>
+<circle class="pt" cx="313.0" cy="70.0" r="6"></circle>
+<text class="ptl" x="322.0" y="61.0">(482, 10.8)</text>
+</g>
+<g id="ad-right" hidden>
+<path class="curve2" d="M358.2 52.5 L650.7 240.0"></path>
+<text class="cl" x="656.7" y="244.0">AD2</text>
+<path class="arr" d="M426.1 120.5 H498.6"></path>
+<path class="gl" d="M80 142.5 H498.6 V340"></path>
+<circle class="pt" cx="498.6" cy="142.5" r="6"></circle>
+<text class="ptl" x="507.6" y="133.5">(866, 7.9)</text>
+</g>
+<g id="ad-left" hidden>
+<path class="curve2" d="M237.3 52.5 L529.8 240.0"></path>
+<text class="cl" x="535.8" y="244.0">AD3</text>
+<path class="arr" d="M426.1 120.5 H377.7"></path>
+<path class="gl" d="M80 142.5 H377.7 V340"></path>
+<circle class="pt" cx="377.7" cy="142.5" r="6"></circle>
+<text class="ptl" x="386.7" y="133.5">(616, 7.9)</text>
+</g>
+</svg>
+    <div class="readouts">
+      <div class="ro"><span class="k">Price level</span><span class="v" id="ro0">&ndash;</span></div>
+      <div class="ro"><span class="k">Real GDP demanded</span><span class="v" id="ro1">&ndash;</span></div>
+      <div class="ro"><span class="k">Change from 1933</span><span class="v" id="ro2">&ndash;</span></div>
+      <div class="ro"><span class="k">What happened</span><span class="v hl" id="ro3">&ndash;</span></div>
+    </div>
+    <p class="figcap" id="pcap"></p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>The 16 terms</h2>
+</section>
+<div class="entry-tools" id="entryTools"><button type="button" id="expandAll">Expand all</button><button type="button" id="collapseAll">Collapse all</button><span class="entry-count" id="entryCount"></span></div>
+
+<article class="entry" id="e1">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e1-body"><span class="entry-num">01</span><h2>The aggregate demand curve</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A curve showing the relationship between the price level and the quantity of real GDP demanded by households, firms, the government and the rest of the world.</p>
+  <div class="entry-body" id="e1-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A curve showing the relationship between the <b>price level</b> and the <b>quantity of real GDP demanded</b> by households, firms, the government and the rest of the world.</p></div>
+  <p class="reading">Textbook page 172, margin and Figure 17.1.</p>
+
+  <p>The vertical axis is the price level &mdash; the average of all prices, measured by a price index such as the GDP deflator. The horizontal axis is real GDP, the economy&rsquo;s total output.</p>
+
+  <p>The curve slopes down: a lower price level, other things equal, means more real GDP is demanded. Entries 5 to 7 explain why.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Label the axes <b>Price level</b> and <b>Real GDP</b> &mdash; never &ldquo;Price&rdquo; and &ldquo;Quantity&rdquo;. Those belong to the demand curve for one good.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 17.1, 1933.</span> At a price level of 7.9, $716 billion of real GDP was demanded. At 5.0, $950 billion would have been.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> From 7.9 to 5.0 the price level falls 2.9 points and real GDP demanded rises by <b>$234 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A whole economy.</span> Not one shop&rsquo;s customers but every buyer in the country &mdash; families, businesses, the government and foreign buyers &mdash; at every possible price level.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It adds up the <a href="#e2">four kinds of spending</a> (entry 2); it is not the demand curve for one good (<a href="#e3">entry 3</a>); and moving along it is different from shifting it (<a href="#e4">entry 4</a>).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">1.1</span> What goes on the two axes of an aggregate demand graph?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Price level up the side, real GDP along the bottom.</p></div></details></div>
+    <div class="q"><p><span class="qn">1.2</span> The price level rises, other things equal. What happens to the quantity of real GDP demanded?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It <b>falls</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got1"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e2">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e2-body"><span class="entry-num">02</span><h2>The four components: C + I + G + NX</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Aggregate demand is the total of consumer spending (C), investment spending (I), government purchases (G) and net exports (NX = exports &minus; imports).</p>
+  <div class="entry-body" id="e2-body">
+  <div class="defn"><span class="lbl">Definition</span><p>Aggregate demand is the total of <b>consumer spending (C)</b>, <b>investment spending (I)</b>, <b>government purchases (G)</b> and <b>net exports (NX = exports &minus; imports)</b>.</p></div>
+  <p class="reading">Textbook page 173, equation 17-1.</p>
+
+  <p>These are the same four parts as GDP in Unit 2. Each one comes from a different group of buyers: households, firms, the government and the rest of the world.</p>
+
+  <p>Imports are subtracted because they are spending on goods made abroad. Only domestically produced output counts.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Net exports can be negative. Subtract imports; do not add them.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Equation 17-1.</span> GDP = C + I + G + X &minus; IM, measured in constant dollars.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">One price level.</span> C 700, I 200, G 250, exports 120, imports 150 (billions): real GDP demanded = 700 + 200 + 250 + 120 &minus; 150 = <b>$1120 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Who buys.</span> A family buys a fridge (C), a firm buys a truck (I), a city buys a bus (G), a German buys an American tractor (+X), an American buys a German car (&minus;IM).</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> The <a href="#e1">aggregate demand curve</a> (entry 1) adds them up. The third reason AD slopes down works on net exports (<a href="#e7">entry 7</a>), and net exports can shift AD too (<a href="#e14">entry 14</a>).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">2.1</span> C 500, I 100, G 150, exports 50, imports 70 (billions). What is the total demanded?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>500 + 100 + 150 + 50 &minus; 70 = <b>$730 billion</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">2.2</span> Why are imports subtracted?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Because they are spending on goods produced in other countries.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got2"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e3">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e3-body"><span class="entry-num">03</span><h2>Why aggregate demand is not ordinary demand</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A single good&rsquo;s demand curve slopes down because buyers switch to other goods.</p>
+  <div class="entry-body" id="e3-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A single good&rsquo;s demand curve slopes down because buyers <b>switch to other goods</b>. On the aggregate demand curve <b>all prices change together</b>, so there is nothing to switch to.</p></div>
+  <p class="reading">Textbook page 173.</p>
+
+  <p>When pizza gets dearer, you buy more burgers: pizza is now expensive <i>relative</i> to other food. That is the law of demand for one good.</p>
+
+  <p>When the price level rises, burgers get dearer too. Switching cannot explain the slope of aggregate demand. Three different reasons do &mdash; entries 5, 6 and 7.</p>
+
+  <div class="watch"><p><b>Watch out.</b> &ldquo;People buy substitutes&rdquo; is never a reason the aggregate demand curve slopes down.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 173.</span> If consumers buy fewer clothes but more cars, the total they demand need not change.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">All prices up 10%.</span> Pizza, burgers and rent all rise 10%. No good is cheaper than before relative to another, so there is no cheaper good to switch to.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Your textbook&rsquo;s review.</span> It offers a &ldquo;product-substitution effect&rdquo; as a reason for the slope; it is the wrong answer.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It explains why the <a href="#e1">AD curve</a> (entry 1) needs its own reasons, starting with the <a href="#e5">real wealth effect</a> (entry 5).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">3.1</span> Why does the demand curve for one good slope down?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Because people switch to other goods when its price rises.</p></div></details></div>
+    <div class="q"><p><span class="qn">3.2</span> Why can that reason not explain the slope of aggregate demand?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Because the price level changes all prices together, so nothing becomes relatively cheaper.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got3"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e4">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e4-body"><span class="entry-num">04</span><h2>Movement along AD or a shift of AD</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A change in the price level moves the economy along the AD curve.</p>
+  <div class="entry-body" id="e4-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A change in the <b>price level</b> moves the economy <b>along</b> the AD curve. A change in anything else that alters spending <b>shifts</b> the whole curve.</p></div>
+  <p class="reading">Textbook page 174, Figure 17.2.</p>
+
+  <p>Ask one question: did the price level cause the change in spending? If yes, it is a movement along the curve. If spending changed at every price level for some other reason, the curve shifts.</p>
+
+  <p>An <b>increase in aggregate demand</b> is a shift right; a <b>decrease</b> is a shift left. A fall in the quantity demanded because prices rose is <i>not</i> a decrease in aggregate demand.</p>
+
+  <div class="watch"><p><b>Watch out.</b> &ldquo;Aggregate demand fell&rdquo; means the curve shifted left. A higher price level only lowers the quantity demanded.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Your AP Review, question 1.</span> A fall in the real value of money because the price level rose is a movement up along AD; a fall in tax rates shifts AD right.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> Price level 5.0 instead of 7.9: same curve, $950 billion demanded. Government buys $30 billion more: the curve itself moves right by <b>$150 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Two headlines.</span> &ldquo;Prices rise 3%&rdquo; is a movement along. &ldquo;Consumers gloomy about next year&rdquo; is a shift left.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> The <a href="#e1">curve</a> (entry 1) is moved along by the three slope effects, starting with <a href="#e5">entry 5</a>, and shifted by the factors from <a href="#e8">entry 8</a> on.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">4.1</span> The price level falls and households buy more. Movement or shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A movement down along AD.</p></div></details></div>
+    <div class="q"><p><span class="qn">4.2</span> Households grow pessimistic about their jobs. Movement or shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A shift of AD to the left.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got4"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e5">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e5-body"><span class="entry-num">05</span><h2>The real wealth effect</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A higher price level reduces the purchasing power of people&rsquo;s money and savings, so consumer spending falls.</p>
+  <div class="entry-body" id="e5-body">
+  <div class="notinbook"><p><b>&#9873; The name is different in your textbook.</b> Your textbook says <i>the wealth effect of a change in the aggregate price level</i>. Your exam says the <b>real wealth effect</b>. Same idea; use the exam&rsquo;s name.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>A higher price level <b>reduces the purchasing power</b> of people&rsquo;s money and savings, so <b>consumer spending falls</b>. A lower price level raises it.</p></div>
+  <p class="reading">Textbook pages 173&ndash;174, margin.</p>
+
+  <p>Your $5,000 in the bank is still $5,000 when prices rise &mdash; but it buys less. Feeling poorer, you spend less. Millions of people do the same, and consumer spending falls.</p>
+
+  <p>It works through <b>C</b>, consumer spending. It is a reason for a movement <b>along</b> the curve.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Divide by the price change; do not subtract the percentage. $5,000 after a 25% rise in prices buys what $4,000 used to, not $3,750.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 174.</span> If the price level rose by 25%, $5,000 would buy only as much as $4,000 did before: 5,000 &divide; 1.25.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A fall in prices.</span> Prices fall 20%: $5,000 now buys what 5,000 &divide; 0.8 = <b>$6,250</b> used to.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Your savings jar.</span> The same notes in the jar, but the bike you were saving for now costs more. You put off buying other things.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the first answer to <a href="#e3">entry 3</a>&rsquo;s question and a <a href="#e4">movement along</a> AD (entry 4). The <a href="#e6">interest rate effect</a> is the second (entry 6). Do not confuse it with a <a href="#e10">change in wealth</a>, which shifts AD (entry 10).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">5.1</span> You have $10,000 saved and the price level rises 25%. What does it now buy?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>10,000 &divide; 1.25 = <b>$8,000</b> of what it used to.</p></div></details></div>
+    <div class="q"><p><span class="qn">5.2</span> Which component of aggregate demand does the real wealth effect change?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Consumer spending, C.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got5"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e6">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e6-body"><span class="entry-num">06</span><h2>The interest rate effect</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A higher price level makes people need more money for the same purchases.</p>
+  <div class="entry-body" id="e6-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A higher price level makes people <b>need more money</b> for the same purchases. They borrow more or sell bonds, which <b>pushes interest rates up</b>, and higher interest rates <b>cut investment and consumer spending</b>.</p></div>
+  <p class="reading">Textbook page 174, margin.</p>
+
+  <p>Follow the chain: prices up &rarr; more money needed for transactions &rarr; more borrowing, fewer funds to lend &rarr; interest rates up &rarr; firms invest less, households save more and spend less.</p>
+
+  <p>It works mainly through <b>I</b>, investment, and partly through C. Like the real wealth effect, it is a reason for a movement along the curve.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Here the interest rate rises <i>because the price level rose</i>. A central bank changing interest rates is different: that shifts AD (entry 13).</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 174.</span> People and firms try to hold more money, by borrowing or selling bonds; that drives interest rates up and reduces investment.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">One project.</span> A firm&rsquo;s new machine would return 6% a year. Higher prices push the interest rate from 5% to 7%: the project no longer pays, and investment falls.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A car loan.</span> Prices rise, loan rates rise, and a family delays buying a car on credit.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the second answer to the slope question, after the <a href="#e5">real wealth effect</a> (entry 5). The third is <a href="#e7">entry 7</a>. Contrast it with <a href="#e13">monetary policy</a> (entry 13).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">6.1</span> Put the chain in order: interest rates rise; the price level rises; investment falls; people want more money.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Price level rises &rarr; people want more money &rarr; interest rates rise &rarr; investment falls.</p></div></details></div>
+    <div class="q"><p><span class="qn">6.2</span> Which component does the interest rate effect mainly change?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Investment spending, I.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got6"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e7">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e7-body"><span class="entry-num">07</span><h2>The exchange rate effect</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A higher price level makes the country&rsquo;s goods more expensive compared with foreign goods.</p>
+  <div class="entry-body" id="e7-body">
+  <div class="notinbook"><p><b>&#9873; Not in your textbook &mdash; learn it from here.</b> Your textbook gives only two reasons the aggregate demand curve slopes down. Your exam names <b>three</b>, and this is the third.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>A higher price level makes the country&rsquo;s goods <b>more expensive compared with foreign goods</b>. Foreigners buy fewer of its exports and its people buy more imports, so <b>net exports fall</b>.</p></div>
+  <p class="reading">Not in your textbook.</p>
+
+  <p>If prices at home rise while prices abroad stay the same, home-made goods are now relatively dear. Foreign buyers turn elsewhere; local buyers choose imports. Exports fall, imports rise, and net exports fall.</p>
+
+  <p>A second route gives the same answer: the higher interest rates of entry 6 attract foreign savers, the currency rises in value, and exports become dearer still. Either way, it works through <b>NX</b> and is a movement along the curve.</p>
+
+  <div class="watch"><p><b>Watch out.</b> It is about prices at home <b>compared with</b> prices abroad. If prices rise everywhere together, this effect disappears.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Not in Module 17.</span> Your textbook says it in the open-economy section, page 448: a fall in the price level <i>&ldquo;will encourage exports and discourage imports&rdquo;</i>.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">An exporter.</span> A country&rsquo;s price level rises from 100 to 125, a 25% rise, while its trading partners&rsquo; prices stay the same. A car it sold abroad for $40,000 now costs <b>$50,000</b>, so foreign buyers buy fewer.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A holiday.</span> Hotels at home get dearer while hotels abroad do not: more families holiday abroad, which is an import.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It completes the three reasons, after the <a href="#e6">interest rate effect</a> (entry 6). It acts on <a href="#e2">net exports</a> (entry 2); things that shift net exports are <a href="#e14">entry 14</a>.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">7.1</span> The price level at home rises; prices abroad do not. What happens to exports and imports?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Exports <b>fall</b> and imports <b>rise</b>, so net exports fall.</p></div></details></div>
+    <div class="q"><p><span class="qn">7.2</span> Name the three reasons the aggregate demand curve slopes down.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The real wealth effect, the interest rate effect and the exchange rate effect.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got7"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e8">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e8-body"><span class="entry-num">08</span><h2>Increases and decreases in aggregate demand</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>An increase in aggregate demand means more real GDP is demanded at every price level: the curve shifts right.</p>
+  <div class="entry-body" id="e8-body">
+  <div class="defn"><span class="lbl">Definition</span><p>An <b>increase in aggregate demand</b> means more real GDP is demanded <b>at every price level</b>: the curve shifts right. A <b>decrease</b> shifts it left.</p></div>
+  <p class="reading">Textbook pages 174&ndash;176, Figure 17.2 and Table 17.1.</p>
+
+  <p>Anything that changes C, I, G or NX for a reason other than the price level shifts the curve. Your textbook lists expectations, wealth, the stock of physical capital, fiscal policy and monetary policy; entry 14 adds net exports.</p>
+
+  <p>A large, sudden shift is called a <b>demand shock</b>. The Great Depression began with a huge negative demand shock: aggregate demand shifted far to the left.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Shift <b>right</b> for an increase, <b>left</b> for a decrease &mdash; not up and down.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 17.2.</span> Better expectations or more government spending shift AD1 right to AD2; a stock market fall shifts it left.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> At the price level of 7.9, AD2 has <b>$866 billion</b> demanded and AD3 <b>$616 billion</b>, against $716 billion on AD1.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">1929.</span> The stock market crash and collapse in investment shifted aggregate demand left: less was demanded at every price level.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the shift half of <a href="#e4">entry 4</a>. Its causes are <a href="#e9">expectations</a> (entry 9), <a href="#e11">the capital stock</a> (entry 11) and the rest; its size is set by the <a href="#e15">multiplier</a> (entry 15).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">8.1</span> What does an increase in aggregate demand mean?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>More real GDP is demanded at every price level: the curve shifts right.</p></div></details></div>
+    <div class="q"><p><span class="qn">8.2</span> A negative demand shock shifts aggregate demand which way?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>left</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got8"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e9">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e9-body"><span class="entry-num">09</span><h2>Expectations</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>When consumers and firms grow more optimistic about the future, they spend more now and aggregate demand increases.</p>
+  <div class="entry-body" id="e9-body">
+  <div class="defn"><span class="lbl">Definition</span><p>When consumers and firms grow <b>more optimistic</b> about the future, they spend more now and aggregate demand <b>increases</b>. Pessimism decreases it.</p></div>
+  <p class="reading">Textbook page 175.</p>
+
+  <p>Households spend from the income they expect, not only the income they have. Firms invest for the sales they expect.</p>
+
+  <p>So news about the future moves spending today, before any income has changed. That is why forecasters watch surveys of consumer confidence (entry 16).</p>
+
+  <div class="watch"><p><b>Watch out.</b> Expected <b>future</b> income shifts AD now. Current income has not changed.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Your AP Review, question 1(c).</span> News of a worse-than-expected job market next year shifts AD left.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Investment plans.</span> Firms expecting faster growth add $20 billion of investment; with an MPC of 0.75, AD shifts right by 4 &times; 20 = <b>$80 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A new job.</span> A graduate with a job starting in the autumn buys a car in the summer.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is one cause of a <a href="#e8">shift</a> (entry 8), measured by the <a href="#e16">confidence surveys</a> of entry 16.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">9.1</span> Consumers expect a recession next year. What happens to aggregate demand now?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It <b>decreases</b>: AD shifts left.</p></div></details></div>
+    <div class="q"><p><span class="qn">9.2</span> Why does a change in expectations shift AD rather than move along it?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Because spending changes at every price level, for a reason other than the price level.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got9"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e10">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e10-body"><span class="entry-num">10</span><h2>Changes in wealth</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>When the real value of household assets rises &mdash; a stock market or housing boom &mdash; consumers spend more at every price level and aggregate demand increases.</p>
+  <div class="entry-body" id="e10-body">
+  <div class="defn"><span class="lbl">Definition</span><p>When the <b>real value of household assets</b> rises &mdash; a stock market or housing boom &mdash; consumers spend more at every price level and aggregate demand <b>increases</b>. A fall decreases it.</p></div>
+  <p class="reading">Textbook pages 175&ndash;176.</p>
+
+  <p>Families with more wealth spend more out of the same income. A booming stock market in the 1990s raised aggregate demand; the crash of 1929 and the fall in house prices in 2008 lowered it.</p>
+
+  <p>The cause here is the value of assets themselves, not the price level.</p>
+
+  <div class="watch"><p><b>Watch out.</b> If wealth&rsquo;s real value changes <b>because the price level changed</b>, that is the real wealth effect &mdash; a movement along AD. If stock or house prices change, AD shifts.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Your AP Review, question 1(e) and (f).</span> A rise in asset values from a lower price level is a movement down AD; a rise from a surge in real estate values shifts AD right.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A stock market fall.</span> Consumer spending falls by $25 billion; with an MPC of 0.75, AD shifts left by <b>$100 billion</b> &mdash; the diagram&rsquo;s AD3.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Two families.</span> Same income; one owns shares that just doubled. That family spends more.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Do not confuse it with the <a href="#e5">real wealth effect</a> (entry 5).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">10.1</span> House prices fall 20%. Movement along AD or a shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A shift of AD to the <b>left</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">10.2</span> The price level falls and savings buy more. Movement along AD or a shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A movement down along AD &mdash; the real wealth effect.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got10"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e11">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e11-body"><span class="entry-num">11</span><h2>The existing stock of physical capital</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The more capital firms already have, the less they want to add.</p>
+  <div class="entry-body" id="e11-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>more capital firms already have</b>, the less they want to add. A large existing stock <b>decreases</b> investment and aggregate demand; a small one increases them.</p></div>
+  <p class="reading">Textbook page 176.</p>
+
+  <p>Firms invest to add machines, buildings and homes. If plenty were built recently, there is little reason to build more, and investment spending falls.</p>
+
+  <p>This is the investment part of aggregate demand moving for a reason other than the price level, so AD shifts.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A <b>small</b> stock of capital <b>raises</b> aggregate demand. Your textbook&rsquo;s review keys &ldquo;a decrease in the existing stock of capital&rdquo; as a shift right.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Housing, 2006&ndash;08.</span> By spring 2008 unsold houses equalled more than 11 months of sales and prices had fallen more than 20%; builders had little reason to build.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Idle factories.</span> Firms cut planned investment by $15 billion because a third of their plants stand idle; with an MPC of 0.8, AD shifts left by <b>$75 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">After a storm.</span> A region whose factories were destroyed has a small capital stock: firms invest heavily to rebuild.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is one cause of a <a href="#e8">shift</a> (entry 8).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">11.1</span> Firms already have more factories than they need. What happens to aggregate demand?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Investment falls, so AD <b>decreases</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">11.2</span> Why does a small capital stock increase aggregate demand?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Firms want to add capital, so investment rises.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got11"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e12">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e12-body"><span class="entry-num">12</span><h2>Fiscal policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The government&rsquo;s use of spending, transfers and taxes to stabilize the economy.</p>
+  <div class="entry-body" id="e12-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The government&rsquo;s use of <b>spending, transfers and taxes</b> to stabilize the economy. More spending or lower taxes <b>increase</b> AD; less spending or higher taxes <b>decrease</b> it.</p></div>
+  <p class="reading">Textbook pages 176&ndash;177, margin.</p>
+
+  <p>Government purchases change AD <b>directly</b>: they are part of it. Taxes and transfers change it <b>indirectly</b>, through disposable income and then consumer spending.</p>
+
+  <p>That is why a change in purchases moves AD further than the same change in taxes &mdash; Module 16&rsquo;s spending and tax multipliers.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A tax cut does not add to AD itself. It raises disposable income, and households spend only part of it.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">World War II.</span> U.S. federal purchases rose 400%, an increase usually credited with ending the Great Depression.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">MPC 0.8.</span> $30 billion more purchases shift AD right by <b>$150 billion</b>; a $30 billion tax cut by <b>$120 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Japan in the 1990s.</span> Large public works &mdash; roads, bridges, dams &mdash; to raise aggregate demand in a slump.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Its effect is multiplied (<a href="#e15">entry 15</a>). It is the government&rsquo;s tool; the central bank&rsquo;s is <a href="#e13">monetary policy</a> (entry 13).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">12.1</span> Which changes AD directly: government purchases or taxes?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Government purchases.</p></div></details></div>
+    <div class="q"><p><span class="qn">12.2</span> The government raises taxes. Which way does AD shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>left</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got12"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e13">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e13-body"><span class="entry-num">13</span><h2>Monetary policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The central bank&rsquo;s use of the quantity of money or the interest rate to stabilize the economy.</p>
+  <div class="entry-body" id="e13-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The central bank&rsquo;s use of <b>the quantity of money or the interest rate</b> to stabilize the economy. More money <b>lowers</b> interest rates, raising investment and consumer spending: AD shifts right.</p></div>
+  <p class="reading">Textbook page 177, margin.</p>
+
+  <p>When the central bank increases the quantity of money, people have more to lend, interest rates fall at every price level, and firms and households borrow and spend more.</p>
+
+  <p>Reducing the quantity of money does the opposite and shifts AD left. You will study how the central bank does this in Unit 4.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Interest rates also rise when the price level rises (entry 6). That moves the economy <b>along</b> AD. A central bank changing interest rates <b>shifts</b> AD.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Your AP Review, question 5.</span> A decrease in the quantity of money shifts AD to the left.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Lower rates.</span> Interest rates fall and firms add $10 billion of investment; with an MPC of 0.75, AD shifts right by <b>$40 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">2001&ndash;03.</span> The Federal Reserve cut interest rates and set off a housing boom.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Contrast it with the <a href="#e6">interest rate effect</a> (entry 6). It works alongside <a href="#e12">fiscal policy</a> (entry 12).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">13.1</span> The central bank increases the quantity of money. Which way does AD shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>right</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">13.2</span> Interest rates rise because the price level rose. Movement along or shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A movement along AD.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got13"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e14">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e14-body"><span class="entry-num">14</span><h2>Net exports shift aggregate demand</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Anything that changes exports or imports at every price level shifts AD: a boom abroad, a fall in the value of the currency, or foreign tastes raise net exports and increase AD.</p>
+  <div class="entry-body" id="e14-body">
+  <div class="notinbook"><p><b>&#9873; Not in this module &mdash; learn it from here.</b> Your textbook&rsquo;s list of what shifts aggregate demand has no row for <b>net exports</b>. Your exam treats a change in net exports like any other component.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>Anything that changes <b>exports or imports at every price level</b> shifts AD: a boom abroad, a fall in the value of the currency, or foreign tastes raise net exports and <b>increase</b> AD.</p></div>
+  <p class="reading">Not in this module.</p>
+
+  <p>Exports depend on foreigners&rsquo; incomes: when your trading partners boom, they buy more of your goods. A recession abroad does the reverse.</p>
+
+  <p>Exports and imports also depend on the exchange rate. A cheaper currency makes your exports cheaper for foreigners and imports dearer for you, so net exports rise and AD shifts right. A dearer currency shifts it left. You will study exchange rates in Unit 6.</p>
+
+  <div class="watch"><p><b>Watch out.</b> If net exports change because <b>your price level</b> changed, that is the exchange rate effect &mdash; a movement along AD. If they change for any other reason, AD shifts.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Not in Module 17.</span> Your textbook&rsquo;s Table 17.1 lists five shifters and none is foreign. It explains exchange rates and trade in Modules 41&ndash;45.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A boom abroad.</span> Exports rise by $12 billion; with an MPC of 0.8, AD shifts right by <b>$60 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A strong dollar.</span> The dollar rises in value: American tractors cost more in Europe and European cars cost less in America. Net exports fall; AD shifts left.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the shift side of <a href="#e2">net exports</a> (entry 2); the movement side is the <a href="#e7">exchange rate effect</a> (entry 7).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">14.1</span> A recession hits your country&rsquo;s main trading partners. Which way does AD shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>left</b>: they buy fewer of your exports.</p></div></details></div>
+    <div class="q"><p><span class="qn">14.2</span> Your currency falls in value. What happens to net exports and AD?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Net exports <b>rise</b>; AD shifts <b>right</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got14"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e15">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e15-body"><span class="entry-num">15</span><h2>The multiplier sets the size of the shift</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A shifter changes spending first by some amount; the multiplier from Module 16 turns that into a larger shift of AD: shift = multiplier &times; initial change in spending.</p>
+  <div class="entry-body" id="e15-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A shifter changes spending first by some amount; the <b>multiplier</b> from Module 16 turns that into a larger shift of AD: <b>shift = multiplier &times; initial change in spending</b>.</p></div>
+  <p class="reading">Textbook page 175.</p>
+
+  <p>Your textbook says all its shifters &ldquo;set the multiplier process in motion&rdquo;: the first change in spending raises incomes, which raise spending again.</p>
+
+  <p>So the AD curve moves by more than the first change &mdash; by the spending multiplier, 1 &divide; (1 &minus; MPC), for a change in spending, and by the tax multiplier for a change in taxes.</p>
+
+  <div class="watch"><p><b>Watch out.</b> The horizontal distance AD moves is the multiplied amount, not the first change.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 175.</span> All five factors set the multiplier process in motion.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> $30 billion of purchases, multiplier 5: AD shifts right by <b>$150 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A factory closes.</span> Lost wages cut spending in local shops, whose owners cut their own spending: aggregate demand falls by more than the lost wages.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It sizes every <a href="#e8">shift</a> (entry 8), including <a href="#e12">fiscal policy</a> (entry 12).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">15.1</span> MPC 0.8; investment falls by $25 billion. How far does AD shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>5 &times; 25 = <b>$125 billion</b> to the left.</p></div></details></div>
+    <div class="q"><p><span class="qn">15.2</span> MPC 0.75; the government cuts taxes by $20 billion. How far does AD shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>3 &times; 20 = <b>$60 billion</b> to the right.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got15"> Got it</label>
+  </div>
+</div>
+</article>
+
+<!-- ============ THE DRILL ============ -->
+<section class="section" id="sorter">
+  <h2>Drill: movement or shift?</h2>
+  <p>Twelve events. Did the price level cause the change, so the economy moves along AD? Or does the whole curve
+  shift right or left?</p>
+  <div class="widget">
+    <div id="sorter-list"></div>
+    <p class="score" id="sorter-score">0 of 12 answered</p>
+    <button type="button" id="sorter-reset">Start again</button>
+  </div>
+</section>
+<article class="entry" id="e16">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e16-body"><span class="entry-num">16</span><h2>Consumer confidence surveys</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Monthly surveys of how optimistic households are &mdash; the Consumer Confidence Index and the Michigan Consumer Sentiment Index.</p>
+  <div class="entry-body" id="e16-body">
+  <div class="defn"><span class="lbl">Definition</span><p>Monthly surveys of how optimistic households are &mdash; the <b>Consumer Confidence Index</b> and the <b>Michigan Consumer Sentiment Index</b>. Forecasters use them to read expectations.</p></div>
+  <p class="reading">Textbook page 175.</p>
+
+  <p>A falling index warns that households expect worse times and may spend less, before their incomes have changed.</p>
+
+  <p>You will not be asked about the indexes by name. Know that they measure expectations.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Background only. The index measures expectations, not spending.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Your AP Review, question 3.</span> The Consumer Confidence Index measures consumer expectations.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A monthly reading.</span> The index falls from 100 to 85 in a month: confidence is down 15%, a warning of weaker spending.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">The news.</span> &ldquo;Consumer confidence hits a two-year low&rdquo; is a headline about expectations, and so about aggregate demand.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It measures <a href="#e9">expectations</a> (entry 9).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">16.1</span> What does the Consumer Confidence Index measure?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Consumers&rsquo; expectations about the economy.</p></div></details></div>
+    <div class="q"><p><span class="qn">16.2</span> Confidence falls sharply. What do forecasters expect to happen to aggregate demand?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A decrease: AD shifts left.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got16"> Got it</label>
+  </div>
+</div>
+</article>
+
+<!-- ============ MCQ ============ -->
+<section class="section" id="mcq">
+  <h2>Tackle the test &mdash; multiple choice</h2>
+  <p>The five questions from your textbook&rsquo;s AP Review, with <b>every option explained</b>.</p>
+
+  <div class="mcq" data-key="D">
+    <p class="stem"><span class="qn">1</span> Which of the following explains the slope of the aggregate demand curve? I. the wealth effect of a change in the aggregate price level II. the interest rate effect of a change in the aggregate price level III. the product-substitution effect of a change in the aggregate price level</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>I only<span class="why" hidden>&#10007; True, but the interest rate effect is a reason too.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>II only<span class="why" hidden>&#10007; True, but the wealth effect is a reason too.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>III only<span class="why" hidden>&#10007; Switching between products cannot explain a change in all prices at once.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>I and II only<span class="why" hidden>&#10003; <b>Correct.</b> Your exam adds a third, the exchange rate effect, which is not offered here.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>I, II, and III<span class="why" hidden>&#10007; The product-substitution effect explains one good&rsquo;s demand curve, not aggregate demand.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="C">
+    <p class="stem"><span class="qn">2</span> Which of the following will shift the aggregate demand curve to the right?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>a decrease in wealth<span class="why" hidden>&#10007; Less wealth shifts AD left.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>pessimistic consumer expectations<span class="why" hidden>&#10007; Pessimism shifts AD left.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>a decrease in the existing stock of capital<span class="why" hidden>&#10003; <b>Correct.</b> With less capital, firms invest more.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>contractionary fiscal policy<span class="why" hidden>&#10007; Less spending or higher taxes shift AD left.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>a decrease in the quantity of money<span class="why" hidden>&#10007; Less money raises interest rates and shifts AD left.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="C">
+    <p class="stem"><span class="qn">3</span> The Consumer Confidence Index is used to measure which of the following?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>the level of consumer spending<span class="why" hidden>&#10007; It measures what people expect, not what they spend.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>the rate of return on investments<span class="why" hidden>&#10007; Not a survey of households.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>consumer expectations<span class="why" hidden>&#10003; <b>Correct.</b></span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>planned investment spending<span class="why" hidden>&#10007; That is firms&rsquo; spending.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>the level of current disposable income<span class="why" hidden>&#10007; It asks about the future, not current income.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="A">
+    <p class="stem"><span class="qn">4</span> Decreases in the stock market decrease aggregate demand by decreasing which of the following?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>consumer wealth<span class="why" hidden>&#10003; <b>Correct.</b> Lower share prices make households less wealthy.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>the price level<span class="why" hidden>&#10007; A lower price level would raise the quantity demanded.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>the stock of existing physical capital<span class="why" hidden>&#10007; Shares fall in price; machines are unchanged.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>interest rates<span class="why" hidden>&#10007; Lower interest rates would raise spending.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>tax revenues<span class="why" hidden>&#10007; Not the link to aggregate demand.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="A">
+    <p class="stem"><span class="qn">5</span> Which of the following government policies will shift the aggregate demand curve to the left?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>a decrease in the quantity of money<span class="why" hidden>&#10003; <b>Correct.</b> Interest rates rise; investment and consumer spending fall.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>an increase in government purchases of goods and services<span class="why" hidden>&#10007; That shifts AD right.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>a decrease in taxes<span class="why" hidden>&#10007; That shifts AD right.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>a decrease in interest rates<span class="why" hidden>&#10007; That shifts AD right.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>an increase in government transfers<span class="why" hidden>&#10007; That shifts AD right.</span></span></button>
+    </div>
+  </div>
+
+  <p class="score" id="mcqScore">0 of 5 answered</p>
+</section>
+
+<!-- ============ FRQ ============ -->
+<section class="section" id="frq">
+  <h2>Tackle the test &mdash; free response</h2>
+
+  <div class="frq">
+    <p><b>Question 1 (12 points).</b> (a) Draw a correctly labeled graph showing aggregate demand. (b) On your graph,
+    illustrate an increase in aggregate demand. (c) List the four factors that shift aggregate demand. (d) Describe a
+    change in each that would lead to the shift you illustrated in part (b).</p>
+    <details class="reveal"><summary>Show the answer and the rubric</summary><div class="ans">
+      <ol class="rubric">
+        <li>(a) Vertical axis labeled &ldquo;Price level&rdquo; &mdash; one point</li>
+        <li>(a) Horizontal axis labeled &ldquo;Real GDP&rdquo; &mdash; one point</li>
+        <li>(a) A downward-sloping curve labeled AD (or AD1) &mdash; one point</li>
+        <li>(b) The curve shifted to the right &mdash; one point</li>
+        <li>(c) Expectations; wealth; the size of the existing stock of physical capital; government policies
+          &mdash; one point each</li>
+        <li>(d) Consumers or producers more confident; an increase in wealth; a smaller existing stock of physical
+          capital; more government spending or more money &mdash; one point each</li>
+      </ol>
+      <p>Your exam also accepts changes in <b>net exports</b> as a shifter &mdash; entry 14.</p>
+    </div></details>
+  </div>
+
+  <div class="frq">
+    <p><b>Question 2.</b> Identify the two effects that cause the aggregate demand curve to slope down, and explain
+    each.</p>
+    <details class="reveal"><summary>Show the answer</summary><div class="ans">
+      <p><b>The real wealth effect</b> &mdash; a higher price level lowers the purchasing power of money and savings,
+      so consumer spending falls. <b>The interest rate effect</b> &mdash; a higher price level raises the demand for
+      money and interest rates, so investment and consumer spending fall. On your exam, add the third: <b>the
+      exchange rate effect</b> &mdash; a higher price level makes exports dearer than foreign goods, so net exports
+      fall.</p>
+    </div></details>
+  </div>
+
+  <div class="frq">
+    <p><b>Question 3 (exam style).</b> A country is the only producer and exporter of electric vehicles. Its price
+    level rises by 25%, from 100 to 125, while the price level among its trading partners stays the same, and
+    electric-vehicle prices rise with it. Will foreign importers buy more or fewer of its electric vehicles?
+    Explain.</p>
+    <details class="reveal"><summary>Show the answer</summary><div class="ans">
+      <p><b>Fewer.</b> Its electric vehicles are now <b>relatively more expensive</b> than goods from countries whose
+      prices did not rise. A $40,000 car now costs $50,000. That is the exchange rate effect: a higher price level lowers net
+      exports.</p>
+    </div></details>
+  </div>
+</section>
+
+<!-- ============ SUMMARY ============ -->
+<section class="section" id="summary">
+  <h2>One-page summary</h2>
+  <p><b>Why AD slopes down</b> &mdash; a higher price level&hellip;</p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <thead><tr><th>Effect</th><th>Component</th><th>&hellip;because</th></tr></thead>
+      <tbody>
+        <tr><td><b>Real wealth effect</b></td><td>C</td><td>money and savings buy less</td></tr>
+        <tr><td><b>Interest rate effect</b></td><td>I and C</td><td>more money is needed, so interest rates rise</td></tr>
+        <tr><td><b>Exchange rate effect</b></td><td>NX</td><td>exports become dearer than foreign goods</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><b>What shifts AD</b> &mdash; by the multiplier times the first change in spending.</p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <thead><tr><th>Factor</th><th>Component</th><th>AD shifts right when</th><th>AD shifts left when</th></tr></thead>
+      <tbody>
+        <tr><td><b>Expectations</b></td><td>C and I</td><td>consumers and firms grow optimistic</td><td>they grow pessimistic</td></tr>
+        <tr><td><b>Wealth</b></td><td>C</td><td>stock or house prices rise</td><td>they fall</td></tr>
+        <tr><td><b>Stock of physical capital</b></td><td>I</td><td>the existing stock is small</td><td>it is large</td></tr>
+        <tr><td><b>Fiscal policy</b></td><td>G, and C through taxes</td><td>spending rises or taxes fall</td><td>spending falls or taxes rise</td></tr>
+        <tr><td><b>Monetary policy</b></td><td>I and C</td><td>the quantity of money rises</td><td>it falls</td></tr>
+        <tr><td><b>Net exports</b></td><td>NX</td><td>foreign incomes rise or the currency falls</td><td>foreign incomes fall or the currency rises</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="figcap"><b>Axes:</b> price level and real GDP. <b>Price level changes</b> move the economy along AD.
+  <b>Anything else that changes C, I, G or NX</b> shifts it: an increase in AD is a shift right, a decrease a shift
+  left.</p>
+</section>
+
+<section class="section closing" id="final">
+  <h2>The five things to get right from Module 17</h2>
+  <ol>
+    <li><b>Label the axes price level and real GDP</b>, never price and quantity.</li>
+    <li><b>AD slopes down for three reasons</b>: the real wealth, interest rate and exchange rate effects &mdash;
+      not because people switch between goods.</li>
+    <li><b>A price-level change is a movement along AD</b>; anything else that changes spending shifts it.</li>
+    <li><b>Know the shifters</b>: expectations, wealth, the capital stock, fiscal and monetary policy, and net
+      exports.</li>
+    <li><b>The shift is multiplied</b>: multiplier &times; the first change in spending.</li>
+  </ol>
+  <p>Next, in Module 18, the other side of the model: aggregate supply. Where the two curves cross sets the price
+  level and real GDP.</p>
+</section>
+
+<p class="footer">
+  Student guide &middot; Module 17, <i>Krugman&rsquo;s Economics for AP</i>, pages 172&ndash;178 &middot;
+  definitions quoted from the textbook &middot; tiers assigned against the AP Macroeconomics Course
+  and Exam Description, Course Framework V.1, &copy; 2020 &middot; every number on this page is computed
+  by the script that writes it, and checked again before it is written.
+</p>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- progress ---------- */
+  var KEY = "macro-mod17-progress";
+  var boxes = Array.prototype.slice.call(document.querySelectorAll(".gotbox"));
+  var fill = document.getElementById("pfill");
+  var num  = document.getElementById("pnum");
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(s){ try { localStorage.setItem(KEY, JSON.stringify(s)); } catch(e){} }
+  function paint(){
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    fill.style.width = (done / boxes.length * 100) + "%";
+    num.textContent = done + " / " + boxes.length;
+  }
+  var state = load();
+  boxes.forEach(function(b){
+    if (state[b.id]) b.checked = true;
+    b.addEventListener("change", function(){ var s = load(); s[b.id] = b.checked; save(s); paint(); });
+  });
+  paint();
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    boxes.forEach(function(b){ b.checked = false; });
+    save({}); paint();
+  });
+
+  /* ---------- the AD diagram ---------- */
+  /* Every value below is written by build/make_m17_student.py from the curve it computes. */
+  var READ = {
+    "base": ["7.9", "$716 billion", "no change", "The 1933 point"],
+    "down": ["5", "$950 billion", "+$234 billion", "Movement down along AD"],
+    "up": ["10.8", "$482 billion", "&minus;$234 billion", "Movement up along AD"],
+    "right": ["7.9", "$866 billion", "+$150 billion", "AD shifts right"],
+    "left": ["7.9", "$616 billion", "&minus;$100 billion", "AD shifts left"]
+  };
+  var CAP = {
+    "base": "In 1933 the price level was 7.9 and $716 billion of real GDP was demanded: one point on the aggregate demand curve.",
+    "down": "If the price level had been 5.0 instead, $950 billion would have been demanded: the same curve, a lower point. Only the price level changed, so this is a movement along AD.",
+    "up": "A rise in the price level by the same 2.9 points, to 10.8, cuts the quantity demanded to $482 billion: a movement up along the same curve.",
+    "right": "The government buys $30 billion more. With an MPC of 0.8 the multiplier is 5, so AD shifts right by $150 billion: at the same price level, $866 billion is now demanded.",
+    "left": "A stock-market fall cuts consumer spending by $25 billion. With an MPC of 0.75 the multiplier is 4, so AD shifts left by $100 billion: at the same price level, only $616 billion is demanded."
+  };
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#diagram .chip"));
+  var cap = document.getElementById("pcap");
+  function show(which){
+    Object.keys(READ).forEach(function(k){
+      var g = document.getElementById("ad-" + k);
+      /* SVG elements have no .hidden property; toggle the attribute, which the CSS hides */
+      if (g) { if (k === which) g.removeAttribute("hidden"); else g.setAttribute("hidden", ""); }
+    });
+    READ[which].forEach(function(v, i){ document.getElementById("ro" + i).innerHTML = v; });
+    cap.textContent = CAP[which];
+    chips.forEach(function(c){ c.setAttribute("aria-pressed", String(c.getAttribute("data-show") === which)); });
+  }
+  chips.forEach(function(c){ c.addEventListener("click", function(){ show(c.getAttribute("data-show")); }); });
+  show("base");
+
+  /* ---------- the drill ---------- */
+  var SCEN = [
+    { t: "The price level rises, so the money in people's bank accounts buys less.", a: "m",
+      w: "MOVEMENT. The real wealth effect: the price level caused it." },
+    { t: "Consumers become optimistic about next year's jobs.", a: "r",
+      w: "SHIFT RIGHT. Better expectations raise spending at every price level." },
+    { t: "The stock market falls 30%.", a: "l",
+      w: "SHIFT LEFT. Lower wealth cuts consumer spending at every price level." },
+    { t: "The price level falls, and interest rates fall with it.", a: "m",
+      w: "MOVEMENT. The interest rate effect: the price level caused it." },
+    { t: "The government raises unemployment benefits.", a: "r",
+      w: "SHIFT RIGHT. Transfers raise disposable income and consumer spending." },
+    { t: "Firms already have far more factories than they need.", a: "l",
+      w: "SHIFT LEFT. A large capital stock cuts investment." },
+    { t: "The price level rises while prices abroad stay the same, so exports fall.", a: "m",
+      w: "MOVEMENT. The exchange rate effect: the price level caused it." },
+    { t: "The central bank increases the quantity of money.", a: "r",
+      w: "SHIFT RIGHT. Lower interest rates raise investment and consumer spending." },
+    { t: "The country's currency rises sharply in value.", a: "l",
+      w: "SHIFT LEFT. Exports get dearer abroad and imports cheaper: net exports fall." },
+    { t: "The price level falls, and families' savings buy more.", a: "m",
+      w: "MOVEMENT. The real wealth effect again, in reverse." },
+    { t: "A boom in the country's main trading partners raises its exports.", a: "r",
+      w: "SHIFT RIGHT. Net exports rise at every price level." },
+    { t: "The government raises income tax rates.", a: "l",
+      w: "SHIFT LEFT. Disposable income and consumer spending fall." }
+  ];
+  var LABELS = {
+    "m": "Movement along AD",
+    "r": "AD shifts right",
+    "l": "AD shifts left"
+  };
+  var list = document.getElementById("sorter-list");
+  var scoreEl = document.getElementById("sorter-score");
+  var answered = 0, right = 0;
+  function build(){
+    list.innerHTML = "";
+    answered = 0; right = 0;
+    SCEN.forEach(function(s, i){
+      var row = document.createElement("div");
+      row.className = "sortrow";
+      var opts = Object.keys(LABELS).map(function(k){
+        return '<button type="button" class="opt" data-a="' + k + '"><span>' + LABELS[k] + '</span></button>';
+      }).join("");
+      row.innerHTML =
+        '<p class="stem"><span class="qn">' + (i + 1) + '</span> ' + s.t + '</p>' +
+        '<div class="opts">' + opts + '</div>' +
+        '<p class="why" hidden></p>';
+      var btns = Array.prototype.slice.call(row.querySelectorAll(".opt"));
+      var why = row.querySelector(".why");
+      btns.forEach(function(b){
+        b.addEventListener("click", function(){
+          if (row.getAttribute("data-done")) return;
+          row.setAttribute("data-done", "1");
+          var ok = b.getAttribute("data-a") === s.a;
+          btns.forEach(function(x){
+            x.disabled = true;
+            if (x.getAttribute("data-a") === s.a) x.setAttribute("data-state", "right");
+            else if (x === b) x.setAttribute("data-state", "wrong");
+          });
+          why.hidden = false;
+          why.textContent = (ok ? "\u2713 " : "\u2717 ") + s.w;
+          answered++; if (ok) right++;
+          scoreEl.textContent = right + " correct out of " + answered + " answered";
+        });
+      });
+      list.appendChild(row);
+    });
+    scoreEl.textContent = "0 of " + SCEN.length + " answered";
+  }
+  build();
+  document.getElementById("sorter-reset").addEventListener("click", build);
+
+  /* ---------- multiple choice ---------- */
+  var mcqs = Array.prototype.slice.call(document.querySelectorAll(".mcq[data-key]"));
+  var mcqScore = document.getElementById("mcqScore");
+  var mDone = 0, mRight = 0;
+  mcqs.forEach(function(q){
+    var key = q.getAttribute("data-key");
+    var opts = Array.prototype.slice.call(q.querySelectorAll(".opt"));
+    opts.forEach(function(o){
+      o.addEventListener("click", function(){
+        if (q.getAttribute("data-done")) return;
+        q.setAttribute("data-done", "1");
+        var ok = o.getAttribute("data-l") === key;
+        opts.forEach(function(x){
+          x.disabled = true;
+          x.querySelector(".why").hidden = false;
+          if (x.getAttribute("data-l") === key) x.setAttribute("data-state", "right");
+          else if (x === o) x.setAttribute("data-state", "wrong");
+        });
+        mDone++; if (ok) mRight++;
+        mcqScore.textContent = mRight + " correct out of " + mDone + " answered";
+      });
+    });
+  });
+})();
+</script>
+
+<script id="entry-toggle-js">
+(function(){
+  var OPENKEY = "macro-mod17-progress-open";
+  var arts = [].slice.call(document.querySelectorAll("article.entry"));
+  function load(){ try { return JSON.parse(localStorage.getItem(OPENKEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(o){ try { localStorage.setItem(OPENKEY, JSON.stringify(o)); } catch(e){} }
+  function parts(a){ return { btn: a.querySelector(".entry-toggle"), sum: a.querySelector(".entry-sum"),
+                              body: a.querySelector(".entry-body") }; }
+  function set(a, open){
+    var p = parts(a);
+    if (!p.btn || !p.body) return;
+    if (open){ p.body.removeAttribute("hidden"); p.sum.setAttribute("hidden", "hidden"); a.classList.remove("closed"); }
+    else { p.body.setAttribute("hidden", "hidden"); p.sum.removeAttribute("hidden"); a.classList.add("closed"); }
+    p.btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function count(){
+    var n = arts.filter(function(a){ return !a.classList.contains("closed"); }).length;
+    var c = document.getElementById("entryCount");
+    if (c) c.textContent = n + " of " + arts.length + " open";
+  }
+  function remember(){
+    var o = {};
+    arts.forEach(function(a){ if (a.classList.contains("closed")) o[a.id] = 1; });
+    save(o);
+  }
+  var closed = load();
+  arts.forEach(function(a){
+    if (closed[a.id]) set(a, false);
+    var p = parts(a);
+    if (p.btn) p.btn.addEventListener("click", function(){
+      set(a, a.classList.contains("closed")); remember(); count();
+    });
+  });
+  function all(open){ arts.forEach(function(a){ set(a, open); }); remember(); count(); }
+  var ea = document.getElementById("expandAll"), ca = document.getElementById("collapseAll");
+  if (ea) ea.addEventListener("click", function(){ all(true); });
+  if (ca) ca.addEventListener("click", function(){ all(false); });
+  function openTarget(hash){
+    var m = /^#(e\d+)$/.exec(hash || "");
+    if (!m) return;
+    var a = document.getElementById(m[1]);
+    if (a && a.classList.contains("closed")){ set(a, true); remember(); count(); }
+  }
+  document.addEventListener("click", function(ev){
+    var l = ev.target.closest ? ev.target.closest('a[href^="#e"]') : null;
+    if (l) openTarget(l.getAttribute("href"));
+  }, true);
+  window.addEventListener("hashchange", function(){ openTarget(location.hash); });
+  openTarget(location.hash);
+  var rb = document.getElementById("resetBtn");
+  if (rb) rb.addEventListener("click", function(){ save({}); arts.forEach(function(a){ set(a, true); }); count(); });
+  count();
+})();
+</script>
+</main>
+<script>window.COURSE_NAV={"kicker": "3.1 Aggregate demand · slope and shifters", "title": "Module 17 · Aggregate Demand", "map": [{"label": "Course", "items": [{"href": "index.html", "label": "Home", "current": false}, {"href": "spec.html", "label": "Course specification", "current": false}]}, {"label": "Unit 1 · Basic Economic Concepts", "items": [{"href": "m01-student.html", "label": "Module 1 · Student guide", "current": false}, {"href": "m01-notes.html", "label": "Module 1 · Teaching notes", "current": false}, {"href": "m01-test.html", "label": "Module 1 · Test", "current": false}, {"href": "m02-student.html", "label": "Module 2 · Student guide", "current": false}, {"href": "m02-notes.html", "label": "Module 2 · Teaching notes", "current": false}, {"href": "m02-test.html", "label": "Module 2 · Test", "current": false}, {"href": "m03-student.html", "label": "Module 3 · Student guide", "current": false}, {"href": "m03-notes.html", "label": "Module 3 · Teaching notes", "current": false}, {"href": "m03-test.html", "label": "Module 3 · Test", "current": false}, {"href": "m04-student.html", "label": "Module 4 · Student guide", "current": false}, {"href": "m04-notes.html", "label": "Module 4 · Teaching notes", "current": false}, {"href": "m04-test.html", "label": "Module 4 · Test", "current": false}, {"href": "m05-student.html", "label": "Module 5 · Student guide", "current": false}, {"href": "m05-notes.html", "label": "Module 5 · Teaching notes", "current": false}, {"href": "m05-test.html", "label": "Module 5 · Test", "current": false}, {"href": "m06-student.html", "label": "Module 6 · Student guide", "current": false}, {"href": "m06-notes.html", "label": "Module 6 · Teaching notes", "current": false}, {"href": "m06-test.html", "label": "Module 6 · Test", "current": false}, {"href": "m07-student.html", "label": "Module 7 · Student guide", "current": false}, {"href": "m07-notes.html", "label": "Module 7 · Teaching notes", "current": false}, {"href": "m07-test.html", "label": "Module 7 · Test", "current": false}]}, {"label": "Unit 2 · Economic Indicators and the Business Cycle", "items": [{"href": "m10-student.html", "label": "Module 10 · Student guide", "current": false}, {"href": "m10-notes.html", "label": "Module 10 · Teaching notes", "current": false}, {"href": "m10-test.html", "label": "Module 10 · Test", "current": false}, {"href": "m11-student.html", "label": "Module 11 · Student guide", "current": false}, {"href": "m11-notes.html", "label": "Module 11 · Teaching notes", "current": false}, {"href": "m11-test.html", "label": "Module 11 · Test", "current": false}, {"href": "m12-student.html", "label": "Module 12 · Student guide", "current": false}, {"href": "m12-notes.html", "label": "Module 12 · Teaching notes", "current": false}, {"href": "m12-test.html", "label": "Module 12 · Test", "current": false}, {"href": "m13-student.html", "label": "Module 13 · Student guide", "current": false}, {"href": "m13-notes.html", "label": "Module 13 · Teaching notes", "current": false}, {"href": "m13-test.html", "label": "Module 13 · Test", "current": false}, {"href": "m14-student.html", "label": "Module 14 · Student guide", "current": false}, {"href": "m14-notes.html", "label": "Module 14 · Teaching notes", "current": false}, {"href": "m14-test.html", "label": "Module 14 · Test", "current": false}, {"href": "m15-student.html", "label": "Module 15 · Student guide", "current": false}, {"href": "m15-notes.html", "label": "Module 15 · Teaching notes", "current": false}, {"href": "m15-test.html", "label": "Module 15 · Test", "current": false}, {"href": "u02-gap.html", "label": "Unit 2 · Gap analysis", "current": false}]}, {"label": "Unit 3 · National Income and Price Determination", "items": [{"href": "m16-student.html", "label": "Module 16 · Student guide", "current": false}, {"href": "m16-notes.html", "label": "Module 16 · Teaching notes", "current": false}, {"href": "m16-lecture.html", "label": "Module 16 · Lecture", "current": false}, {"href": "m16-test.html", "label": "Module 16 · Test", "current": false}, {"href": "m17-student.html", "label": "Module 17 · Student guide", "current": true}, {"href": "m17-notes.html", "label": "Module 17 · Teaching notes", "current": false}, {"href": "m17-test.html", "label": "Module 17 · Test", "current": false}, {"label": "Module 18 · Aggregate Supply", "planned": true}, {"label": "Module 19 · Equilibrium in the AD–AS Model", "planned": true}, {"label": "Module 20 · Economic Policy and the AD–AS Model", "planned": true}, {"label": "Module 21 · Fiscal Policy and the Multiplier", "planned": true}, {"label": "Unit 3 · Gap analysis", "planned": true}]}, {"label": "Unit 4 · Financial Sector", "items": [{"label": "Module 22 · Saving, Investment and the Financial System", "planned": true}, {"label": "Module 23 · Definition and Measurement of Money", "planned": true}, {"label": "Module 24 · The Time Value of Money", "planned": true}, {"label": "Module 25 · Banking and Money Creation", "planned": true}, {"label": "Module 26 · The Federal Reserve System", "planned": true}, {"label": "Module 27 · The Federal Reserve: Monetary Policy", "planned": true}, {"label": "Module 28 · The Money Market", "planned": true}, {"label": "Module 29 · The Market for Loanable Funds", "planned": true}, {"label": "Unit 4 · Gap analysis", "planned": true}]}, {"label": "Unit 5 · Long-Run Consequences of Stabilization Policies", "items": [{"label": "Module 30 · Deficits and the Public Debt", "planned": true}, {"label": "Module 31 · Monetary Policy and the Interest Rate", "planned": true}, {"label": "Module 32 · Money, Output and Prices in the Long Run", "planned": true}, {"label": "Module 33 · Types of Inflation, Disinflation and Deflation", "planned": true}, {"href": "m34-student.html", "label": "Module 34 · Student guide", "current": false}, {"href": "m34-notes.html", "label": "Module 34 · Teaching notes", "current": false}, {"href": "m34-test.html", "label": "Module 34 · Test", "current": false}, {"label": "Modules 35–36 · Macroeconomic Schools of Thought", "planned": true}, {"label": "Modules 37–40 · Economic Growth", "planned": true}, {"label": "Unit 5 · Gap analysis", "planned": true}]}, {"label": "Unit 6 · Open Economy: International Trade and Finance", "items": [{"label": "Module 41 · Capital Flows and the Balance of Payments", "planned": true}, {"label": "Module 42 · The Foreign Exchange Market", "planned": true}, {"label": "Module 43 · Exchange Rate Policy", "planned": true}, {"label": "Modules 44–45 · Exchange Rates and Macroeconomic Policy", "planned": true}, {"label": "Unit 6 · Gap analysis", "planned": true}]}, {"label": "Practice exams", "items": [{"href": "practice-exam-units-1-2.html", "label": "Units 1–2 · Practice exam", "current": false}, {"label": "Units 3–4 · Practice exam", "planned": true}, {"label": "Units 5–6 · Practice exam", "planned": true}, {"label": "Full course · Practice exam", "planned": true}]}, {"label": "Interactive", "items": [{"label": "AD–AS explorer", "planned": true}, {"label": "Labour market rates", "planned": true}, {"label": "Money market and money creation", "planned": true}]}], "prev": {"href": "m16-test.html", "label": "Module 16 · Test"}, "next": {"href": "m17-notes.html", "label": "Module 17 · Teaching notes"}, "variants": [{"href": "m17-student.html", "label": "Student", "current": true}, {"href": "m17-notes.html", "label": "Notes", "current": false}, {"href": "m17-test.html", "label": "Test", "current": false}]};</script>
+<script src="assets/course.js"></script>
+</body>
+</html>
