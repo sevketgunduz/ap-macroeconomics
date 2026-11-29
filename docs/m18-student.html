@@ -1,0 +1,1562 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 18 · Aggregate Supply · AP Macroeconomics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/course.css">
+<style>.page .bar{position:static;background:none;backdrop-filter:none}.page .bar-in{max-width:none;padding-inline:0}.page .wrap{max-width:none;padding-inline:0;padding-block:0 24px}.page .masthead{padding-block:10px 24px}</style></head>
+<body>
+<main class="page">
+<style>
+
+
+:root{
+  --paper:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef1f6;
+  --ink:#15181f;
+  --ink-2:#4d5566;
+  --ink-3:#737c8e;
+  --rule:#d6dae2;
+  --rule-strong:#b3bac7;
+  --accent:#1d4e89;
+  --accent-soft:#e6edf7;
+  --down:#a3372a;
+  --down-soft:#fbeeeb;
+  --up:#1a6b55;
+  --up-soft:#e6f2ee;
+  --flag:#7a5310;
+  --flag-soft:#f8f0e0;
+  --shadow:0 1px 2px rgba(21,24,31,.06), 0 8px 24px rgba(21,24,31,.05);
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1218;
+    --surface:#171b23;
+    --surface-2:#1e232d;
+    --ink:#e8ebf1;
+    --ink-2:#a3adc0;
+    --ink-3:#7e8799;
+    --rule:#2c323d;
+    --rule-strong:#3c4351;
+    --accent:#7dabe2;
+    --accent-soft:#1a2634;
+    --down:#e5907f;
+    --down-soft:#2a1d1a;
+    --up:#6cc4a7;
+    --up-soft:#16291f;
+    --flag:#d8b169;
+    --flag-soft:#2a2418;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1218;
+  --surface:#171b23;
+  --surface-2:#1e232d;
+  --ink:#e8ebf1;
+  --ink-2:#a3adc0;
+  --ink-3:#7e8799;
+  --rule:#2c323d;
+  --rule-strong:#3c4351;
+  --accent:#7dabe2;
+  --accent-soft:#1a2634;
+  --down:#e5907f;
+  --down-soft:#2a1d1a;
+  --up:#6cc4a7;
+  --up-soft:#16291f;
+  --flag:#d8b169;
+  --flag-soft:#2a2418;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.65;
+  margin:0;
+}
+.wrap{max-width:820px;margin:0 auto;padding-inline:18px;padding-block:0 72px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:40;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.bar-in{
+  max-width:820px;margin:0 auto;padding-inline:18px;
+  display:flex;align-items:center;gap:14px;min-height:50px;flex-wrap:wrap;
+}
+.bar-title{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.progress{flex:1 1 140px;min-width:120px;display:flex;align-items:center;gap:9px}
+.progress-track{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.progress-num{font-family:var(--mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar button{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:5px 10px;border-radius:4px;cursor:pointer;
+}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- masthead ---------- */
+.masthead{padding-block:40px 28px;border-bottom:2px solid var(--ink)}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 12px;
+}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(30px,6.4vw,44px);
+  line-height:1.1;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em;
+}
+.standfirst{font-size:17.5px;color:var(--ink-2);margin:0;max-width:62ch}
+.source-line{
+  font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:18px;
+  display:flex;gap:6px 18px;flex-wrap:wrap;
+}
+
+h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(21px,3.8vw,26px);
+  line-height:1.25;margin:0 0 10px;text-wrap:balance;
+}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:26px 0 8px;letter-spacing:.01em}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.section{padding-block:34px 4px}
+
+.kicker{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 8px;
+}
+
+/* ---------- entries ---------- */
+.entry{padding-block:34px 10px;border-top:1px solid var(--rule)}
+.entry-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.entry-num{
+  font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.entry h2{margin:0;flex:1 1 auto;min-width:0}
+.mark{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;white-space:nowrap;
+}
+.mark.exam{background:var(--accent-soft);color:var(--accent)}
+.mark.bg{background:var(--surface-2);color:var(--ink-3)}
+.defn{
+  background:var(--surface);border-left:3px solid var(--accent);
+  padding:14px 16px;border-radius:0 5px 5px 0;margin:14px 0 16px;box-shadow:var(--shadow);
+}
+.defn p{margin:0}
+.defn .lbl{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.reading{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:-6px 0 16px}
+
+.watch{
+  background:var(--down-soft);border:1px solid color-mix(in srgb, var(--down) 28%, transparent);
+  border-radius:5px;padding:13px 16px;margin:18px 0;
+}
+.watch p{margin:0;font-size:15.3px}
+.watch b{color:var(--down)}
+
+.notinbook{
+  background:var(--flag-soft);border:1px dashed color-mix(in srgb, var(--flag) 48%, transparent);
+  border-radius:5px;padding:13px 16px;margin:16px 0;
+}
+.notinbook p{margin:0;font-size:15.3px}
+.notinbook b{color:var(--flag)}
+
+.examples{margin:18px 0;display:flex;flex-direction:column;gap:12px}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.ex-n{
+  font-family:var(--mono);font-size:11px;font-weight:600;color:var(--ink-3);
+  border:1px solid var(--rule-strong);border-radius:3px;padding:1px 6px;margin-top:3px;white-space:nowrap;
+}
+.ex p{margin:0;font-size:15.3px}
+.ex .who{font-weight:600;color:var(--ink)}
+
+.connects{font-size:15.3px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:12px;margin-top:6px}
+.connects b{color:var(--ink)}
+
+/* ---------- check yourself ---------- */
+.check{margin:20px 0 6px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.check > .lbl{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);display:block;margin-bottom:10px;
+}
+.q{margin-bottom:12px}
+.q:last-child{margin-bottom:0}
+.q > p{margin:0 0 7px;font-size:15.3px}
+.q .qn{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:13.5px;margin-right:4px}
+details.reveal{border-top:1px dashed var(--rule)}
+details.reveal > summary{
+  list-style:none;cursor:pointer;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:7px 0 0;
+}
+details.reveal > summary::-webkit-details-marker{display:none}
+details.reveal > summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.reveal[open] > summary::before{content:"▾ "}
+details.reveal > summary:hover{text-decoration:underline}
+details.reveal .ans{font-size:15.3px;color:var(--ink-2);padding:6px 0 4px}
+details.reveal .ans p{margin:0 0 8px}
+details.reveal .ans p:last-child{margin:0}
+
+.got{
+  display:flex;align-items:center;gap:8px;margin-top:16px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+  cursor:pointer;user-select:none;
+}
+.got input{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:18px 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);background:var(--surface-2);font-weight:600;
+}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.tight td,.tight th{padding:8px 12px;font-size:14.5px}
+
+/* ---------- widgets ---------- */
+.widget{
+  background:var(--surface);border:1px solid var(--rule-strong);border-radius:8px;
+  padding:18px;margin:26px 0;box-shadow:var(--shadow);
+}
+.widget-title{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 4px;
+}
+.widget h3{margin-top:0}
+.widget-note{font-size:14.5px;color:var(--ink-2);margin:12px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1218}
+
+.cyclefig{width:100%;height:auto;display:block;overflow:visible}
+.figcap{font-size:14.5px;color:var(--ink-2);margin:10px 0 0;min-height:3em}
+.figcap b{color:var(--ink)}
+
+.svg-dim{opacity:.22;transition:opacity .2s}
+.svg-lit{opacity:1;transition:opacity .2s}
+
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:14px 0}
+.field label{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.field input[type=number]{
+  width:100%;font-family:var(--mono);font-size:16px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:5px;background:var(--paper);color:var(--ink);
+}
+.field input[type=range]{width:100%;accent-color:var(--accent)}
+.field input:focus-visible,.chip:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}
+.ro{background:var(--surface-2);padding:12px 14px}
+.ro .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:3px}
+.ro .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ro .v.hl{color:var(--accent)}
+
+/* ---------- quiz ---------- */
+.mcq{border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}
+.mcq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.mcq .stem{font-size:15.6px;margin:0 0 12px}
+.mcq .stem .qn{font-family:var(--mono);font-weight:600;color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  font-family:var(--sans);font-size:15.2px;line-height:1.5;color:var(--ink);
+  background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 13px;cursor:pointer;transition:border-color .15s,background .15s;
+}
+.opt:hover{border-color:var(--accent)}
+.opt .ltr{font-family:var(--mono);font-weight:600;color:var(--ink-3);flex:0 0 auto}
+.opt .why{display:block;font-size:14.3px;color:var(--ink-2);margin-top:6px}
+.opt[data-state="right"]{border-color:var(--up);background:var(--up-soft)}
+.opt[data-state="right"] .ltr{color:var(--up)}
+.opt[data-state="wrong"]{border-color:var(--down);background:var(--down-soft)}
+.opt[data-state="wrong"] .ltr{color:var(--down)}
+.opt[disabled]{cursor:default}
+.score{
+  font-family:var(--mono);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--rule-strong);border-radius:6px;padding:11px 14px;margin-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;
+}
+.score b{color:var(--ink);font-size:15px}
+
+.frq{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:15px 17px;margin:16px 0}
+.frq .stem{margin:0 0 6px;font-size:15.6px}
+.frq .pts{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rubric{margin:8px 0 0;padding:0;list-style:none}
+.rubric li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:7px 0;border-top:1px dotted var(--rule);font-size:15.2px}
+.rubric li .pt{font-family:var(--mono);font-size:11.5px;color:var(--up);white-space:nowrap;padding-top:3px}
+
+.closing{background:var(--accent-soft);border-radius:8px;padding:20px 22px;margin-top:28px}
+.closing h2{margin-top:0}
+.closing ol{margin:0;padding-left:20px}
+.closing li{margin-bottom:10px;font-size:15.5px}
+.closing li:last-child{margin-bottom:0}
+
+.toc{columns:2 220px;column-gap:26px;margin:16px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc .n{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.toc .m{font-size:11px;color:var(--ink-3);margin-left:5px}
+
+.footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media print{
+  .bar,.got,.chips{display:none}
+  body{background:#fff}
+  details.reveal > *{display:block!important}
+  .entry{break-inside:avoid-page}
+}
+@media (max-width:520px){
+  .toc{columns:1}
+  .ro .v{font-size:19px}
+}
+
+/* ---------- Module 3 supplement ---------- */
+.mark.flag{background:var(--flag-soft);color:var(--flag)}
+.ppc-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.ppc-wrap{grid-template-columns:1fr 210px}}
+.ppc-svg{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px;cursor:crosshair;touch-action:none}
+.ppc-side{display:flex;flex-direction:column;gap:10px}
+.status{font-family:var(--mono);font-size:12.5px;padding:9px 11px;border-radius:5px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);line-height:1.45}
+.status[data-s="on"]{border-color:color-mix(in srgb,var(--up) 45%,transparent);background:var(--up-soft);color:var(--up)}
+.status[data-s="in"]{border-color:var(--rule-strong);color:var(--ink-2)}
+.status[data-s="out"]{border-color:color-mix(in srgb,var(--down) 45%,transparent);background:var(--down-soft);color:var(--down)}
+.ppc-legend{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.6}
+.ppc-legend b{color:var(--ink-2);font-weight:600}
+.chips.tight{gap:6px}
+.tbl{overflow-x:auto;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0}
+.sumtable th,.sumtable td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+.sumtable th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.sumtable td.mk{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--accent)}
+.sumtable td.mk.bgm{color:var(--ink-3)}
+.sumtable td.mk.flagm{color:var(--flag)}
+.final{background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.final ol{margin:0;padding-left:20px}
+.final li{margin:0 0 9px}
+.final li:last-child{margin-bottom:0}
+
+/* ---------- PPC explorer svg ---------- */
+.ppc-svg .ax{stroke:var(--ink);stroke-width:1.6}
+.ppc-svg .tick{stroke:var(--ink-3);stroke-width:1.1}
+.ppc-svg .tl{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ppc-svg .al{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.ppc-svg .curve{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.ppc-svg .ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.8;stroke-dasharray:6 5}
+.ppc-svg .cl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.ppc-svg .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.ppc-svg .pt{stroke:var(--surface);stroke-width:2}
+.ppc-svg .pt-on{fill:var(--up)}
+.ppc-svg .pt-in{fill:var(--ink-3)}
+.ppc-svg .pt-out{fill:var(--down)}
+
+
+/* ---------- Module 4 supplement ---------- */
+.two-panel{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (min-width:640px){.ca-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ca-grid .field{display:flex;flex-direction:column;gap:5px}
+.ca-grid .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.ca-grid .field b{color:var(--ink-2);font-weight:600;text-transform:none;letter-spacing:0}
+.ca-grid input{font-family:var(--mono);font-size:15px;padding:7px 9px;width:100%;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.ca-grid input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.catab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px}
+.catab th,.catab td{border-bottom:1px solid var(--rule);padding:7px 9px;text-align:left}
+.catab th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600}
+.catab td.v{font-family:var(--mono);color:var(--ink)}
+.catab td.win{font-family:var(--mono);color:var(--up);font-weight:600}
+.dealrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 12px}
+.dealrow .field{display:flex;flex-direction:column;gap:5px;min-width:190px;flex:1}
+.dealrow .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.dealrow input{font-family:var(--mono);font-size:16px;padding:8px 10px;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.line-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.line-svg g[hidden]{display:none}
+.line-svg .band{fill:var(--up-soft);stroke:none}
+.line-svg .axl{stroke:var(--ink);stroke-width:1.6}
+.line-svg .tk{stroke:var(--ink-3);stroke-width:1.1}
+.line-svg .tlb{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.line-svg .edge{stroke:var(--up);stroke-width:2}
+.line-svg .edgel{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--up)}
+.line-svg .prop{stroke:var(--accent);stroke-width:2.4}
+.line-svg .propbad{stroke:var(--down);stroke-width:2.4}
+.line-svg .propl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.line-svg .propl.bad{fill:var(--down)}
+.two-panel .ax{stroke:var(--ink);stroke-width:1.6}
+.two-panel .tick{stroke:var(--ink-3);stroke-width:1.1}
+.two-panel .tl{font-family:var(--mono);font-size:10.5px;fill:var(--ink-3)}
+.two-panel .al{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink-2)}
+.two-panel .ph{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.two-panel .curve{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}
+.two-panel .slope{font-family:var(--mono);font-size:11px;fill:var(--accent)}
+.two-panel .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.two-panel .pt{stroke:var(--surface);stroke-width:2}
+.two-panel .pt-on{fill:var(--ink-2)}
+.two-panel .pt-out{fill:var(--up)}
+.two-panel .ptl{font-family:var(--mono);font-size:11px;fill:var(--ink-2)}
+.two-panel .ptl.good{fill:var(--up);font-weight:600}
+
+</style>
+<style>
+/* Module 5 additions: the movement-or-shift sorter */
+.sortrow{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;margin:0 0 10px;
+  background:var(--surface)}
+.sortrow .stem{margin:0 0 10px}
+.sortrow .opts{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.sortrow .opt{flex:1 1 220px;justify-content:center;text-align:center}
+.sortrow .why{display:block;margin:10px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.sortrow[data-done] .opt{cursor:default}
+#sorter-reset{font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer}
+#sorter-reset:hover{border-color:var(--accent);color:var(--accent)}
+</style>
+<style>
+/* Module 18 additions: the two-panel aggregate supply diagram, the drill's three answers */
+.as-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.as-svg g[hidden]{display:none}
+.as-svg .ax{stroke:var(--ink);stroke-width:1.5;fill:none}
+.as-svg .gl{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.as-svg .curve{stroke:var(--accent);stroke-width:3;fill:none}
+.as-svg .curve2{stroke:var(--down);stroke-width:3;stroke-dasharray:8 5;fill:none}
+.as-svg .arr{stroke:var(--flag);stroke-width:2;fill:none}
+.as-svg .pt{fill:var(--flag);stroke:var(--paper);stroke-width:2}
+.as-svg .tk{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.as-svg .rl{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink)}
+.as-svg .cl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink)}
+.as-svg .ptl{font-family:var(--mono);font-size:11px;font-weight:600;fill:var(--ink)}
+.as-svg .ttl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink-2)}
+.sortrow .opts .opt{flex:1 1 150px}
+</style>
+<style id="entry-toggle-css">
+/* collapsible term entries: build/collapsible.py */
+:where(button.entry-toggle){padding:0;margin:0}
+button.entry-toggle{font:inherit;color:inherit;background:none;border:0;width:100%;text-align:left;cursor:pointer}
+button.entry-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+button.entry-toggle::after{content:"\25BE";margin-left:auto;align-self:center;font-family:var(--mono);font-size:15px;color:var(--ink-3);padding-left:8px}
+.entry.closed button.entry-toggle::after{content:"\25B8"}
+.entry-sum{margin:2px 0 0;color:var(--ink-2);font-size:.97em}
+.entry-sum .entry-sum-l{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-right:8px}
+.entry-body[hidden],.entry-sum[hidden]{display:none!important}
+.entry.closed{padding-bottom:14px}
+.entry-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 18px}
+.entry-tools button{font:600 13px var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--rule-strong);border-radius:999px;padding:6px 14px;cursor:pointer}
+.entry-tools button:hover{border-color:var(--accent);color:var(--accent)}
+.entry-tools .entry-count{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-left:4px}
+@media print{.entry-body[hidden]{display:block!important}.entry-sum,.entry-tools{display:none!important}button.entry-toggle::after{content:none}}
+</style>
+
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="bar-title">Macro &middot; Module 18</span>
+    <span class="progress">
+      <span class="progress-track"><span class="progress-fill" id="pfill"></span></span>
+      <span class="progress-num" id="pnum">0 / 17</span>
+    </span>
+    <button type="button" id="resetBtn">Reset progress</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+<p class="eyebrow">AP Macroeconomics &middot; Unit 3 &middot; Student guide</p>
+  <h1>Aggregate Supply</h1>
+  <p class="standfirst">Seventeen terms from Module 18 of <i>Krugman&rsquo;s Economics for AP</i>: why the short-run
+  aggregate supply curve slopes up, what shifts it, why the long-run curve is vertical, and how the economy gets
+  from one to the other &mdash; plus the framework links your exam uses and this module leaves out: inflationary
+  expectations, full-employment output, the production possibilities curve and the short-run trade-off.</p>
+  <div class="source-line">
+    <span>Textbook pages 179&ndash;189</span><span>&middot;</span><span>17 terms</span><span>&middot;</span>
+    <span>Topics 3.3&ndash;3.4</span><span>&middot;</span><span>2 curves, 4 shifters</span>
+  </div>
+<section class="section" id="howto">
+  <h2>How to use this guide</h2>
+  <p>Read Module 18 in your textbook first. Entries 1 to 7 are the short-run curve and why it slopes up; entries 8
+  to 12 are what shifts it; entries 13 to 16 are the long-run curve and the road back to it; entry 17 is
+  background.</p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <tbody>
+        <tr><td><span class="mark exam">&#9733; Exam</span></td><td><b>Exam term.</b> Define it, explain it and draw it. Sixteen of these.</td></tr>
+        <tr><td><span class="mark bg">&#9675; Background</span></td><td><b>Background.</b> Worth knowing, not tested. One of these.</td></tr>
+        <tr><td><span class="mark flag">&#9873; Not in the textbook</span></td><td><b>Learn it from here.</b> Your exam needs it and Module 18 does not have it. Five entries carry this flag.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>Every entry ends with two <b>Check yourself</b> questions. Answer them before opening the
+      answer, then tick <b>Got it</b>.</li>
+    <li>Use the diagram below with entries 6, 8, 13 and 15. Press every button and watch which curve moves.</li>
+    <li>Do the drill after entry 12, and again at the end.</li>
+  </ul>
+  <div class="flag">
+    <p><b>Two questions decide most AS answers.</b> Short run or long run? In the short run SRAS slopes up; in the
+    long run LRAS is vertical at full-employment output. Did the <b>price level</b> change, or did <b>costs</b>?
+    The price level moves the economy along SRAS; a change in costs shifts it.</p>
+  </div>
+</section>
+
+<!-- ============ THE AS DIAGRAM ============ -->
+<section class="section" id="diagram">
+  <h2>Short run and long run</h2>
+  <p>Left: your textbook&rsquo;s short-run curve, through 1929 and 1933. Right: its long-run curve at $800 billion.
+  The first four buttons work on the short run, the last two on the long run.</p>
+
+  <div class="widget">
+    <div class="widget-title">Choose a change</div>
+    <div class="chips">
+      <button type="button" class="chip" aria-pressed="false" data-show="base">1929</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="down">Price level falls</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="left">Oil price rises</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="right">Productivity rises</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="half">All prices halve</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="grow">Economy grows</button>
+    </div>
+<svg id="asfig" class="as-svg" viewBox="0 0 760 380" role="img" aria-label="Short-run and long-run aggregate supply, with movements along and shifts of each curve">
+<text class="ttl" x="225.0" y="20" text-anchor="middle">Short run</text>
+<path class="ax" d="M60 40 V320 H360"></path>
+<text class="tk" x="60.0" y="336" text-anchor="middle">0</text>
+<text class="tk" x="156.7" y="336" text-anchor="middle">400</text>
+<text class="tk" x="253.3" y="336" text-anchor="middle">800</text>
+<text class="tk" x="350.0" y="336" text-anchor="middle">1200</text>
+<text class="tk" x="54" y="324.0" text-anchor="end">0</text>
+<text class="tk" x="54" y="256.5" text-anchor="end">4</text>
+<text class="tk" x="54" y="189.0" text-anchor="end">8</text>
+<text class="tk" x="54" y="121.5" text-anchor="end">12</text>
+<text class="tk" x="54" y="54.0" text-anchor="end">16</text>
+<text class="rl" x="20" y="36">Price level</text>
+<text class="rl" x="360" y="358" text-anchor="end">Real GDP ($ billions)</text>
+<text class="ttl" x="605.0" y="20" text-anchor="middle">Long run</text>
+<path class="ax" d="M440 40 V320 H740"></path>
+<text class="tk" x="440.0" y="336" text-anchor="middle">0</text>
+<text class="tk" x="536.7" y="336" text-anchor="middle">400</text>
+<text class="tk" x="730.0" y="336" text-anchor="middle">1200</text>
+<text class="tk" x="434" y="324.0" text-anchor="end">0</text>
+<text class="tk" x="434" y="256.5" text-anchor="end">4</text>
+<text class="tk" x="434" y="189.0" text-anchor="end">8</text>
+<text class="tk" x="434" y="121.5" text-anchor="end">12</text>
+<text class="tk" x="434" y="54.0" text-anchor="end">16</text>
+<text class="rl" x="400" y="36">Price level</text>
+<text class="rl" x="740" y="358" text-anchor="end">Real GDP ($ billions)</text>
+<path class="curve" d="M156.7 241.9 L313.8 128.4"></path>
+<text class="cl" x="164.7" y="259.9">SRAS1</text>
+<path class="curve" d="M633.3 56.8 V309.9"></path>
+<text class="cl" x="627.3" y="293.0" text-anchor="end">LRAS1</text>
+<text class="tk" x="633.3" y="336" text-anchor="middle">YP</text>
+<g id="as-base" hidden>
+<path class="gl" d="M60 141.1 H296.1 V320"></path>
+<circle class="pt" cx="296.1" cy="141.1" r="6"></circle>
+<text class="ptl" x="305.1" y="132.1" text-anchor="start">(977, 10.6)</text>
+</g>
+<g id="as-down" hidden>
+<path class="arr" d="M296.1 141.1 L233.0 186.7"></path>
+<path class="gl" d="M60 141.1 H296.1 V320"></path>
+<circle class="pt" cx="296.1" cy="141.1" r="6"></circle>
+<text class="ptl" x="305.1" y="132.1" text-anchor="start">(977, 10.6)</text>
+<path class="gl" d="M60 186.7 H233.0 V320"></path>
+<circle class="pt" cx="233.0" cy="186.7" r="6"></circle>
+<text class="ptl" x="242.0" y="177.7" text-anchor="start">(716, 7.9)</text>
+</g>
+<g id="as-left" hidden>
+<path class="curve2" d="M132.5 241.9 L289.6 128.4"></path>
+<text class="cl" x="126.5" y="245.9" text-anchor="end">SRAS2</text>
+<path class="arr" d="M288.1 161.1 H279.9"></path>
+<path class="gl" d="M60 141.1 H271.9 V320"></path>
+<circle class="pt" cx="271.9" cy="141.1" r="6"></circle>
+<text class="ptl" x="280.9" y="132.1" text-anchor="start">(877, 10.6)</text>
+</g>
+<g id="as-right" hidden>
+<path class="curve2" d="M180.8 241.9 L337.9 128.4"></path>
+<text class="cl" x="333.9" y="114.4" text-anchor="end">SRAS3</text>
+<path class="arr" d="M304.1 161.1 H312.3"></path>
+<path class="gl" d="M60 141.1 H320.3 V320"></path>
+<circle class="pt" cx="320.3" cy="141.1" r="6"></circle>
+<text class="ptl" x="329.3" y="132.1" text-anchor="start">(1,077, 10.6)</text>
+</g>
+<g id="as-half" hidden>
+<path class="arr" d="M647.3 66.9 V193.4"></path>
+<path class="gl" d="M440 66.9 H633.3 V320"></path>
+<circle class="pt" cx="633.3" cy="66.9" r="6"></circle>
+<text class="ptl" x="624.3" y="57.9" text-anchor="end">(800, 15)</text>
+<path class="gl" d="M440 193.4 H633.3 V320"></path>
+<circle class="pt" cx="633.3" cy="193.4" r="6"></circle>
+<text class="ptl" x="624.3" y="184.4" text-anchor="end">(800, 7.5)</text>
+</g>
+<g id="as-grow" hidden>
+<path class="curve2" d="M657.5 56.8 V309.9"></path>
+<text class="cl" x="663.5" y="60.8">LRAS2</text>
+<path class="arr" d="M639.3 252.5 H651.5"></path>
+<path class="gl" d="M440 66.9 H657.5 V320"></path>
+<circle class="pt" cx="657.5" cy="66.9" r="6"></circle>
+<text class="ptl" x="648.5" y="57.9" text-anchor="end">(900, 15)</text>
+</g>
+</svg>
+    <div class="readouts">
+      <div class="ro"><span class="k">Price level</span><span class="v" id="ro0">&ndash;</span></div>
+      <div class="ro"><span class="k">Real GDP supplied</span><span class="v" id="ro1">&ndash;</span></div>
+      <div class="ro"><span class="k">Curve</span><span class="v" id="ro2">&ndash;</span></div>
+      <div class="ro"><span class="k">What happened</span><span class="v hl" id="ro3">&ndash;</span></div>
+    </div>
+    <p class="figcap" id="pcap"></p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>The 17 terms</h2>
+</section>
+<div class="entry-tools" id="entryTools"><button type="button" id="expandAll">Expand all</button><button type="button" id="collapseAll">Collapse all</button><span class="entry-count" id="entryCount"></span></div>
+
+<article class="entry" id="e1">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e1-body"><span class="entry-num">01</span><h2>The aggregate supply curve</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A curve showing the relationship between the price level and the quantity of real GDP producers are willing to supply.</p>
+  <div class="entry-body" id="e1-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A curve showing the relationship between the <b>price level</b> and the quantity of <b>real GDP producers are willing to supply</b>.</p></div>
+  <p class="reading">Textbook page 179, margin.</p>
+
+  <p>It is the supply side of the whole economy: all producers of final goods and services together. The axes are the same as for aggregate demand &mdash; price level up the side, real GDP along the bottom.</p>
+
+  <p>There are two aggregate supply curves, because producers respond differently in the <b>short run</b> and the <b>long run</b> (entry 2).</p>
+
+  <div class="watch"><p><b>Watch out.</b> Label the axes <b>Price level</b> and <b>Real GDP</b>, as for aggregate demand.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">1929&ndash;33.</span> The price level fell 26%, real GDP fell 27% and unemployment rose from 3% to 25%: the economy moved down its short-run aggregate supply curve.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Figure 18.1&rsquo;s points.</span> From 10.6 to 7.9 the price level fell 25.5%; from $977 billion to $716 billion real GDP fell <b>26.7%</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Every producer at once.</span> Farms, factories, shops and hospitals: the total they will produce at each price level.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It comes in two versions, set by <a href="#e2">the short run and the long run</a> (entry 2): the <a href="#e6">short-run curve</a> (entry 6) and the <a href="#e13">long-run curve</a> (entry 13).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">1.1</span> What goes on the axes of an aggregate supply graph?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Price level up the side, real GDP along the bottom.</p></div></details></div>
+    <div class="q"><p><span class="qn">1.2</span> Why are there two aggregate supply curves?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Because producers respond differently in the short run, when some costs are fixed, and in the long run, when all prices and wages adjust.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got1"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e2">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e2-body"><span class="entry-num">02</span><h2>The short run and the long run</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>In the short run some input prices &mdash; above all nominal wages &mdash; are fixed.</p>
+  <div class="entry-body" id="e2-body">
+  <div class="defn"><span class="lbl">Definition</span><p>In the <b>short run</b> some input prices &mdash; above all <b>nominal wages</b> &mdash; are fixed. In the <b>long run</b> all prices and wages are <b>fully flexible</b>.</p></div>
+  <p class="reading">Textbook pages 180 and 184.</p>
+
+  <p>Wages are set by contracts and habits that last months or years. Until they are renegotiated, a change in the prices firms receive is not matched by a change in their costs.</p>
+
+  <p>In the long run contracts are renewed and every price, including wages, catches up. How long that takes is what separates the short run from the long run.</p>
+
+  <div class="watch"><p><b>Watch out.</b> The short run is not a fixed number of months. It lasts as long as wages and some other input prices have not adjusted.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 180.</span> Nominal wages <i>&ldquo;cannot be sticky forever: ultimately, formal contracts and informal agreements will be renegotiated&rdquo;</i>.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A 3-year contract.</span> A union agrees a wage of $20 an hour for three years. If prices rise 6% next year, the wage stays at $20 until the contract ends: that is the short run for this firm.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Rent.</span> A shop&rsquo;s rent is fixed for five years. A boom in sales raises its profit now; the landlord raises the rent only when the lease ends.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It gives the two versions of the <a href="#e1">aggregate supply curve</a> (entry 1). Fixed costs in the short run come from <a href="#e3">nominal wages</a> (entry 3) and <a href="#e4">sticky prices</a> (entry 4); in the long run the <a href="#e13">curve is vertical</a> (entry 13).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">2.1</span> What makes the short run short?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Some input prices, especially nominal wages, have not yet adjusted.</p></div></details></div>
+    <div class="q"><p><span class="qn">2.2</span> In the long run, which prices are flexible?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>All of them, including nominal wages.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got2"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e3">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e3-body"><span class="entry-num">03</span><h2>Nominal wage</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The dollar amount of the wage paid &mdash; including employer-paid benefits such as health care and retirement.</p>
+  <div class="entry-body" id="e3-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>dollar amount</b> of the wage paid &mdash; including employer-paid benefits such as health care and retirement.</p></div>
+  <p class="reading">Textbook page 180, margin.</p>
+
+  <p>Wages are usually the largest cost a firm cannot change quickly. They are set in dollars, by contract or by custom, some time in advance.</p>
+
+  <p>Because they are fixed in dollars, a change in the price level changes how much each dollar of wage costs the firm compared with what it sells for.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Employer-paid health insurance counts as part of the nominal wage. A rise in it raises costs just like a pay rise.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 183.</span> An economy-wide rise in employer-paid health premiums is, for employers, the same as a rise in nominal wages.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Pay plus benefits.</span> $18 an hour in pay plus $3 an hour of employer-paid insurance is a nominal wage cost of <b>$21</b> an hour.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A pay slip.</span> The number in dollars on your pay slip is your nominal wage. What it buys depends on prices.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Its stickiness defines <a href="#e2">the short run</a> (entry 2) and makes it <a href="#e4">sticky</a> (entry 4); a change in it <a href="#e10">shifts SRAS</a> (entry 10).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">3.1</span> Is employer-paid health insurance part of the nominal wage?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Yes. To the employer it is part of what a worker costs.</p></div></details></div>
+    <div class="q"><p><span class="qn">3.2</span> Pay of $15 an hour plus $2 an hour of benefits. What is the nominal wage cost?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>$17</b> an hour.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got3"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e4">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e4-body"><span class="entry-num">04</span><h2>Sticky wages and sticky prices</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Sticky wages are nominal wages slow to fall even with high unemployment and slow to rise even with labor shortages.</p>
+  <div class="entry-body" id="e4-body">
+  <div class="notinbook"><p><b>&#9873; Partly not in this module &mdash; learn it from here.</b> Your textbook explains <b>sticky wages</b>. Your exam says the curve slopes up because of sticky wages <b>and sticky prices</b>; this entry adds the prices.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p><b>Sticky wages</b> are nominal wages slow to fall even with high unemployment and slow to rise even with labor shortages. <b>Sticky prices</b> are prices of goods and inputs that firms change only slowly.</p></div>
+  <p class="reading">Textbook page 180, margin, for sticky wages.</p>
+
+  <p>Firms rarely cut pay in a downturn, for fear of resentment, and rarely raise it in a boom until they risk losing workers. So wages lag behind events.</p>
+
+  <p>Many prices lag too: prices are printed in catalogues and menus, set in contracts with suppliers, and changed only now and then. Firms with <b>pricing power</b> raise prices when demand is strong and cut them when it is weak. Sticky wages and sticky prices together are why the short-run curve slopes up.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Sticky does not mean fixed for ever. Wages and prices do adjust in the long run.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 180.</span> Companies usually will not reduce wages in poor times, unless the downturn is long and severe, for fear of generating worker resentment.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A menu.</span> A restaurant reprints its menu once a year. Costs rise 3% in March; its prices stay the same until the new menu in December.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A supplier contract.</span> A car maker buys steel at a price fixed for twelve months, whatever happens to the price of steel meanwhile.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> They come from <a href="#e3">nominal wages</a> (entry 3) and define <a href="#e2">the short run</a> (entry 2). They are why <a href="#e5">profit per unit</a> changes with the price level (entry 5).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">4.1</span> Why are wages slow to fall in a recession?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Firms fear worker resentment, and many wages are set by contract.</p></div></details></div>
+    <div class="q"><p><span class="qn">4.2</span> Name the two kinds of stickiness that make the short-run curve slope up.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Sticky wages and sticky prices.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got4"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e5">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e5-body"><span class="entry-num">05</span><h2>Profit per unit and the upward slope</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Profit per unit = price per unit &minus; production cost per unit.</p>
+  <div class="entry-body" id="e5-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Profit per unit = price per unit &minus; production cost per unit.</b> When the price level rises and costs are stuck, profit per unit rises, so firms supply more.</p></div>
+  <p class="reading">Textbook pages 180&ndash;181, equation 18-1.</p>
+
+  <p>A firm asks whether each unit is worth producing. If its price rises and its wage bill does not, each unit earns more, and producing more pays.</p>
+
+  <p>If the price level falls and costs stay put, profit per unit shrinks and firms cut output. Either way, price level and output move together in the short run: the curve slopes up.</p>
+
+  <div class="watch"><p><b>Watch out.</b> The slope depends on costs <b>not</b> moving with prices. If costs rose in step, profit per unit would not change &mdash; that is the long run.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 180.</span> Production cost per unit does not fall in proportion when the price level falls, so profit per unit declines and firms reduce the quantity supplied.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A rise of 10%.</span> Price $10, cost $8: profit $2 a unit. The price rises 10% to $11 while costs stay at $8: profit is now <b>$3</b>, half as much again.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A bakery.</span> Bread prices rise across the country; the bakery&rsquo;s staff are on last year&rsquo;s wages. It opens an extra shift.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It rests on <a href="#e4">sticky wages and prices</a> (entry 4) and gives the <a href="#e6">short-run curve</a> its slope (entry 6). Anything else that changes it <a href="#e8">shifts</a> the curve (entry 8).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">5.1</span> Price $20, cost $15. The price rises to $22; the cost does not change. What happens to profit per unit?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It rises from $5 to <b>$7</b>, so the firm supplies more.</p></div></details></div>
+    <div class="q"><p><span class="qn">5.2</span> Why does the short-run curve slope up?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A higher price level raises profit per unit while costs are sticky, so firms produce more.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got5"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e6">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e6-body"><span class="entry-num">06</span><h2>The short-run aggregate supply curve</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>An upward-sloping curve showing the price level against the real GDP supplied in the short run, when many production costs, especially nominal wages, are fixed.</p>
+  <div class="entry-body" id="e6-body">
+  <div class="defn"><span class="lbl">Definition</span><p>An <b>upward-sloping</b> curve showing the price level against the real GDP supplied in the short run, when many production costs, especially nominal wages, are fixed.</p></div>
+  <p class="reading">Textbook page 181, margin and Figure 18.1.</p>
+
+  <p>A higher price level brings more output; a lower one brings less. A change in the price level moves the economy <b>along</b> the curve.</p>
+
+  <p>Your textbook draws it through the U.S. data: from 1929 to 1933 the economy slid down it as prices and output fell together.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A change in the price level is a movement <b>along</b> SRAS, never a shift of it.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 18.1.</span> 1929: price level 10.6, real GDP $977 billion. 1933: 7.9 and $716 billion.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> From 1929 to 1933 the price level fell 2.7 points and real GDP supplied fell by <b>$261 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Your AP Review, question 1(a).</span> A rise in the consumer price index leads producers to increase output: a movement along SRAS.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the short-run <a href="#e1">aggregate supply curve</a> (entry 1); its slope is <a href="#e5">entry 5</a>; moving along it moves employment (<a href="#e7">entry 7</a>); its shifts are <a href="#e8">entry 8</a>.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">6.1</span> The price level rises. Does SRAS shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. The economy moves up along SRAS and output rises.</p></div></details></div>
+    <div class="q"><p><span class="qn">6.2</span> Why does SRAS slope up?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Because with sticky wages and prices, a higher price level raises profit per unit.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got6"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e7">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e7-body"><span class="entry-num">07</span><h2>Moving along SRAS: output, jobs and unemployment</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Moving up SRAS, the price level and output both rise, so firms hire more and unemployment falls.</p>
+  <div class="entry-body" id="e7-body">
+  <div class="notinbook"><p><b>&#9873; Not in this module &mdash; learn it from here.</b> Your textbook shows output and unemployment moving together in 1929&ndash;33 but never says what it means: in the short run, higher prices go with lower unemployment.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>Moving <b>up</b> SRAS, the price level and output both rise, so firms hire more and <b>unemployment falls</b>. In the short run, higher inflation goes with lower unemployment &mdash; a <b>short-run trade-off</b>.</p></div>
+  <p class="reading">Textbook page 179, for the data. The trade-off is not in this module.</p>
+
+  <p>More output needs more workers. With the labor force unchanged, more people employed means fewer unemployed.</p>
+
+  <p>Moving <b>down</b> SRAS runs the other way: lower prices, less output, more unemployment &mdash; exactly the Great Depression. You will meet this trade-off again as the short-run Phillips curve in Unit 5.</p>
+
+  <div class="watch"><p><b>Watch out.</b> The trade-off holds only in the <b>short run</b>. In the long run there is none (entry 13).</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">1929&ndash;33.</span> As the economy moved down SRAS, real GDP fell 27% and unemployment rose from 3% to <b>25%</b>.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A small boom.</span> Prices rise 3% and firms raise output 2%; they hire, and unemployment falls from 6% to 5%.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A busy summer.</span> Demand is strong, prices are rising, and every shop has a &ldquo;help wanted&rdquo; sign.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is what a movement along the <a href="#e6">short-run curve</a> (entry 6) means for jobs. In the long run it disappears (<a href="#e13">entry 13</a>).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">7.1</span> Moving up SRAS, what happens to unemployment?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It <b>falls</b>, because firms produce more and hire more.</p></div></details></div>
+    <div class="q"><p><span class="qn">7.2</span> Is there a trade-off between inflation and unemployment in the long run?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No &mdash; only in the short run.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got7"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e8">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e8-body"><span class="entry-num">08</span><h2>Shifts of SRAS: increases and decreases</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A decrease in short-run aggregate supply shifts SRAS left: less is supplied at every price level.</p>
+  <div class="entry-body" id="e8-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>decrease</b> in short-run aggregate supply shifts SRAS <b>left</b>: less is supplied at every price level. An <b>increase</b> shifts it <b>right</b>. Anything that changes <b>production costs</b> shifts it.</p></div>
+  <p class="reading">Textbook pages 181&ndash;184, Figure 18.2 and Table 18.1.</p>
+
+  <p>Profit per unit depends on the price and on costs. A change in the price level moves along the curve; a change in <b>costs</b> at every price level shifts it.</p>
+
+  <p>Higher costs &rarr; lower profit per unit at every price &rarr; less supplied &rarr; SRAS left. Lower costs shift it right. Entries 9 to 12 are the four causes your exam names.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Higher costs shift SRAS to the <b>left</b> &mdash; not up and down.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 18.2.</span> Panel (a): SRAS1 shifts left to SRAS2. Panel (b): it shifts right.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> A $100 billion shift left leaves <b>$877 billion</b> supplied at 10.6; a shift right gives <b>$1,077 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A cost headline.</span> &ldquo;Shipping costs double&rdquo; is a shift of SRAS to the left.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a change in <a href="#e5">profit per unit</a> (entry 5) not caused by the <a href="#e6">price level</a> (entry 6). Its causes: <a href="#e9">commodity prices</a> (entry 9), <a href="#e10">nominal wages</a> (entry 10), <a href="#e11">productivity</a> (entry 11) and <a href="#e12">inflationary expectations</a> (entry 12).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">8.1</span> What single thing do all the shifters of SRAS change?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Production costs per unit.</p></div></details></div>
+    <div class="q"><p><span class="qn">8.2</span> A decrease in short-run aggregate supply shifts SRAS which way?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>left</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got8"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e9">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e9-body"><span class="entry-num">09</span><h2>Commodity prices</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A rise in the price of a commodity &mdash; a standardized input such as oil &mdash; raises costs across the economy and shifts SRAS left.</p>
+  <div class="entry-body" id="e9-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A rise in the price of a <b>commodity</b> &mdash; a standardized input such as oil &mdash; raises costs across the economy and shifts SRAS <b>left</b>. A fall shifts it right.</p></div>
+  <p class="reading">Textbook pages 182&ndash;183.</p>
+
+  <p>Commodities are inputs, not final goods, so their prices are not in the price level. A jump in the price of oil raises costs without raising the price firms receive.</p>
+
+  <p>Their prices can swing hard on events in one industry &mdash; a war in an oil region, a surge in demand abroad &mdash; which is why oil shocks have caused recessions.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A rise in the price of oil is a <b>cost</b>, so it shifts SRAS. It is not a movement along the curve.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Oil, 1970s and 2008.</span> Surges in the price of oil raised costs across the U.S. economy and shifted SRAS left.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A delivery firm.</span> Cost per unit $8, of which $2 is fuel. Fuel doubles: cost rises to <b>$10</b>, and at a price of $10 the firm now makes no profit.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Cheaper copper.</span> The price of copper falls sharply: wiring, pipes and electronics all cost less to make, and SRAS shifts right.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is one of the <a href="#e8">shifters of SRAS</a> (entry 8).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">9.1</span> The price of oil falls by half. Which way does SRAS shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>right</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">9.2</span> Why is a commodity&rsquo;s price not already counted in the price level?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Because commodities are inputs, not final goods.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got9"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e10">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e10-body"><span class="entry-num">10</span><h2>Nominal wages as a shifter</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>When nominal wages rise across the economy, costs rise and SRAS shifts left.</p>
+  <div class="entry-body" id="e10-body">
+  <div class="defn"><span class="lbl">Definition</span><p>When nominal wages <b>rise</b> across the economy, costs rise and SRAS shifts <b>left</b>. When they fall, it shifts right.</p></div>
+  <p class="reading">Textbook page 183.</p>
+
+  <p>Once contracts are renegotiated, wages can move. A rise in pay, or in employer-paid benefits, raises the cost of every unit.</p>
+
+  <p>Wages also rise when workers are scarce &mdash; when output is above potential &mdash; and fall when they are plentiful. That is how the economy returns to the long run (entry 16).</p>
+
+  <div class="watch"><p><b>Watch out.</b> A change in the <b>price level</b> with wages fixed moves along SRAS. A change in <b>wages</b> shifts it.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Your AP Review, question 1(c).</span> A rise in legally required retirement benefits leads producers to reduce output: SRAS shifts left.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Health premiums.</span> Employer premiums add $0.5 to the cost of each unit: cost rises from $8 to <b>$8.50</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A new minimum wage.</span> A higher legal minimum wage raises costs for many employers at once and shifts SRAS left.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a <a href="#e8">shifter</a> (entry 8) built on <a href="#e3">the nominal wage</a> (entry 3); the knock-on from prices to wages is <a href="#e17">entry 17</a>.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">10.1</span> Nominal wages fall across the economy. Which way does SRAS shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>right</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">10.2</span> Employers&rsquo; health insurance costs rise sharply. Which way does SRAS shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>left</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got10"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e11">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e11-body"><span class="entry-num">11</span><h2>Productivity</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A rise in productivity &mdash; more output from the same inputs &mdash; lowers cost per unit and shifts SRAS right.</p>
+  <div class="entry-body" id="e11-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A rise in <b>productivity</b> &mdash; more output from the same inputs &mdash; lowers cost per unit and shifts SRAS <b>right</b>. A fall shifts it left.</p></div>
+  <p class="reading">Textbook pages 183&ndash;184.</p>
+
+  <p>If each worker produces more, the wage cost of each unit falls. Profit per unit rises at every price level, and firms supply more.</p>
+
+  <p>Productivity can fall too &mdash; for example if new rules make workers spend hours on forms instead of producing.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Higher productivity <b>lowers</b> cost per unit and shifts SRAS <b>right</b>.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Bar codes.</span> Scanners let one worker stock and track far more goods, cutting the cost of each dollar of sales.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Labor cost per unit.</span> A $16-an-hour worker makes 20 units an hour: $0.80 a unit. With scanners she makes 25: <b>$0.64</b> a unit.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">New paperwork.</span> A regulation adds an hour of forms to each worker&rsquo;s day: output per worker falls, and SRAS shifts left.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a <a href="#e8">shifter of SRAS</a> (entry 8); lasting productivity growth also moves the <a href="#e15">long-run curve</a> (entry 15).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">11.1</span> Workers become more productive. Which way does SRAS shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>right</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">11.2</span> A $12-an-hour worker makes 24 units an hour. What is the labor cost per unit?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>12 &divide; 24 = <b>$0.50</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got11"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e12">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e12-body"><span class="entry-num">12</span><h2>Inflationary expectations</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>If workers and firms expect higher inflation, wages and other contracts are set higher in advance, costs rise, and SRAS shifts left.</p>
+  <div class="entry-body" id="e12-body">
+  <div class="notinbook"><p><b>&#9873; Not in this module &mdash; learn it from here.</b> Your textbook lists three things that shift short-run aggregate supply. Your exam names a fourth: <b>inflationary expectations</b>.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>If workers and firms <b>expect higher inflation</b>, wages and other contracts are set higher in advance, costs rise, and SRAS shifts <b>left</b>. Lower expected inflation shifts it right.</p></div>
+  <p class="reading">Not in this module.</p>
+
+  <p>Workers want their pay to keep up with prices. If they expect prices to rise 4% next year, they bargain for about 4% more now; suppliers build the same expectation into their contracts.</p>
+
+  <p>So costs rise <b>before</b> prices do, simply because people expect them to &mdash; and less is supplied at every price level.</p>
+
+  <div class="watch"><p><b>Watch out.</b> It is <b>expected</b> inflation that shifts SRAS. Actual inflation, with wages fixed, is a movement along it.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Not in Module 17 or 18.</span> Your textbook explains expected inflation and wage bargaining in Module 34, with the Phillips curve.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A wage contract.</span> Workers expect 4% inflation and win a 4% rise: a wage cost of $8 a unit becomes <b>$8.32</b>, so at the same price each unit earns less.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A rent clause.</span> Landlords expect high inflation and write 6% yearly rises into new leases: shops&rsquo; costs rise before any prices do.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the fourth <a href="#e8">shifter of SRAS</a> (entry 8), and it drives the <a href="#e16">return to the long run</a> (entry 16).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">12.1</span> Workers come to expect higher inflation. Which way does SRAS shift?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>To the <b>left</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">12.2</span> Expected inflation falls. What happens to SRAS?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It shifts to the <b>right</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got12"> Got it</label>
+  </div>
+</div>
+</article>
+
+<!-- ============ THE DRILL ============ -->
+<section class="section" id="sorter">
+  <h2>Drill: movement or shift?</h2>
+  <p>Twelve events. Did the price level change, so the economy moves along SRAS? Or did costs change, so SRAS shifts
+  left or right?</p>
+  <div class="widget">
+    <div id="sorter-list"></div>
+    <p class="score" id="sorter-score">0 of 12 answered</p>
+    <button type="button" id="sorter-reset">Start again</button>
+  </div>
+</section>
+<article class="entry" id="e13">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e13-body"><span class="entry-num">13</span><h2>The long-run aggregate supply curve</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A vertical curve at potential output.</p>
+  <div class="entry-body" id="e13-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>vertical</b> curve at <b>potential output</b>. In the long run a change in the price level has <b>no effect</b> on the quantity of real GDP supplied.</p></div>
+  <p class="reading">Textbook pages 184&ndash;185, margin and Figure 18.3.</p>
+
+  <p>In the long run every price &mdash; including wages &mdash; moves together. If all prices halved, each firm&rsquo;s price and costs would both halve, and every unit worth producing before would still be worth producing.</p>
+
+  <p>So output does not depend on the price level, and the curve is vertical. It also means there is <b>no long-run trade-off</b> between inflation and unemployment: a higher price level does not buy more jobs.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Vertical does not mean output never changes. The whole curve shifts when potential output grows (entry 15).</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 18.3.</span> At a price level of 15.0, $800 billion is supplied; at 7.5, still $800 billion.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Halving everything.</span> Price $10 and cost $8 become $5 and $4. Profit is still 20% of the price, so the firm makes <b>the same output</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A new currency.</span> A country swaps its currency for one worth 100 old units, dividing every price and wage by 100. Nothing real changes.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the long-run <a href="#e1">aggregate supply curve</a> (entry 1), where <a href="#e2">all prices are flexible</a> (entry 2) and <a href="#e7">the short-run trade-off</a> (entry 7) disappears. It stands at <a href="#e14">potential output</a> (entry 14).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">13.1</span> Why is the long-run aggregate supply curve vertical?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>In the long run all prices and wages adjust together, so the price level does not change output.</p></div></details></div>
+    <div class="q"><p><span class="qn">13.2</span> The price level doubles in the long run. What happens to real GDP supplied?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Nothing: it stays at potential output.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got13"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e14">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e14-body"><span class="entry-num">14</span><h2>Potential output, or full-employment output</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The real GDP the economy would produce if all prices, including nominal wages, were fully flexible &mdash; its output at full employment.</p>
+  <div class="entry-body" id="e14-body">
+  <div class="notinbook"><p><b>&#9873; The name is different in your textbook.</b> Your textbook says <b>potential output</b>. Your exam usually says <b>full-employment output</b> and labels it <b>Y<sub>F</sub></b>. They are the same thing.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>The real GDP the economy would produce if all prices, including nominal wages, were fully flexible &mdash; its output at <b>full employment</b>. The long-run curve stands there.</p></div>
+  <p class="reading">Textbook page 185, margin.</p>
+
+  <p>Where LRAS meets the horizontal axis is the economy&rsquo;s potential output. Unemployment there is at its natural rate &mdash; not zero.</p>
+
+  <p>Actual output is usually above or below potential. Your exam marks potential output as <b>Y<sub>F</sub></b> on the axis and compares the economy&rsquo;s output with it.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Full employment does not mean zero unemployment. Frictional and structural unemployment remain.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 18.4.</span> U.S. output was below potential in the early 1990s, above it in the late 1990s, and below it after 2007.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A gap.</span> Potential output $800 billion, actual $760 billion: output is <b>$40 billion</b> below potential, 5%.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A labelled axis.</span> On an exam graph, mark the point where LRAS meets the axis as Y<sub>F</sub>.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is where the <a href="#e13">long-run curve</a> stands (entry 13). It grows with the economy (<a href="#e15">entry 15</a>), and the short run returns to it (<a href="#e16">entry 16</a>).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">14.1</span> What is another name for potential output?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Full-employment output, Y<sub>F</sub>.</p></div></details></div>
+    <div class="q"><p><span class="qn">14.2</span> Is unemployment zero at full-employment output?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. It is at its natural rate.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got14"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e15">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e15-body"><span class="entry-num">15</span><h2>LRAS and the production possibilities curve</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The long-run curve and the PPC both show the economy&rsquo;s maximum sustainable capacity: what it produces with all resources fully employed.</p>
+  <div class="entry-body" id="e15-body">
+  <div class="notinbook"><p><b>&#9873; Not in this module &mdash; learn it from here.</b> Your textbook never connects the long-run aggregate supply curve to the production possibilities curve from Unit 1. Your exam does.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>The long-run curve and the <b>PPC</b> both show the economy&rsquo;s <b>maximum sustainable capacity</b>: what it produces with all resources fully employed. What shifts one shifts the other.</p></div>
+  <p class="reading">Textbook page 185, for the three sources of growth.</p>
+
+  <p>A point on the PPC uses every resource; so does potential output. Both grow when the economy gains more resources, better resources, or better technology.</p>
+
+  <p>So economic growth is a shift <b>outward</b> of the PPC and a shift <b>right</b> of LRAS at the same time.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A change in the price level never shifts LRAS. Only changes in resources, their quality, or technology do.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Your AP Review, free response 1.</span> LRAS shifts right with more resources (land, labor, capital, entrepreneurship), better resources, or technological progress.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> Growth raises potential output from $800 billion to <b>$900 billion</b>: LRAS shifts right by $100 billion.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A new technology.</span> Faster computers let every office produce more: the PPC moves out and LRAS moves right.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It shifts the <a href="#e14">potential output</a> of entry 14. Lasting <a href="#e11">productivity</a> gains (entry 11) are one cause.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">15.1</span> An economy gains many more skilled workers. What happens to its PPC and LRAS?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The PPC shifts out and LRAS shifts right.</p></div></details></div>
+    <div class="q"><p><span class="qn">15.2</span> Can a rise in the price level shift LRAS?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got15"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e16">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e16-body"><span class="entry-num">16</span><h2>From the short run to the long run</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>If output is above potential, workers are scarce, nominal wages rise and SRAS shifts left.</p>
+  <div class="entry-body" id="e16-body">
+  <div class="defn"><span class="lbl">Definition</span><p>If output is <b>above</b> potential, workers are scarce, nominal wages rise and SRAS shifts <b>left</b>. If output is <b>below</b> potential, wages fall and SRAS shifts <b>right</b>. Either way the economy heads back to potential output.</p></div>
+  <p class="reading">Textbook pages 186&ndash;187, Figure 18.5.</p>
+
+  <p>Output above potential means low unemployment: firms compete for workers, and when contracts come up, wages rise. Higher costs shift SRAS left.</p>
+
+  <p>Output below potential means high unemployment: wages eventually fall, costs fall, and SRAS shifts right. You will see in Module 19 where it stops: where AD meets LRAS.</p>
+
+  <div class="watch"><p><b>Watch out.</b> It is <b>SRAS</b> that moves in this adjustment, not LRAS, which stays at potential output.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 18.5.</span> Panel (a): Y1 above Y<sub>P</sub>, wages rise, SRAS shifts left. Panel (b): Y1 below Y<sub>P</sub>, wages fall, SRAS shifts right.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A boom.</span> Output $850 billion, potential $800 billion: output is $50 billion above potential, so wages rise until output is back at <b>$800 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">1933&ndash;42.</span> Output was below potential and unemployment high; SRAS shifted right over the decade as wages adjusted and productivity rose.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It runs through <a href="#e12">expectations</a> (entry 12) and wages, and ends at <a href="#e14">potential output</a> (entry 14).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">16.1</span> Output is below potential. What happens to wages and SRAS over time?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Wages fall and SRAS shifts <b>right</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">16.2</span> Which curve moves as the economy returns to the long run?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>SRAS. LRAS stays put.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got16"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e17">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e17-body"><span class="entry-num">17</span><h2>Cost-of-living allowances</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Clauses in wage contracts that raise nominal wages automatically when consumer prices rise.</p>
+  <div class="entry-body" id="e17-body">
+  <div class="defn"><span class="lbl">Definition</span><p>Clauses in wage contracts that <b>raise nominal wages automatically</b> when consumer prices rise.</p></div>
+  <p class="reading">Textbook page 183.</p>
+
+  <p>In the 1970s many contracts had them. When oil prices pushed up consumer prices, wages rose automatically too, so SRAS shifted left a second time.</p>
+
+  <p>Today such clauses are rare. You will not be asked about them by name.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Background only. The point is that a rise in prices can feed back into wages.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">The 1970s.</span> The oil price surge raised consumer prices, which raised wages through these clauses: two leftward shifts of SRAS instead of one.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">An 8% rise.</span> Consumer prices rise 8%; a wage of $20 an hour with this clause rises to <b>$21.60</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Indexing.</span> The same idea as the indexed pensions of Module 15, applied to wages.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a channel for <a href="#e10">nominal wages</a> (entry 10) to follow prices.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">17.1</span> What does a cost-of-living allowance do?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It raises the nominal wage automatically when consumer prices rise.</p></div></details></div>
+    <div class="q"><p><span class="qn">17.2</span> Why did these clauses make the 1970s oil shock worse?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Higher prices raised wages too, shifting SRAS left a second time.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got17"> Got it</label>
+  </div>
+</div>
+</article>
+
+<!-- ============ MCQ ============ -->
+<section class="section" id="mcq">
+  <h2>Tackle the test &mdash; multiple choice</h2>
+  <p>The five questions from your textbook&rsquo;s AP Review, with <b>every option explained</b>.</p>
+
+  <div class="mcq" data-key="E">
+    <p class="stem"><span class="qn">1</span> Which of the following will shift the short-run aggregate supply curve? A change in&hellip;</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>profit per unit at any given price level.<span class="why" hidden>&#10007; True, but each of the others does it too.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>commodity prices.<span class="why" hidden>&#10007; True, but not the only one.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>nominal wages.<span class="why" hidden>&#10007; True, but not the only one.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>productivity.<span class="why" hidden>&#10007; True, but not the only one.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>all of the above<span class="why" hidden>&#10003; <b>Correct.</b> Each changes profit per unit at every price level.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="A">
+    <p class="stem"><span class="qn">2</span> Because changes in the aggregate price level have no effect on aggregate output in the long run, the long-run aggregate supply curve is&hellip;</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>vertical.<span class="why" hidden>&#10003; <b>Correct.</b> Output is the same at every price level.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>horizontal.<span class="why" hidden>&#10007; That would mean any output at one price level.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>fixed.<span class="why" hidden>&#10007; It shifts with growth.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>negatively sloped.<span class="why" hidden>&#10007; That is aggregate demand.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>positively sloped.<span class="why" hidden>&#10007; That is the short-run curve.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="C">
+    <p class="stem"><span class="qn">3</span> The horizontal intercept of the long-run aggregate supply curve is&hellip;</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>at the origin.<span class="why" hidden>&#10007; That would mean zero output.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>negative.<span class="why" hidden>&#10007; Output cannot be negative.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>at potential output.<span class="why" hidden>&#10003; <b>Correct.</b> Full-employment output.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>equal to the vertical intercept.<span class="why" hidden>&#10007; A vertical curve has no vertical intercept.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>always the same as the horizontal intercept of the short-run aggregate supply curve.<span class="why" hidden>&#10007; The short-run curve can lie anywhere.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="D">
+    <p class="stem"><span class="qn">4</span> A decrease in which of the following will cause the short-run aggregate supply curve to shift to the left?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>commodity prices<span class="why" hidden>&#10007; Cheaper commodities shift it right.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>the cost of health care insurance premiums paid by employers<span class="why" hidden>&#10007; Lower premiums shift it right.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>nominal wages<span class="why" hidden>&#10007; Lower wages shift it right.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>productivity<span class="why" hidden>&#10003; <b>Correct.</b> Lower productivity raises cost per unit.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>the use of cost-of-living allowances in labor contracts<span class="why" hidden>&#10007; Fewer such clauses do not raise costs.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="E">
+    <p class="stem"><span class="qn">5</span> That employers are reluctant to decrease nominal wages during economic downturns and raise nominal wages during economic expansions leads nominal wages to be described as&hellip;</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>long-run.<span class="why" hidden>&#10007; In the long run wages are flexible.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>unyielding.<span class="why" hidden>&#10007; Not the term; they do adjust eventually.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>flexible.<span class="why" hidden>&#10007; The opposite.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>real.<span class="why" hidden>&#10007; These are dollar wages, nominal not real.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>sticky.<span class="why" hidden>&#10003; <b>Correct.</b></span></span></button>
+    </div>
+  </div>
+
+  <p class="score" id="mcqScore">0 of 5 answered</p>
+</section>
+
+<!-- ============ FRQ ============ -->
+<section class="section" id="frq">
+  <h2>Tackle the test &mdash; free response</h2>
+
+  <div class="frq">
+    <p><b>Question 1 (8 points).</b> (a) Draw a correctly labeled graph of a long-run aggregate supply curve. (b) Label
+    potential output. (c) Illustrate an increase in long-run aggregate supply. (d) List three possible causes.</p>
+    <details class="reveal"><summary>Show the answer and the rubric</summary><div class="ans">
+      <ol class="rubric">
+        <li>(a) Vertical axis labeled &ldquo;Price level&rdquo; &mdash; one point</li>
+        <li>(a) Horizontal axis labeled &ldquo;Real GDP&rdquo; &mdash; one point</li>
+        <li>(a) A vertical curve labeled LRAS &mdash; one point</li>
+        <li>(b) Potential output, Y<sub>P</sub> (your exam also accepts Y<sub>F</sub>), where LRAS meets the axis
+          &mdash; one point</li>
+        <li>(c) LRAS shifted to the right &mdash; one point</li>
+        <li>(d) More resources; better resources; technological progress &mdash; one point each</li>
+      </ol>
+    </div></details>
+  </div>
+
+  <div class="frq">
+    <p><b>Question 2.</b> (a) Draw a correctly labeled short-run aggregate supply curve. (b) Illustrate a decrease in
+    short-run aggregate supply. (c) List three changes, with the factor and its direction, that could cause it.</p>
+    <details class="reveal"><summary>Show the answer</summary><div class="ans">
+      <p>(a) Price level and real GDP on the axes, an upward-sloping curve labeled SRAS. (b) The curve shifted
+      <b>left</b>. (c) Any three of: <b>commodity prices rise</b>; <b>nominal wages rise</b>; <b>productivity
+      falls</b>; <b>inflationary expectations rise</b> &mdash; the fourth is the one your exam adds.</p>
+    </div></details>
+  </div>
+</section>
+
+<!-- ============ SUMMARY ============ -->
+<section class="section" id="summary">
+  <h2>One-page summary</h2>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <thead><tr><th>Curve</th><th>Shape</th><th>Why</th><th>Shifted by</th></tr></thead>
+      <tbody>
+        <tr><td><b>SRAS</b></td><td>Upward sloping</td><td>Sticky wages and prices: a higher price level raises profit per unit</td><td>Anything that changes production costs</td></tr>
+        <tr><td><b>LRAS</b></td><td>Vertical at full-employment output</td><td>All prices and wages adjust: the price level does not change output</td><td>More or better resources, or technology &mdash; like the PPC</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><b>What shifts SRAS</b> &mdash; through production costs.</p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <thead><tr><th>Factor</th><th>SRAS shifts right when</th><th>SRAS shifts left when</th></tr></thead>
+      <tbody>
+        <tr><td><b>Commodity prices</b></td><td>they fall</td><td>they rise</td></tr>
+        <tr><td><b>Nominal wages, including benefits</b></td><td>they fall</td><td>they rise</td></tr>
+        <tr><td><b>Productivity</b></td><td>it rises</td><td>it falls</td></tr>
+        <tr><td><b>Inflationary expectations</b></td><td>they fall</td><td>they rise</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="figcap"><b>Profit per unit</b> = price per unit &minus; cost per unit. <b>Moving up SRAS</b>: higher
+  prices, more output, lower unemployment &mdash; a short-run trade-off. <b>Output above potential</b>: wages rise,
+  SRAS shifts left. <b>Below</b>: wages fall, SRAS shifts right.</p>
+</section>
+
+<section class="section closing" id="final">
+  <h2>The five things to get right from Module 18</h2>
+  <ol>
+    <li><b>SRAS slopes up because of sticky wages and prices</b>: a higher price level raises profit per unit.</li>
+    <li><b>A price-level change moves along SRAS; a change in costs shifts it</b> &mdash; commodity prices, nominal
+      wages, productivity, inflationary expectations.</li>
+    <li><b>LRAS is vertical at full-employment output</b>, Y<sub>F</sub>: in the long run the price level does not
+      change real GDP, and there is no trade-off between inflation and unemployment.</li>
+    <li><b>LRAS and the PPC move together</b>, with more or better resources or technology.</li>
+    <li><b>Away from potential, SRAS does the adjusting</b>: wages rise above it and fall below it.</li>
+  </ol>
+  <p>Next, in Module 19, aggregate demand meets aggregate supply: the price level and real GDP are set where the
+  curves cross, and you will see where the adjusting SRAS of entry 16 comes to rest.</p>
+</section>
+
+<p class="footer">
+  Student guide &middot; Module 18, <i>Krugman&rsquo;s Economics for AP</i>, pages 179&ndash;189 &middot;
+  definitions quoted from the textbook &middot; tiers assigned against the AP Macroeconomics Course
+  and Exam Description, Course Framework V.1, &copy; 2020 &middot; every number on this page is computed
+  by the script that writes it, and checked again before it is written.
+</p>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- progress ---------- */
+  var KEY = "macro-mod18-progress";
+  var boxes = Array.prototype.slice.call(document.querySelectorAll(".gotbox"));
+  var fill = document.getElementById("pfill");
+  var num  = document.getElementById("pnum");
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(s){ try { localStorage.setItem(KEY, JSON.stringify(s)); } catch(e){} }
+  function paint(){
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    fill.style.width = (done / boxes.length * 100) + "%";
+    num.textContent = done + " / " + boxes.length;
+  }
+  var state = load();
+  boxes.forEach(function(b){
+    if (state[b.id]) b.checked = true;
+    b.addEventListener("change", function(){ var s = load(); s[b.id] = b.checked; save(s); paint(); });
+  });
+  paint();
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    boxes.forEach(function(b){ b.checked = false; });
+    save({}); paint();
+  });
+
+  /* ---------- the AS diagram ---------- */
+  /* Every value below is written by build/make_m18_student.py from the curves it computes. */
+  var READ = {
+    "base": ["10.6", "$977 billion", "SRAS1", "The 1929 point"],
+    "down": ["7.9", "$716 billion", "SRAS1", "Movement down along SRAS"],
+    "left": ["10.6", "$877 billion", "SRAS2", "SRAS shifts left"],
+    "right": ["10.6", "$1,077 billion", "SRAS3", "SRAS shifts right"],
+    "half": ["7.5", "$800 billion", "LRAS1", "Output unchanged in the long run"],
+    "grow": ["15", "$900 billion", "LRAS2", "LRAS shifts right"]
+  };
+  var CAP = {
+    "base": "In 1929 the price level was 10.6 and producers supplied $977 billion of real GDP: one point on the short-run aggregate supply curve.",
+    "down": "By 1933 the price level had fallen to 7.9 and output to $716 billion. Nominal wages were sticky, so profit per unit fell and firms produced less: a movement down the same curve.",
+    "left": "Oil costs more. At every price level producers earn less per unit and supply $100 billion less: at 10.6, $877 billion instead of $977 billion. The whole curve shifts left.",
+    "right": "Workers produce more with the same inputs. At every price level producers supply $100 billion more: at 10.6, $1,077 billion. The whole curve shifts right.",
+    "half": "In the long run every price halves together - output prices and nominal wages. Profit per unit keeps the same share of the price, so output stays at $800 billion: the long-run curve is vertical.",
+    "grow": "More workers, better skills or new technology raise potential output from $800 billion to $900 billion. The long-run curve shifts right."
+  };
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#diagram .chip"));
+  var cap = document.getElementById("pcap");
+  function show(which){
+    Object.keys(READ).forEach(function(k){
+      var g = document.getElementById("as-" + k);
+      /* SVG elements have no .hidden property; toggle the attribute, which the CSS hides */
+      if (g) { if (k === which) g.removeAttribute("hidden"); else g.setAttribute("hidden", ""); }
+    });
+    READ[which].forEach(function(v, i){ document.getElementById("ro" + i).innerHTML = v; });
+    cap.textContent = CAP[which];
+    chips.forEach(function(c){ c.setAttribute("aria-pressed", String(c.getAttribute("data-show") === which)); });
+  }
+  chips.forEach(function(c){ c.addEventListener("click", function(){ show(c.getAttribute("data-show")); }); });
+  show("base");
+
+  /* ---------- the drill ---------- */
+  var SCEN = [
+    { t: "The price level rises while wages are fixed by contract, and firms produce more.", a: "m",
+      w: "MOVEMENT. A change in the price level moves along SRAS." },
+    { t: "The world price of oil doubles.", a: "l",
+      w: "SHIFT LEFT. A commodity cost rises at every price level." },
+    { t: "Bar-code scanners let each worker handle twice as many goods.", a: "r",
+      w: "SHIFT RIGHT. Higher productivity lowers cost per unit." },
+    { t: "The price level falls and firms, paying the same wages, produce less.", a: "m",
+      w: "MOVEMENT. Down along SRAS, as in 1929-33." },
+    { t: "Employer-paid health insurance costs rise across the economy.", a: "l",
+      w: "SHIFT LEFT. That is a rise in nominal wage costs." },
+    { t: "The price of copper and steel falls sharply.", a: "r",
+      w: "SHIFT RIGHT. Commodity costs fall." },
+    { t: "Workers come to expect 6% inflation and bargain for matching pay rises.", a: "l",
+      w: "SHIFT LEFT. Higher inflationary expectations raise costs in advance." },
+    { t: "The consumer price index rises and producers increase output.", a: "m",
+      w: "MOVEMENT. Your textbook's own example of a movement along SRAS." },
+    { t: "High unemployment finally pushes nominal wages down.", a: "r",
+      w: "SHIFT RIGHT. Lower wages lower costs at every price level." },
+    { t: "New regulations make every worker spend an hour a day on forms.", a: "l",
+      w: "SHIFT LEFT. Productivity falls, so cost per unit rises." },
+    { t: "The price level rises 2% before any wage contracts are renegotiated, and output rises.", a: "m",
+      w: "MOVEMENT. Wages are sticky, so profit per unit rises along the curve." },
+    { t: "Expected inflation falls, and new contracts carry smaller pay rises.", a: "r",
+      w: "SHIFT RIGHT. Lower inflationary expectations lower costs." }
+  ];
+  var LABELS = {
+    "m": "Movement along SRAS",
+    "l": "SRAS shifts left",
+    "r": "SRAS shifts right"
+  };
+  var list = document.getElementById("sorter-list");
+  var scoreEl = document.getElementById("sorter-score");
+  var answered = 0, right = 0;
+  function build(){
+    list.innerHTML = "";
+    answered = 0; right = 0;
+    SCEN.forEach(function(s, i){
+      var row = document.createElement("div");
+      row.className = "sortrow";
+      var opts = Object.keys(LABELS).map(function(k){
+        return '<button type="button" class="opt" data-a="' + k + '"><span>' + LABELS[k] + '</span></button>';
+      }).join("");
+      row.innerHTML =
+        '<p class="stem"><span class="qn">' + (i + 1) + '</span> ' + s.t + '</p>' +
+        '<div class="opts">' + opts + '</div>' +
+        '<p class="why" hidden></p>';
+      var btns = Array.prototype.slice.call(row.querySelectorAll(".opt"));
+      var why = row.querySelector(".why");
+      btns.forEach(function(b){
+        b.addEventListener("click", function(){
+          if (row.getAttribute("data-done")) return;
+          row.setAttribute("data-done", "1");
+          var ok = b.getAttribute("data-a") === s.a;
+          btns.forEach(function(x){
+            x.disabled = true;
+            if (x.getAttribute("data-a") === s.a) x.setAttribute("data-state", "right");
+            else if (x === b) x.setAttribute("data-state", "wrong");
+          });
+          why.hidden = false;
+          why.textContent = (ok ? "\u2713 " : "\u2717 ") + s.w;
+          answered++; if (ok) right++;
+          scoreEl.textContent = right + " correct out of " + answered + " answered";
+        });
+      });
+      list.appendChild(row);
+    });
+    scoreEl.textContent = "0 of " + SCEN.length + " answered";
+  }
+  build();
+  document.getElementById("sorter-reset").addEventListener("click", build);
+
+  /* ---------- multiple choice ---------- */
+  var mcqs = Array.prototype.slice.call(document.querySelectorAll(".mcq[data-key]"));
+  var mcqScore = document.getElementById("mcqScore");
+  var mDone = 0, mRight = 0;
+  mcqs.forEach(function(q){
+    var key = q.getAttribute("data-key");
+    var opts = Array.prototype.slice.call(q.querySelectorAll(".opt"));
+    opts.forEach(function(o){
+      o.addEventListener("click", function(){
+        if (q.getAttribute("data-done")) return;
+        q.setAttribute("data-done", "1");
+        var ok = o.getAttribute("data-l") === key;
+        opts.forEach(function(x){
+          x.disabled = true;
+          x.querySelector(".why").hidden = false;
+          if (x.getAttribute("data-l") === key) x.setAttribute("data-state", "right");
+          else if (x === o) x.setAttribute("data-state", "wrong");
+        });
+        mDone++; if (ok) mRight++;
+        mcqScore.textContent = mRight + " correct out of " + mDone + " answered";
+      });
+    });
+  });
+})();
+</script>
+
+<script id="entry-toggle-js">
+(function(){
+  var OPENKEY = "macro-mod18-progress-open";
+  var arts = [].slice.call(document.querySelectorAll("article.entry"));
+  function load(){ try { return JSON.parse(localStorage.getItem(OPENKEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(o){ try { localStorage.setItem(OPENKEY, JSON.stringify(o)); } catch(e){} }
+  function parts(a){ return { btn: a.querySelector(".entry-toggle"), sum: a.querySelector(".entry-sum"),
+                              body: a.querySelector(".entry-body") }; }
+  function set(a, open){
+    var p = parts(a);
+    if (!p.btn || !p.body) return;
+    if (open){ p.body.removeAttribute("hidden"); p.sum.setAttribute("hidden", "hidden"); a.classList.remove("closed"); }
+    else { p.body.setAttribute("hidden", "hidden"); p.sum.removeAttribute("hidden"); a.classList.add("closed"); }
+    p.btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function count(){
+    var n = arts.filter(function(a){ return !a.classList.contains("closed"); }).length;
+    var c = document.getElementById("entryCount");
+    if (c) c.textContent = n + " of " + arts.length + " open";
+  }
+  function remember(){
+    var o = {};
+    arts.forEach(function(a){ if (a.classList.contains("closed")) o[a.id] = 1; });
+    save(o);
+  }
+  var closed = load();
+  arts.forEach(function(a){
+    if (closed[a.id]) set(a, false);
+    var p = parts(a);
+    if (p.btn) p.btn.addEventListener("click", function(){
+      set(a, a.classList.contains("closed")); remember(); count();
+    });
+  });
+  function all(open){ arts.forEach(function(a){ set(a, open); }); remember(); count(); }
+  var ea = document.getElementById("expandAll"), ca = document.getElementById("collapseAll");
+  if (ea) ea.addEventListener("click", function(){ all(true); });
+  if (ca) ca.addEventListener("click", function(){ all(false); });
+  function openTarget(hash){
+    var m = /^#(e\d+)$/.exec(hash || "");
+    if (!m) return;
+    var a = document.getElementById(m[1]);
+    if (a && a.classList.contains("closed")){ set(a, true); remember(); count(); }
+  }
+  document.addEventListener("click", function(ev){
+    var l = ev.target.closest ? ev.target.closest('a[href^="#e"]') : null;
+    if (l) openTarget(l.getAttribute("href"));
+  }, true);
+  window.addEventListener("hashchange", function(){ openTarget(location.hash); });
+  openTarget(location.hash);
+  var rb = document.getElementById("resetBtn");
+  if (rb) rb.addEventListener("click", function(){ save({}); arts.forEach(function(a){ set(a, true); }); count(); });
+  count();
+})();
+</script>
+</main>
+<script>window.COURSE_NAV={"kicker": "3.3 · 3.4 SRAS and LRAS", "title": "Module 18 · Aggregate Supply", "map": [{"label": "Course", "items": [{"href": "index.html", "label": "Home", "current": false}, {"href": "spec.html", "label": "Course specification", "current": false}]}, {"label": "Unit 1 · Basic Economic Concepts", "items": [{"href": "m01-student.html", "label": "Module 1 · Student guide", "current": false}, {"href": "m01-notes.html", "label": "Module 1 · Teaching notes", "current": false}, {"href": "m01-test.html", "label": "Module 1 · Test", "current": false}, {"href": "m02-student.html", "label": "Module 2 · Student guide", "current": false}, {"href": "m02-notes.html", "label": "Module 2 · Teaching notes", "current": false}, {"href": "m02-test.html", "label": "Module 2 · Test", "current": false}, {"href": "m03-student.html", "label": "Module 3 · Student guide", "current": false}, {"href": "m03-notes.html", "label": "Module 3 · Teaching notes", "current": false}, {"href": "m03-test.html", "label": "Module 3 · Test", "current": false}, {"href": "m04-student.html", "label": "Module 4 · Student guide", "current": false}, {"href": "m04-notes.html", "label": "Module 4 · Teaching notes", "current": false}, {"href": "m04-test.html", "label": "Module 4 · Test", "current": false}, {"href": "m05-student.html", "label": "Module 5 · Student guide", "current": false}, {"href": "m05-notes.html", "label": "Module 5 · Teaching notes", "current": false}, {"href": "m05-test.html", "label": "Module 5 · Test", "current": false}, {"href": "m06-student.html", "label": "Module 6 · Student guide", "current": false}, {"href": "m06-notes.html", "label": "Module 6 · Teaching notes", "current": false}, {"href": "m06-test.html", "label": "Module 6 · Test", "current": false}, {"href": "m07-student.html", "label": "Module 7 · Student guide", "current": false}, {"href": "m07-notes.html", "label": "Module 7 · Teaching notes", "current": false}, {"href": "m07-test.html", "label": "Module 7 · Test", "current": false}]}, {"label": "Unit 2 · Economic Indicators and the Business Cycle", "items": [{"href": "m10-student.html", "label": "Module 10 · Student guide", "current": false}, {"href": "m10-notes.html", "label": "Module 10 · Teaching notes", "current": false}, {"href": "m10-test.html", "label": "Module 10 · Test", "current": false}, {"href": "m11-student.html", "label": "Module 11 · Student guide", "current": false}, {"href": "m11-notes.html", "label": "Module 11 · Teaching notes", "current": false}, {"href": "m11-test.html", "label": "Module 11 · Test", "current": false}, {"href": "m12-student.html", "label": "Module 12 · Student guide", "current": false}, {"href": "m12-notes.html", "label": "Module 12 · Teaching notes", "current": false}, {"href": "m12-test.html", "label": "Module 12 · Test", "current": false}, {"href": "m13-student.html", "label": "Module 13 · Student guide", "current": false}, {"href": "m13-notes.html", "label": "Module 13 · Teaching notes", "current": false}, {"href": "m13-test.html", "label": "Module 13 · Test", "current": false}, {"href": "m14-student.html", "label": "Module 14 · Student guide", "current": false}, {"href": "m14-notes.html", "label": "Module 14 · Teaching notes", "current": false}, {"href": "m14-test.html", "label": "Module 14 · Test", "current": false}, {"href": "m15-student.html", "label": "Module 15 · Student guide", "current": false}, {"href": "m15-notes.html", "label": "Module 15 · Teaching notes", "current": false}, {"href": "m15-test.html", "label": "Module 15 · Test", "current": false}, {"href": "u02-gap.html", "label": "Unit 2 · Gap analysis", "current": false}]}, {"label": "Unit 3 · National Income and Price Determination", "items": [{"href": "m16-student.html", "label": "Module 16 · Student guide", "current": false}, {"href": "m16-notes.html", "label": "Module 16 · Teaching notes", "current": false}, {"href": "m16-lecture.html", "label": "Module 16 · Lecture", "current": false}, {"href": "m16-test.html", "label": "Module 16 · Test", "current": false}, {"href": "m17-student.html", "label": "Module 17 · Student guide", "current": false}, {"href": "m17-notes.html", "label": "Module 17 · Teaching notes", "current": false}, {"href": "m17-test.html", "label": "Module 17 · Test", "current": false}, {"href": "m18-student.html", "label": "Module 18 · Student guide", "current": true}, {"href": "m18-notes.html", "label": "Module 18 · Teaching notes", "current": false}, {"href": "m18-test.html", "label": "Module 18 · Test", "current": false}, {"label": "Module 19 · Equilibrium in the AD–AS Model", "planned": true}, {"label": "Module 20 · Economic Policy and the AD–AS Model", "planned": true}, {"label": "Module 21 · Fiscal Policy and the Multiplier", "planned": true}, {"label": "Unit 3 · Gap analysis", "planned": true}]}, {"label": "Unit 4 · Financial Sector", "items": [{"label": "Module 22 · Saving, Investment and the Financial System", "planned": true}, {"label": "Module 23 · Definition and Measurement of Money", "planned": true}, {"label": "Module 24 · The Time Value of Money", "planned": true}, {"label": "Module 25 · Banking and Money Creation", "planned": true}, {"label": "Module 26 · The Federal Reserve System", "planned": true}, {"label": "Module 27 · The Federal Reserve: Monetary Policy", "planned": true}, {"label": "Module 28 · The Money Market", "planned": true}, {"label": "Module 29 · The Market for Loanable Funds", "planned": true}, {"label": "Unit 4 · Gap analysis", "planned": true}]}, {"label": "Unit 5 · Long-Run Consequences of Stabilization Policies", "items": [{"label": "Module 30 · Deficits and the Public Debt", "planned": true}, {"label": "Module 31 · Monetary Policy and the Interest Rate", "planned": true}, {"label": "Module 32 · Money, Output and Prices in the Long Run", "planned": true}, {"label": "Module 33 · Types of Inflation, Disinflation and Deflation", "planned": true}, {"href": "m34-student.html", "label": "Module 34 · Student guide", "current": false}, {"href": "m34-notes.html", "label": "Module 34 · Teaching notes", "current": false}, {"href": "m34-test.html", "label": "Module 34 · Test", "current": false}, {"label": "Modules 35–36 · Macroeconomic Schools of Thought", "planned": true}, {"label": "Modules 37–40 · Economic Growth", "planned": true}, {"label": "Unit 5 · Gap analysis", "planned": true}]}, {"label": "Unit 6 · Open Economy: International Trade and Finance", "items": [{"label": "Module 41 · Capital Flows and the Balance of Payments", "planned": true}, {"label": "Module 42 · The Foreign Exchange Market", "planned": true}, {"label": "Module 43 · Exchange Rate Policy", "planned": true}, {"label": "Modules 44–45 · Exchange Rates and Macroeconomic Policy", "planned": true}, {"label": "Unit 6 · Gap analysis", "planned": true}]}, {"label": "Practice exams", "items": [{"href": "practice-exam-units-1-2.html", "label": "Units 1–2 · Practice exam", "current": false}, {"label": "Units 3–4 · Practice exam", "planned": true}, {"label": "Units 5–6 · Practice exam", "planned": true}, {"label": "Full course · Practice exam", "planned": true}]}, {"label": "Interactive", "items": [{"label": "AD–AS explorer", "planned": true}, {"label": "Labour market rates", "planned": true}, {"label": "Money market and money creation", "planned": true}]}], "prev": {"href": "m17-test.html", "label": "Module 17 · Test"}, "next": {"href": "m18-notes.html", "label": "Module 18 · Teaching notes"}, "variants": [{"href": "m18-student.html", "label": "Student", "current": true}, {"href": "m18-notes.html", "label": "Notes", "current": false}, {"href": "m18-test.html", "label": "Test", "current": false}]};</script>
+<script src="assets/course.js"></script>
+</body>
+</html>
