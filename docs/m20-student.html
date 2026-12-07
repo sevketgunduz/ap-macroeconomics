@@ -1,0 +1,1571 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 20 · Economic Policy and the AD–AS Model · AP Macroeconomics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/course.css">
+<style>.page .bar{position:static;background:none;backdrop-filter:none}.page .bar-in{max-width:none;padding-inline:0}.page .wrap{max-width:none;padding-inline:0;padding-block:0 24px}.page .masthead{padding-block:10px 24px}</style></head>
+<body>
+<main class="page">
+<style>
+
+
+:root{
+  --paper:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef1f6;
+  --ink:#15181f;
+  --ink-2:#4d5566;
+  --ink-3:#737c8e;
+  --rule:#d6dae2;
+  --rule-strong:#b3bac7;
+  --accent:#1d4e89;
+  --accent-soft:#e6edf7;
+  --down:#a3372a;
+  --down-soft:#fbeeeb;
+  --up:#1a6b55;
+  --up-soft:#e6f2ee;
+  --flag:#7a5310;
+  --flag-soft:#f8f0e0;
+  --shadow:0 1px 2px rgba(21,24,31,.06), 0 8px 24px rgba(21,24,31,.05);
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1218;
+    --surface:#171b23;
+    --surface-2:#1e232d;
+    --ink:#e8ebf1;
+    --ink-2:#a3adc0;
+    --ink-3:#7e8799;
+    --rule:#2c323d;
+    --rule-strong:#3c4351;
+    --accent:#7dabe2;
+    --accent-soft:#1a2634;
+    --down:#e5907f;
+    --down-soft:#2a1d1a;
+    --up:#6cc4a7;
+    --up-soft:#16291f;
+    --flag:#d8b169;
+    --flag-soft:#2a2418;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1218;
+  --surface:#171b23;
+  --surface-2:#1e232d;
+  --ink:#e8ebf1;
+  --ink-2:#a3adc0;
+  --ink-3:#7e8799;
+  --rule:#2c323d;
+  --rule-strong:#3c4351;
+  --accent:#7dabe2;
+  --accent-soft:#1a2634;
+  --down:#e5907f;
+  --down-soft:#2a1d1a;
+  --up:#6cc4a7;
+  --up-soft:#16291f;
+  --flag:#d8b169;
+  --flag-soft:#2a2418;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.65;
+  margin:0;
+}
+.wrap{max-width:820px;margin:0 auto;padding-inline:18px;padding-block:0 72px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:40;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.bar-in{
+  max-width:820px;margin:0 auto;padding-inline:18px;
+  display:flex;align-items:center;gap:14px;min-height:50px;flex-wrap:wrap;
+}
+.bar-title{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.progress{flex:1 1 140px;min-width:120px;display:flex;align-items:center;gap:9px}
+.progress-track{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.progress-num{font-family:var(--mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar button{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:5px 10px;border-radius:4px;cursor:pointer;
+}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- masthead ---------- */
+.masthead{padding-block:40px 28px;border-bottom:2px solid var(--ink)}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 12px;
+}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(30px,6.4vw,44px);
+  line-height:1.1;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em;
+}
+.standfirst{font-size:17.5px;color:var(--ink-2);margin:0;max-width:62ch}
+.source-line{
+  font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:18px;
+  display:flex;gap:6px 18px;flex-wrap:wrap;
+}
+
+h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(21px,3.8vw,26px);
+  line-height:1.25;margin:0 0 10px;text-wrap:balance;
+}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:26px 0 8px;letter-spacing:.01em}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.section{padding-block:34px 4px}
+
+.kicker{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 8px;
+}
+
+/* ---------- entries ---------- */
+.entry{padding-block:34px 10px;border-top:1px solid var(--rule)}
+.entry-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.entry-num{
+  font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.entry h2{margin:0;flex:1 1 auto;min-width:0}
+.mark{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;white-space:nowrap;
+}
+.mark.exam{background:var(--accent-soft);color:var(--accent)}
+.mark.bg{background:var(--surface-2);color:var(--ink-3)}
+.defn{
+  background:var(--surface);border-left:3px solid var(--accent);
+  padding:14px 16px;border-radius:0 5px 5px 0;margin:14px 0 16px;box-shadow:var(--shadow);
+}
+.defn p{margin:0}
+.defn .lbl{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.reading{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:-6px 0 16px}
+
+.watch{
+  background:var(--down-soft);border:1px solid color-mix(in srgb, var(--down) 28%, transparent);
+  border-radius:5px;padding:13px 16px;margin:18px 0;
+}
+.watch p{margin:0;font-size:15.3px}
+.watch b{color:var(--down)}
+
+.notinbook{
+  background:var(--flag-soft);border:1px dashed color-mix(in srgb, var(--flag) 48%, transparent);
+  border-radius:5px;padding:13px 16px;margin:16px 0;
+}
+.notinbook p{margin:0;font-size:15.3px}
+.notinbook b{color:var(--flag)}
+
+.examples{margin:18px 0;display:flex;flex-direction:column;gap:12px}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.ex-n{
+  font-family:var(--mono);font-size:11px;font-weight:600;color:var(--ink-3);
+  border:1px solid var(--rule-strong);border-radius:3px;padding:1px 6px;margin-top:3px;white-space:nowrap;
+}
+.ex p{margin:0;font-size:15.3px}
+.ex .who{font-weight:600;color:var(--ink)}
+
+.connects{font-size:15.3px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:12px;margin-top:6px}
+.connects b{color:var(--ink)}
+
+/* ---------- check yourself ---------- */
+.check{margin:20px 0 6px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.check > .lbl{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);display:block;margin-bottom:10px;
+}
+.q{margin-bottom:12px}
+.q:last-child{margin-bottom:0}
+.q > p{margin:0 0 7px;font-size:15.3px}
+.q .qn{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:13.5px;margin-right:4px}
+details.reveal{border-top:1px dashed var(--rule)}
+details.reveal > summary{
+  list-style:none;cursor:pointer;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:7px 0 0;
+}
+details.reveal > summary::-webkit-details-marker{display:none}
+details.reveal > summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.reveal[open] > summary::before{content:"▾ "}
+details.reveal > summary:hover{text-decoration:underline}
+details.reveal .ans{font-size:15.3px;color:var(--ink-2);padding:6px 0 4px}
+details.reveal .ans p{margin:0 0 8px}
+details.reveal .ans p:last-child{margin:0}
+
+.got{
+  display:flex;align-items:center;gap:8px;margin-top:16px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+  cursor:pointer;user-select:none;
+}
+.got input{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:18px 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);background:var(--surface-2);font-weight:600;
+}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.tight td,.tight th{padding:8px 12px;font-size:14.5px}
+
+/* ---------- widgets ---------- */
+.widget{
+  background:var(--surface);border:1px solid var(--rule-strong);border-radius:8px;
+  padding:18px;margin:26px 0;box-shadow:var(--shadow);
+}
+.widget-title{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 4px;
+}
+.widget h3{margin-top:0}
+.widget-note{font-size:14.5px;color:var(--ink-2);margin:12px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1218}
+
+.cyclefig{width:100%;height:auto;display:block;overflow:visible}
+.figcap{font-size:14.5px;color:var(--ink-2);margin:10px 0 0;min-height:3em}
+.figcap b{color:var(--ink)}
+
+.svg-dim{opacity:.22;transition:opacity .2s}
+.svg-lit{opacity:1;transition:opacity .2s}
+
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:14px 0}
+.field label{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.field input[type=number]{
+  width:100%;font-family:var(--mono);font-size:16px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:5px;background:var(--paper);color:var(--ink);
+}
+.field input[type=range]{width:100%;accent-color:var(--accent)}
+.field input:focus-visible,.chip:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}
+.ro{background:var(--surface-2);padding:12px 14px}
+.ro .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:3px}
+.ro .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ro .v.hl{color:var(--accent)}
+
+/* ---------- quiz ---------- */
+.mcq{border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}
+.mcq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.mcq .stem{font-size:15.6px;margin:0 0 12px}
+.mcq .stem .qn{font-family:var(--mono);font-weight:600;color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  font-family:var(--sans);font-size:15.2px;line-height:1.5;color:var(--ink);
+  background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 13px;cursor:pointer;transition:border-color .15s,background .15s;
+}
+.opt:hover{border-color:var(--accent)}
+.opt .ltr{font-family:var(--mono);font-weight:600;color:var(--ink-3);flex:0 0 auto}
+.opt .why{display:block;font-size:14.3px;color:var(--ink-2);margin-top:6px}
+.opt[data-state="right"]{border-color:var(--up);background:var(--up-soft)}
+.opt[data-state="right"] .ltr{color:var(--up)}
+.opt[data-state="wrong"]{border-color:var(--down);background:var(--down-soft)}
+.opt[data-state="wrong"] .ltr{color:var(--down)}
+.opt[disabled]{cursor:default}
+.score{
+  font-family:var(--mono);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--rule-strong);border-radius:6px;padding:11px 14px;margin-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;
+}
+.score b{color:var(--ink);font-size:15px}
+
+.frq{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:15px 17px;margin:16px 0}
+.frq .stem{margin:0 0 6px;font-size:15.6px}
+.frq .pts{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rubric{margin:8px 0 0;padding:0;list-style:none}
+.rubric li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:7px 0;border-top:1px dotted var(--rule);font-size:15.2px}
+.rubric li .pt{font-family:var(--mono);font-size:11.5px;color:var(--up);white-space:nowrap;padding-top:3px}
+
+.closing{background:var(--accent-soft);border-radius:8px;padding:20px 22px;margin-top:28px}
+.closing h2{margin-top:0}
+.closing ol{margin:0;padding-left:20px}
+.closing li{margin-bottom:10px;font-size:15.5px}
+.closing li:last-child{margin-bottom:0}
+
+.toc{columns:2 220px;column-gap:26px;margin:16px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc .n{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.toc .m{font-size:11px;color:var(--ink-3);margin-left:5px}
+
+.footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media print{
+  .bar,.got,.chips{display:none}
+  body{background:#fff}
+  details.reveal > *{display:block!important}
+  .entry{break-inside:avoid-page}
+}
+@media (max-width:520px){
+  .toc{columns:1}
+  .ro .v{font-size:19px}
+}
+
+/* ---------- Module 3 supplement ---------- */
+.mark.flag{background:var(--flag-soft);color:var(--flag)}
+.ppc-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.ppc-wrap{grid-template-columns:1fr 210px}}
+.ppc-svg{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px;cursor:crosshair;touch-action:none}
+.ppc-side{display:flex;flex-direction:column;gap:10px}
+.status{font-family:var(--mono);font-size:12.5px;padding:9px 11px;border-radius:5px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);line-height:1.45}
+.status[data-s="on"]{border-color:color-mix(in srgb,var(--up) 45%,transparent);background:var(--up-soft);color:var(--up)}
+.status[data-s="in"]{border-color:var(--rule-strong);color:var(--ink-2)}
+.status[data-s="out"]{border-color:color-mix(in srgb,var(--down) 45%,transparent);background:var(--down-soft);color:var(--down)}
+.ppc-legend{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.6}
+.ppc-legend b{color:var(--ink-2);font-weight:600}
+.chips.tight{gap:6px}
+.tbl{overflow-x:auto;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0}
+.sumtable th,.sumtable td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+.sumtable th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.sumtable td.mk{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--accent)}
+.sumtable td.mk.bgm{color:var(--ink-3)}
+.sumtable td.mk.flagm{color:var(--flag)}
+.final{background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.final ol{margin:0;padding-left:20px}
+.final li{margin:0 0 9px}
+.final li:last-child{margin-bottom:0}
+
+/* ---------- PPC explorer svg ---------- */
+.ppc-svg .ax{stroke:var(--ink);stroke-width:1.6}
+.ppc-svg .tick{stroke:var(--ink-3);stroke-width:1.1}
+.ppc-svg .tl{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ppc-svg .al{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.ppc-svg .curve{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.ppc-svg .ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.8;stroke-dasharray:6 5}
+.ppc-svg .cl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.ppc-svg .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.ppc-svg .pt{stroke:var(--surface);stroke-width:2}
+.ppc-svg .pt-on{fill:var(--up)}
+.ppc-svg .pt-in{fill:var(--ink-3)}
+.ppc-svg .pt-out{fill:var(--down)}
+
+
+/* ---------- Module 4 supplement ---------- */
+.two-panel{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (min-width:640px){.ca-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ca-grid .field{display:flex;flex-direction:column;gap:5px}
+.ca-grid .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.ca-grid .field b{color:var(--ink-2);font-weight:600;text-transform:none;letter-spacing:0}
+.ca-grid input{font-family:var(--mono);font-size:15px;padding:7px 9px;width:100%;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.ca-grid input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.catab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px}
+.catab th,.catab td{border-bottom:1px solid var(--rule);padding:7px 9px;text-align:left}
+.catab th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600}
+.catab td.v{font-family:var(--mono);color:var(--ink)}
+.catab td.win{font-family:var(--mono);color:var(--up);font-weight:600}
+.dealrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 12px}
+.dealrow .field{display:flex;flex-direction:column;gap:5px;min-width:190px;flex:1}
+.dealrow .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.dealrow input{font-family:var(--mono);font-size:16px;padding:8px 10px;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.line-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.line-svg g[hidden]{display:none}
+.line-svg .band{fill:var(--up-soft);stroke:none}
+.line-svg .axl{stroke:var(--ink);stroke-width:1.6}
+.line-svg .tk{stroke:var(--ink-3);stroke-width:1.1}
+.line-svg .tlb{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.line-svg .edge{stroke:var(--up);stroke-width:2}
+.line-svg .edgel{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--up)}
+.line-svg .prop{stroke:var(--accent);stroke-width:2.4}
+.line-svg .propbad{stroke:var(--down);stroke-width:2.4}
+.line-svg .propl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.line-svg .propl.bad{fill:var(--down)}
+.two-panel .ax{stroke:var(--ink);stroke-width:1.6}
+.two-panel .tick{stroke:var(--ink-3);stroke-width:1.1}
+.two-panel .tl{font-family:var(--mono);font-size:10.5px;fill:var(--ink-3)}
+.two-panel .al{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink-2)}
+.two-panel .ph{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.two-panel .curve{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}
+.two-panel .slope{font-family:var(--mono);font-size:11px;fill:var(--accent)}
+.two-panel .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.two-panel .pt{stroke:var(--surface);stroke-width:2}
+.two-panel .pt-on{fill:var(--ink-2)}
+.two-panel .pt-out{fill:var(--up)}
+.two-panel .ptl{font-family:var(--mono);font-size:11px;fill:var(--ink-2)}
+.two-panel .ptl.good{fill:var(--up);font-weight:600}
+
+</style>
+<style>
+/* Module 5 additions: the movement-or-shift sorter */
+.sortrow{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;margin:0 0 10px;
+  background:var(--surface)}
+.sortrow .stem{margin:0 0 10px}
+.sortrow .opts{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.sortrow .opt{flex:1 1 220px;justify-content:center;text-align:center}
+.sortrow .why{display:block;margin:10px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.sortrow[data-done] .opt{cursor:default}
+#sorter-reset{font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer}
+#sorter-reset:hover{border-color:var(--accent);color:var(--accent)}
+</style>
+<style>
+/* Module 20 additions: the AD-AS policy diagram, the drill's three answers */
+.adas-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.adas-svg g[hidden]{display:none}
+.adas-svg .ax{stroke:var(--ink);stroke-width:1.5;fill:none}
+.adas-svg .gl{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.adas-svg .curve{stroke:var(--accent);stroke-width:3;fill:none}
+.adas-svg .lras{stroke:var(--ink-2);stroke-width:3;fill:none}
+.adas-svg .curve2{stroke:var(--down);stroke-width:3;stroke-dasharray:8 5;fill:none}
+.adas-svg .arr{stroke:var(--flag);stroke-width:2;fill:none}
+.adas-svg .ahd{fill:var(--flag);stroke:none}
+.adas-svg .pt{fill:var(--flag);stroke:var(--paper);stroke-width:2}
+.adas-svg .gpt{fill:var(--paper);stroke:var(--flag);stroke-width:2}
+.adas-svg .tk{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.adas-svg .rl{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink)}
+.adas-svg .cl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink)}
+.adas-svg .ptl{font-family:var(--mono);font-size:11px;font-weight:600;fill:var(--ink)}
+.sortrow .opts .opt{flex:1 1 150px}
+</style>
+<style id="entry-toggle-css">
+/* collapsible term entries: build/collapsible.py */
+:where(button.entry-toggle){padding:0;margin:0}
+button.entry-toggle{font:inherit;color:inherit;background:none;border:0;width:100%;text-align:left;cursor:pointer}
+button.entry-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+button.entry-toggle::after{content:"\25BE";margin-left:auto;align-self:center;font-family:var(--mono);font-size:15px;color:var(--ink-3);padding-left:8px}
+.entry.closed button.entry-toggle::after{content:"\25B8"}
+.entry-sum{margin:2px 0 0;color:var(--ink-2);font-size:.97em}
+.entry-sum .entry-sum-l{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-right:8px}
+.entry-body[hidden],.entry-sum[hidden]{display:none!important}
+.entry.closed{padding-bottom:14px}
+.entry-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 18px}
+.entry-tools button{font:600 13px var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--rule-strong);border-radius:999px;padding:6px 14px;cursor:pointer}
+.entry-tools button:hover{border-color:var(--accent);color:var(--accent)}
+.entry-tools .entry-count{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-left:4px}
+@media print{.entry-body[hidden]{display:block!important}.entry-sum,.entry-tools{display:none!important}button.entry-toggle::after{content:none}}
+</style>
+
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="bar-title">Macro &middot; Module 20</span>
+    <span class="progress">
+      <span class="progress-track"><span class="progress-fill" id="pfill"></span></span>
+      <span class="progress-num" id="pnum">0 / 15</span>
+    </span>
+    <button type="button" id="resetBtn">Reset progress</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+<p class="eyebrow">AP Macroeconomics &middot; Unit 3 &middot; Student guide</p>
+  <h1>Economic Policy and the AD&ndash;AS Model</h1>
+  <p class="standfirst">Fifteen terms from Module 20 of <i>Krugman&rsquo;s Economics for AP</i>: why the government tries to
+  stabilize the economy, the three tools of fiscal policy, expansionary and contractionary policy, and the lags that make
+  policy hard &mdash; plus the framework links your exam uses and this module leaves out: direct and indirect effects on
+  aggregate demand, the effect on output and the price level, the spending and tax multipliers, and discretionary
+  policy.</p>
+  <div class="source-line">
+    <span>Textbook pages 199&ndash;208</span><span>&middot;</span><span>15 terms</span><span>&middot;</span>
+    <span>Topic 3.8</span><span>&middot;</span><span>8 states, one diagram</span>
+  </div>
+<section class="section" id="howto">
+  <h2>How to use this guide</h2>
+  <p>Read Module 20 in your textbook first. Entries 1 to 5 are the reason for fiscal policy and its tools; entries 6 to 9
+  are what the policy does and how much of it you need; entries 10 to 13 are why it is hard; entries 14 and 15 are
+  background.</p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <tbody>
+        <tr><td><span class="mark exam">&#9733; Exam</span></td><td><b>Exam term.</b> Define it, explain it and draw it. Thirteen of these.</td></tr>
+        <tr><td><span class="mark bg">&#9675; Background</span></td><td><b>Background.</b> Worth knowing, not tested. Two of these.</td></tr>
+        <tr><td><span class="mark flag">&#9873; Not in the textbook</span></td><td><b>Learn it from here.</b> Your exam needs it and Module 20 does not have it. Five entries carry this flag.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>Every entry ends with two <b>Check yourself</b> questions. Answer them before opening the
+      answer, then tick <b>Got it</b>.</li>
+    <li>Use the diagram below with entries 1 and 6 to 13. Press every button and watch which curve moves, where the
+      economy lands, and which gap is left.</li>
+    <li>Do the drill after entry 7, and again at the end.</li>
+  </ul>
+  <div class="flag">
+    <p><b>Four questions decide most fiscal-policy answers.</b> Is output below or above Y<sub>F</sub>, so is the gap
+    recessionary or inflationary? Which way must <b>AD</b> shift, so is the policy expansionary or contractionary? Which
+    tool &mdash; <b>purchases, taxes or transfers</b> &mdash; and which way does it move? And what happens to the
+    <b>price level</b> as well as output?</p>
+  </div>
+</section>
+
+<!-- ============ THE AD-AS DIAGRAM ============ -->
+<section class="section" id="diagram">
+  <h2>One economy, two gaps, and policy for each</h2>
+  <p>The same economy as in Module 19: Y<sub>F</sub> = $800 billion. Pick a state to see what the government faces and what
+  its policy does. The solid curves are where the economy is; the dashed curve is the one that moved; the open circle is
+  where the economy started.</p>
+
+  <div class="widget">
+    <div class="widget-title">Choose a state</div>
+    <div class="chips">
+      <button type="button" class="chip" aria-pressed="false" data-show="gap_r">A recessionary gap</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="exp">Expansionary fiscal policy</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="gap_i">An inflationary gap</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="con">Contractionary fiscal policy</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="lag1">Wages begin to fall</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="lag2">The stimulus arrives late</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="ss_up">Stagflation: stimulate</button>
+      <button type="button" class="chip" aria-pressed="false" data-show="ss_dn">Stagflation: restrain</button>
+    </div>
+<svg id="asfig" class="adas-svg" viewBox="0 0 720 395" role="img" aria-label="Aggregate demand and short-run aggregate supply on one diagram, with the long-run curve">
+<defs><marker id="asah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs>
+<path class="ax" d="M70 30 V330 H640"></path>
+<text class="tk" x="70.0" y="346" text-anchor="middle">0</text>
+<text class="tk" x="150.0" y="346" text-anchor="middle">200</text>
+<text class="tk" x="230.0" y="346" text-anchor="middle">400</text>
+<text class="tk" x="310.0" y="346" text-anchor="middle">600</text>
+<text class="tk" x="470.0" y="346" text-anchor="middle">1000</text>
+<text class="tk" x="550.0" y="346" text-anchor="middle">1200</text>
+<text class="tk" x="630.0" y="346" text-anchor="middle">1400</text>
+<text class="tk" x="390.0" y="346" text-anchor="middle">Y<tspan dy="3" font-size="9">F</tspan></text>
+<text class="tk" x="64" y="334.0" text-anchor="end">0</text>
+<text class="tk" x="64" y="276.0" text-anchor="end">4</text>
+<text class="tk" x="64" y="218.0" text-anchor="end">8</text>
+<text class="tk" x="64" y="160.0" text-anchor="end">12</text>
+<text class="tk" x="64" y="102.0" text-anchor="end">16</text>
+<text class="tk" x="64" y="44.0" text-anchor="end">20</text>
+<text class="rl" x="30" y="18">Price level</text>
+<text class="rl" x="640" y="368" text-anchor="end">Real GDP ($ billions)</text>
+<path class="lras" d="M390.0 330.0 V69.0"></path>
+<text class="cl" x="390.0" y="61.0" text-anchor="middle">LRAS</text>
+<g id="as-gap_r" hidden>
+<path class="curve" d="M106.0 105.2 L466.0 235.8"></path>
+<text class="cl" x="473.0" y="239.8">AD1</text>
+<path class="curve" d="M190.0 257.5 L510.0 141.5"></path>
+<text class="cl" x="517.0" y="145.5">SRAS1</text>
+<path class="arr" d="M359.0 322.8 H389.0"></path>
+<path class="gl" d="M70 196.6 H358.0 V330"></path>
+<circle class="pt" cx="358.0" cy="196.6" r="6"></circle>
+<text class="ptl" x="368.0" y="184.6" text-anchor="start">(720, 9.2)</text>
+</g>
+<g id="as-exp" hidden>
+<path class="curve" d="M106.0 105.2 L466.0 235.8"></path>
+<text class="cl" x="473.0" y="239.8">AD1</text>
+<path class="curve" d="M190.0 257.5 L510.0 141.5"></path>
+<text class="cl" x="517.0" y="145.5">SRAS1</text>
+<path class="curve2" d="M170.0 105.2 L530.0 235.8"></path>
+<text class="cl" x="537.0" y="239.8">AD2</text>
+<path class="arr" marker-end="url(#asah)" d="M166.0 127.0 H225.0"></path>
+<circle class="gpt" cx="358.0" cy="196.6" r="5"></circle>
+<path class="arr" marker-end="url(#asah)" d="M358.0 196.6 L396.0 179.0"></path>
+<path class="gl" d="M70 185.0 H390.0 V330"></path>
+<circle class="pt" cx="390.0" cy="185.0" r="6"></circle>
+<text class="ptl" x="400.0" y="173.0" text-anchor="start">(800, 10)</text>
+</g>
+<g id="as-gap_i" hidden>
+<path class="curve" d="M234.0 105.2 L594.0 235.8"></path>
+<text class="cl" x="601.0" y="239.8">AD1</text>
+<path class="curve" d="M190.0 257.5 L510.0 141.5"></path>
+<text class="cl" x="517.0" y="145.5">SRAS1</text>
+<path class="arr" d="M391.0 322.8 H421.0"></path>
+<path class="gl" d="M70 173.4 H422.0 V330"></path>
+<circle class="pt" cx="422.0" cy="173.4" r="6"></circle>
+<text class="ptl" x="432.0" y="161.4" text-anchor="start">(880, 10.8)</text>
+</g>
+<g id="as-con" hidden>
+<path class="curve" d="M234.0 105.2 L594.0 235.8"></path>
+<text class="cl" x="601.0" y="239.8">AD1</text>
+<path class="curve" d="M190.0 257.5 L510.0 141.5"></path>
+<text class="cl" x="517.0" y="145.5">SRAS1</text>
+<path class="curve2" d="M170.0 105.2 L530.0 235.8"></path>
+<text class="cl" x="537.0" y="239.8">AD2</text>
+<path class="arr" marker-end="url(#asah)" d="M294.0 127.0 H235.0"></path>
+<circle class="gpt" cx="422.0" cy="173.4" r="5"></circle>
+<path class="arr" marker-end="url(#asah)" d="M422.0 173.4 L384.0 191.0"></path>
+<path class="gl" d="M70 185.0 H390.0 V330"></path>
+<circle class="pt" cx="390.0" cy="185.0" r="6"></circle>
+<text class="ptl" x="400.0" y="173.0" text-anchor="start">(800, 10)</text>
+</g>
+<g id="as-lag1" hidden>
+<path class="curve" d="M106.0 105.2 L466.0 235.8"></path>
+<text class="cl" x="473.0" y="239.8">AD1</text>
+<path class="curve" d="M190.0 257.5 L510.0 141.5"></path>
+<text class="cl" x="517.0" y="145.5">SRAS1</text>
+<path class="curve2" d="M222.0 257.5 L542.0 141.5"></path>
+<text class="cl" x="549.0" y="165.5">SRAS2</text>
+<path class="arr" marker-end="url(#asah)" d="M230.0 243.0 H257.0"></path>
+<circle class="gpt" cx="358.0" cy="196.6" r="5"></circle>
+<path class="arr" marker-end="url(#asah)" d="M358.0 196.6 L380.0 208.4"></path>
+<path class="arr" d="M375.0 322.8 H389.0"></path>
+<path class="gl" d="M70 202.4 H374.0 V330"></path>
+<circle class="pt" cx="374.0" cy="202.4" r="6"></circle>
+<text class="ptl" x="384.0" y="190.4" text-anchor="start">(760, 8.8)</text>
+</g>
+<g id="as-lag2" hidden>
+<path class="curve" d="M106.0 105.2 L466.0 235.8"></path>
+<text class="cl" x="473.0" y="239.8">AD1</text>
+<path class="curve" d="M222.0 257.5 L542.0 141.5"></path>
+<text class="cl" x="549.0" y="145.5">SRAS2</text>
+<path class="curve2" d="M170.0 105.2 L530.0 235.8"></path>
+<text class="cl" x="537.0" y="239.8">AD2</text>
+<path class="arr" marker-end="url(#asah)" d="M166.0 127.0 H225.0"></path>
+<circle class="gpt" cx="374.0" cy="202.4" r="5"></circle>
+<path class="arr" marker-end="url(#asah)" d="M374.0 202.4 L412.0 184.8"></path>
+<path class="arr" d="M391.0 322.8 H405.0"></path>
+<path class="gl" d="M70 190.8 H406.0 V330"></path>
+<circle class="pt" cx="406.0" cy="190.8" r="6"></circle>
+<text class="ptl" x="416.0" y="178.8" text-anchor="start">(840, 9.6)</text>
+</g>
+<g id="as-ss_up" hidden>
+<path class="curve" d="M170.0 105.2 L530.0 235.8"></path>
+<text class="cl" x="537.0" y="239.8">AD1</text>
+<path class="curve" d="M126.0 257.5 L446.0 141.5"></path>
+<text class="cl" x="453.0" y="145.5">SRAS1</text>
+<path class="curve2" d="M234.0 105.2 L594.0 235.8"></path>
+<text class="cl" x="601.0" y="239.8">AD2</text>
+<path class="arr" marker-end="url(#asah)" d="M230.0 127.0 H289.0"></path>
+<circle class="gpt" cx="358.0" cy="173.4" r="5"></circle>
+<path class="arr" marker-end="url(#asah)" d="M358.0 173.4 L396.0 155.8"></path>
+<path class="gl" d="M70 161.8 H390.0 V330"></path>
+<circle class="pt" cx="390.0" cy="161.8" r="6"></circle>
+<text class="ptl" x="380.0" y="149.8" text-anchor="end">(800, 11.6)</text>
+</g>
+<g id="as-ss_dn" hidden>
+<path class="curve" d="M170.0 105.2 L530.0 235.8"></path>
+<text class="cl" x="537.0" y="239.8">AD1</text>
+<path class="curve" d="M126.0 257.5 L446.0 141.5"></path>
+<text class="cl" x="453.0" y="145.5">SRAS1</text>
+<path class="curve2" d="M106.0 105.2 L466.0 235.8"></path>
+<text class="cl" x="473.0" y="239.8">AD2</text>
+<path class="arr" marker-end="url(#asah)" d="M230.0 127.0 H171.0"></path>
+<circle class="gpt" cx="358.0" cy="173.4" r="5"></circle>
+<path class="arr" marker-end="url(#asah)" d="M358.0 173.4 L320.0 191.0"></path>
+<path class="arr" d="M327.0 322.8 H389.0"></path>
+<path class="gl" d="M70 185.0 H326.0 V330"></path>
+<circle class="pt" cx="326.0" cy="185.0" r="6"></circle>
+<text class="ptl" x="336.0" y="173.0" text-anchor="start">(640, 10)</text>
+</g>
+</svg>
+    <div class="readouts">
+      <div class="ro"><span class="k">Price level</span><span class="v" id="ro0">&ndash;</span></div>
+      <div class="ro"><span class="k">Real GDP</span><span class="v" id="ro1">&ndash;</span></div>
+      <div class="ro"><span class="k">Output gap</span><span class="v" id="ro2">&ndash;</span></div>
+      <div class="ro"><span class="k">What happened</span><span class="v hl" id="ro3">&ndash;</span></div>
+    </div>
+    <p class="figcap" id="pcap"></p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>The 15 terms</h2>
+</section>
+<div class="entry-tools" id="entryTools"><button type="button" id="expandAll">Expand all</button><button type="button" id="collapseAll">Collapse all</button><span class="entry-count" id="entryCount"></span></div>
+
+<article class="entry" id="e1">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e1-body"><span class="entry-num">01</span><h2>Stabilization policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Stabilization policy is the use of government policy to reduce the severity of recessions and rein in excessively strong expansions.</p>
+  <div class="entry-body" id="e1-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Stabilization policy</b> is the use of government policy to reduce the severity of recessions and rein in excessively strong expansions.</p></div>
+  <p class="reading">Textbook pages 199&ndash;200.</p>
+
+  <p>The economy does correct itself, but slowly: most economists think it typically takes <b>a decade or more</b> for output to trend back to potential. During that time unemployment stays high. This is the background to Keynes&rsquo;s remark that &ldquo;in the long run we are all dead.&rdquo;</p>
+
+  <p>So the government can <b>shift AD</b> to get the economy back to full employment sooner. Its aim is the output gap, not growth: policy moves AD around a given Y<sub>F</sub>; it does not move LRAS.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Stabilization policy is not a claim that the economy never self-corrects. It is a claim that waiting is slow and costly.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 200.</span> Under active policy the U.S. economy returned to potential output in 1996 after about 5 years of recessionary gap, and in 2001 after about 4 years of inflationary gap &mdash; much shorter than a decade or more.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> The recessionary gap is &minus;10%, $80 billion below Y<sub>F</sub> = 800. Policy that shifts AD right by $160 billion puts output back at <b>800</b> and the price level at <b>10</b>, without waiting for wages to fall.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A thermostat.</span> It does not change how big the house is; it keeps the temperature near the target instead of waiting for the weather to turn.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is carried out by <a href="#e2">fiscal policy</a> (entry 2), either <a href="#e6">expansionary</a> (entry 6) or <a href="#e7">contractionary</a> (entry 7), and its record is weighed in <a href="#e14">entry 14</a>.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">1.1</span> What does stabilization policy try to reduce?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The severity of <b>recessions</b>, and it reins in excessively strong <b>expansions</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">1.2</span> Does stabilization policy shift LRAS?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. It shifts <b>AD</b> to bring output back to Y<sub>F</sub>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got1"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e2">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e2-body"><span class="entry-num">02</span><h2>Fiscal policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Fiscal policy is the use of taxes, government transfers or government purchases of goods and services to stabilize the economy by shifting the aggregate demand curve.</p>
+  <div class="entry-body" id="e2-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Fiscal policy</b> is the use of taxes, government transfers or government purchases of goods and services to stabilize the economy by shifting the aggregate demand curve.</p></div>
+  <p class="reading">Textbook page 204.</p>
+
+  <p>There are three tools: <b>government purchases</b>, <b>taxes</b> and <b>transfers</b>. Your exam groups them as <b>government spending</b> and <b>taxes/transfers</b>.</p>
+
+  <p>Governments use it to reach macroeconomic goals such as <b>full employment</b>. Fiscal policy is made by the legislature and the executive; <b>monetary policy</b> (interest rates, the money supply) is made by the central bank and is not fiscal policy.</p>
+
+  <div class="watch"><p><b>Watch out.</b> An interest-rate cut or a change in the money supply is <b>monetary</b>, not fiscal, even though it also shifts AD. The review questions test this.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 204.</span> The 2008 stimulus package was &ldquo;a classic example of fiscal policy.&rdquo;</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Figure 20.3 (2008).</span> Purchases of goods and services were 56% of U.S. government spending (13 + 16 + 27) and transfers 44% (15 + 20 + 9).</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A city in a slump.</span> It could build a stadium (a purchase), cut the sales tax (a tax) or mail relief cheques (a transfer). All three are fiscal policy.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It uses <a href="#e3">purchases</a> (entry 3), <a href="#e4">transfers</a> (entry 4) and <a href="#e5">taxes</a> (entry 5), comes as <a href="#e6">expansionary</a> or <a href="#e7">contractionary</a> policy (entries 6 and 7) and is the kind of policy <a href="#e11">that is discretionary</a> (entry 11). <a href="#e1">Entry 1</a> gives the reason for it.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">2.1</span> Name the three variables the government can change to carry out fiscal policy.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Government <b>purchases</b>, <b>taxes</b> and <b>transfers</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">2.2</span> Is a cut in the central bank&rsquo;s interest rate fiscal policy?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. It is <b>monetary</b> policy.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got2"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e3">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e3-body"><span class="entry-num">03</span><h2>Government purchases of goods and services</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Government purchases of goods and services are spending by the government on things it receives: ammunition for the military, the salaries of public school teachers, a new road.</p>
+  <div class="entry-body" id="e3-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Government purchases of goods and services</b> are spending by the government on things it receives: ammunition for the military, the salaries of public school teachers, a new road. They are the <b>G</b> in GDP = C + I + G + X &minus; IM.</p></div>
+  <p class="reading">Textbook pages 203&ndash;204, equation 20-1.</p>
+
+  <p>This is the one variable the government <b>directly controls</b> on the spending side of GDP. National defense and education are the large items; state and local services such as police and highways are the rest.</p>
+
+  <p>Purchases buy a good or service. A payment for which nothing is received in return is a <b>transfer</b>, and is not part of G.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Social Security payments, unemployment benefits and other transfers are <b>not</b> G. They move AD only after households spend them.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 20.3.</span> National defense is 13% of government spending, education 16% and other goods and services 27%.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">One equation.</span> An extra $32 billion of purchases raises spending on final goods and services by $32 billion in the first round, before the multiplier of entry 9.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A pay rise.</span> A public school teacher&rsquo;s salary is a purchase of her services. A retirement cheque to the same teacher later is a transfer.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a tool of <a href="#e2">fiscal policy</a> (entry 2), is the opposite of <a href="#e4">a transfer</a> only in what it buys (entry 4 and <a href="#e5">entry 5</a>), is sized with <a href="#e9">the multiplier</a> (entry 9), and its share of the budget is in <a href="#e15">entry 15</a>.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">3.1</span> Is a Social Security payment part of G?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. It buys nothing in return, so it is a <b>transfer</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">3.2</span> Which tool of fiscal policy does the government control directly?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Government purchases</b> of goods and services.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got3"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e4">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e4-body"><span class="entry-num">04</span><h2>Government transfers</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Government transfers are payments by the government to households for which no good or service is provided in return.</p>
+  <div class="entry-body" id="e4-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Government transfers</b> are payments by the government to households for which no good or service is provided in return.</p></div>
+  <p class="reading">Textbook page 203.</p>
+
+  <p>The big American programs are <b>Social Security</b>, <b>Medicare</b> and <b>Medicaid</b>; smaller ones include <b>unemployment insurance</b> and food stamps. Together they are a very large part of the budget in the United States, Canada and Europe.</p>
+
+  <p>Transfers raise <b>disposable income</b>, so they raise consumer spending. A cut in transfers does the opposite.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Raising transfers is expansionary and cutting them is contractionary. The sign follows the effect on AD, not the direction of the change.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Review, Check Your Understanding 1(b).</span> Making unemployed workers eligible for benefits for more weeks is an increase in government transfers: an <b>expansionary</b> fiscal policy.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">MPC = 0.8.</span> A transfer of $40 billion lifts disposable income by $40 billion; households spend $32 billion of it in the first round and save $8 billion.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A relief cheque.</span> The government mails $500 to each household and receives nothing in return.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a tool of <a href="#e2">fiscal policy</a> (entry 2), is the counterpart of <a href="#e3">purchases</a> (entry 3), acts through disposable income like <a href="#e5">taxes</a> (entry 5), is sized with <a href="#e9">the multiplier</a> (entry 9), and its share of the budget is in <a href="#e15">entry 15</a>.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">4.1</span> What does the government receive in return for a transfer?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Nothing</b>. That is what makes it a transfer.</p></div></details></div>
+    <div class="q"><p><span class="qn">4.2</span> Is an increase in unemployment benefits expansionary or contractionary?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Expansionary</b>: it raises disposable income and spending.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got4"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e5">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e5-body"><span class="entry-num">05</span><h2>Direct and indirect effects on aggregate demand</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A change in government purchases affects AD directly, because the government itself does the spending.</p>
+  <div class="entry-body" id="e5-body">
+  <div class="notinbook"><p><b>&#9873; Partly not in this module &mdash; learn it from here.</b> Your textbook explains how a tax change reaches consumer spending through disposable income, but never says that purchases act <b>directly</b> on AD and taxes and transfers act <b>indirectly</b>. Your exam does.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>A change in government <b>purchases</b> affects AD <b>directly</b>, because the government itself does the spending. A change in <b>taxes or transfers</b> affects AD <b>indirectly</b>: it first changes disposable income, and only then consumer spending.</p></div>
+  <p class="reading">Textbook page 204.</p>
+
+  <p><b>Disposable income</b> is income after taxes are paid and transfers received. A tax rise or a transfer cut lowers it, and lower disposable income lowers consumer spending. A tax cut or a transfer rise does the reverse.</p>
+
+  <p>Taxes on profits can also change investment spending. Because households <b>save</b> part of any change in disposable income, the first round of a tax change is smaller than the change itself.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A $40 billion tax cut does not add $40 billion to spending. Only the part households spend counts, so a tax cut is a weaker tool than the same-sized rise in purchases.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 204.</span> &ldquo;Either an increase in taxes or a decrease in government transfers reduces disposable income&rdquo; and so reduces consumer spending.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">MPC = 0.8.</span> A $40 billion rise in purchases adds <b>$40 billion</b> to first-round spending. A $40 billion tax cut adds only <b>$32 billion</b> (0.8 &times; 40): households save $8 billion.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Cash and a coupon.</span> A coupon for $40 of groceries is spent in full at once. $40 in cash is partly spent and partly saved.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It separates <a href="#e3">purchases</a> from <a href="#e4">transfers</a> (entries 3 and 4), applies to <a href="#e2">every tool of fiscal policy</a> (entry 2), is why <a href="#e6">expansionary</a> and <a href="#e7">contractionary</a> policy (entries 6 and 7) need different amounts, and is measured by <a href="#e9">the multiplier</a> (entry 9).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">5.1</span> Which tool of fiscal policy affects AD directly?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Government purchases</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">5.2</span> Why does a tax cut raise spending by less than the tax cut?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Households <b>save</b> part of the extra disposable income.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got5"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e6">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e6-body"><span class="entry-num">06</span><h2>Expansionary fiscal policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Expansionary fiscal policy is fiscal policy that increases aggregate demand.</p>
+  <div class="entry-body" id="e6-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Expansionary fiscal policy</b> is fiscal policy that increases aggregate demand.</p></div>
+  <p class="reading">Textbook page 205, Figure 20.4.</p>
+
+  <p>It takes one of three forms: an <b>increase in government purchases</b>, a <b>cut in taxes</b>, or an <b>increase in transfers</b>.</p>
+
+  <p>It is used against a <b>recessionary gap</b>: it shifts AD right, moves the economy up SRAS and, if the shift is the right size, puts output back at Y<sub>F</sub>.</p>
+
+  <div class="watch"><p><b>Watch out.</b> The word describes the effect on AD, not the direction of the tax change: a tax <b>cut</b> is expansionary, a tax <b>rise</b> is contractionary.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 20.4.</span> AD1 shifts to AD2, closing the recessionary gap Y<sub>P</sub> &minus; Y<sub>1</sub> at E<sub>2</sub>.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> From (720, 9.2) AD shifts right by $160 billion to <b>(800, 10)</b>: output rises 11.1% and the price level 8.7%.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A rebate.</span> An income tax rebate puts cash in households&rsquo; hands: expansionary.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It raises AD in the way <a href="#e5">entry 5</a> describes, closes the gap that <a href="#e1">stabilization policy</a> (entry 1) targets, is the opposite of <a href="#e7">contractionary policy</a> (entry 7), and changes <a href="#e8">output and the price level</a> (entry 8). <a href="#e2">Entry 2</a> lists the tools, <a href="#e9">entry 9</a> sizes them, <a href="#e10">entry 10</a> says how long they take, and <a href="#e12">entry 12</a> what happens if they take too long.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">6.1</span> Name the three forms of expansionary fiscal policy.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A rise in <b>purchases</b>, a <b>tax cut</b> or a rise in <b>transfers</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">6.2</span> Which gap is it used against?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A <b>recessionary</b> gap.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got6"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e7">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e7-body"><span class="entry-num">07</span><h2>Contractionary fiscal policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Contractionary fiscal policy is fiscal policy that reduces aggregate demand.</p>
+  <div class="entry-body" id="e7-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Contractionary fiscal policy</b> is fiscal policy that reduces aggregate demand.</p></div>
+  <p class="reading">Textbook pages 205&ndash;206, Figure 20.5.</p>
+
+  <p>It takes one of three forms: a <b>reduction in government purchases</b>, a <b>rise in taxes</b>, or a <b>reduction in transfers</b>.</p>
+
+  <p>It is used against an <b>inflationary gap</b>: it shifts AD left and moves the economy down SRAS. President Johnson&rsquo;s temporary 10% income tax surcharge in 1968 is the textbook example.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Contractionary policy does not shrink the economy below Y<sub>F</sub>. Aimed at an inflationary gap, it brings output <b>down to</b> Y<sub>F</sub>.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Review, Check Your Understanding 1(a) and (c).</span> Closing military bases cuts government purchases, and a higher federal gasoline tax raises taxes. Both are <b>contractionary</b>.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> From (880, 10.8) AD shifts left by $160 billion to <b>(800, 10)</b>: output falls 9.1% and the price level 7.4%.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A temporary surcharge.</span> Everyone&rsquo;s income tax is raised for a year to cool an overheated economy.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the opposite of <a href="#e6">expansionary policy</a> (entry 6), uses the tools of <a href="#e2">entry 2</a> in the way <a href="#e5">entry 5</a> describes, serves <a href="#e1">stabilization</a> (entry 1), moves <a href="#e8">output and the price level</a> (entry 8) and is sized by <a href="#e9">the multiplier</a> (entry 9).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">7.1</span> Name the three forms of contractionary fiscal policy.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A cut in <b>purchases</b>, a <b>tax rise</b> or a cut in <b>transfers</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">7.2</span> Which gap is it used against?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>An <b>inflationary</b> gap.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got7"> Got it</label>
+  </div>
+</div>
+</article>
+
+<!-- ============ THE DRILL ============ -->
+<section class="section" id="sorter">
+  <h2>Drill: which kind of policy?</h2>
+  <p>Twelve actions. Is each <b>expansionary fiscal policy</b>, <b>contractionary fiscal policy</b>, or <b>not fiscal
+  policy</b> at all?</p>
+  <div class="widget">
+    <div id="sorter-list"></div>
+    <p class="score" id="sorter-score">0 of 12 answered</p>
+    <button type="button" id="sorter-reset">Start again</button>
+  </div>
+</section>
+<article class="entry" id="e8">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e8-body"><span class="entry-num">08</span><h2>Fiscal policy, output and the price level</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Fiscal policy shifts AD, so it changes real output, employment and the price level in the short run.</p>
+  <div class="entry-body" id="e8-body">
+  <div class="notinbook"><p><b>&#9873; Partly not in this module &mdash; learn it from here.</b> Your textbook draws only the policy that closes a gap exactly. Your exam asks what fiscal policy does to <b>output, employment and the price level</b> in general, and calls the target <b>full employment</b> (the book says potential output).</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>Fiscal policy shifts AD, so it changes <b>real output, employment and the price level</b> in the short run. Expansionary policy raises all three; contractionary policy lowers all three.</p></div>
+  <p class="reading">Textbook pages 205&ndash;206, Figures 20.4 and 20.5.</p>
+
+  <p>The target is <b>full-employment output</b>, Y<sub>F</sub> (your textbook says potential output). A negative (recessionary) gap calls for expansion; a positive (inflationary) gap calls for contraction.</p>
+
+  <p>The economy slides along SRAS, so <b>the price level moves too</b>, and the AD shift needed is larger than the output gap. In this guide&rsquo;s diagram a gap of $80 billion needs AD to shift by $160 billion.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Do not draw the economy moving straight across to Y<sub>F</sub>. On the graph it climbs SRAS, and the price level <b>rises</b> in an expansion and <b>falls</b> in a contraction.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 20.4.</span> At E<sub>1</sub> output Y<sub>1</sub> is below Y<sub>P</sub>; after AD1 shifts to AD2 the price level has risen from P<sub>1</sub> to P<sub>2</sub>.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> The gap is &minus;10% = $80 billion. The shift of $160 billion lifts output $80 billion (11.1%) and the price level from 9.2 to <b>10</b> (+8.7%).</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Cooling a boom.</span> Contractionary policy against an inflationary gap lowers the price level from 10.8 to 10: 7.4% lower.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is what <a href="#e6">expansionary</a> and <a href="#e7">contractionary</a> policy do (entries 6 and 7). It also explains why <a href="#e12">late policy overshoots</a> (entry 12) and why <a href="#e13">policy against stagflation</a> (entry 13) is hard.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">8.1</span> What happens to the price level under expansionary policy aimed at a recessionary gap?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It <b>rises</b>, because the economy moves up SRAS.</p></div></details></div>
+    <div class="q"><p><span class="qn">8.2</span> A recessionary gap is $80 billion. Must AD shift by $80 billion to close it?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. In this guide&rsquo;s diagram it must shift by <b>$160 billion</b>, because the price level rises along SRAS.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got8"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e9">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e9-body"><span class="entry-num">09</span><h2>The spending multiplier and the tax multiplier</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The spending multiplier is 1 &divide; (1 &minus; MPC).</p>
+  <div class="entry-body" id="e9-body">
+  <div class="notinbook"><p><b>&#9873; Not in this module &mdash; learn it from here.</b> Module 20 never mentions the multiplier. Your exam says the <b>government spending multiplier is greater than the tax multiplier</b> and asks you to calculate the effect of a policy. You met the spending rounds in Module 16; this puts them to work.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>spending multiplier</b> is 1 &divide; (1 &minus; MPC). The <b>tax multiplier</b> is &minus;MPC &divide; (1 &minus; MPC). The government <b>spending multiplier is greater</b> than the tax multiplier.</p></div>
+  <p class="reading">Module 16, pages 158&ndash;160; the policy use is the exam&rsquo;s.</p>
+
+  <p>Why is spending bigger? A dollar of purchases is spent in <b>full</b> in the first round; a dollar of tax cut is spent only to the extent of the <b>MPC</b>, because the rest is saved. A transfer works like a tax cut, with the opposite sign to a tax.</p>
+
+  <p>With MPC = 0.8 the multipliers are 5 and &minus;4. To shift AD by $160 billion the government must raise purchases by <b>$32 billion</b>, or cut taxes by <b>$40 billion</b>, or raise transfers by <b>$40 billion</b>.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Compare the <b>size</b> of the multipliers, not the sign. The tax multiplier is negative (a tax rise lowers AD), and its size, 4, is less than 5.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 158&ndash;160.</span> Each round of spending is the MPC times the one before, and the rounds add up to 1 &divide; (1 &minus; MPC) times the first round.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">MPC = 0.8.</span> 1 &divide; (1 &minus; 0.8) = <b>5</b>; &minus;0.8 &divide; 0.2 = <b>&minus;4</b>. $32 billion of purchases shifts AD by 5 &times; 32 = <b>$160 billion</b>; a $40 billion tax cut by 4 &times; 40 = <b>$160 billion</b>. A balanced rise of $40 billion in both moves AD by 5 &times; 40 &minus; 4 &times; 40 = <b>$40 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">The same $100.</span> Spent by the government, the first round is $100. Handed to households who save $20, the first round is $80.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It sizes the tools of <a href="#e3">purchases</a>, <a href="#e4">transfers</a> and <a href="#e5">taxes</a> (entries 3, 4 and 5), and tells you how much <a href="#e6">expansionary</a> or <a href="#e7">contractionary</a> policy (entries 6 and 7) is needed.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">9.1</span> Which is larger in size: the government spending multiplier or the tax multiplier?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The <b>spending</b> multiplier (5 against 4 when MPC = 0.8).</p></div></details></div>
+    <div class="q"><p><span class="qn">9.2</span> With a multiplier of 5, how much must purchases rise to shift AD by $160 billion?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>$32 billion</b> (160 &divide; 5).</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got9"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e10">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e10-body"><span class="entry-num">10</span><h2>Time lags in fiscal policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>There are time lags in fiscal policy: it takes time to decide on and carry out a policy action, so its effect arrives well after the problem it was meant to solve.</p>
+  <div class="entry-body" id="e10-body">
+  <div class="notinbook"><p><b>&#9873; Partly not in this module &mdash; learn it from here.</b> Your textbook describes all three delays but never names them, and never says which fiscal policy they apply to (see the next entry).</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>There are <b>time lags</b> in fiscal policy: it takes time to decide on and carry out a policy action, so its effect arrives well after the problem it was meant to solve.</p></div>
+  <p class="reading">Textbook page 206.</p>
+
+  <p>Your textbook gives three delays. <b>Recognition:</b> data take time to collect, so recessions are often recognised only months after they start. <b>Decision:</b> a spending plan takes months to design and to pass. <b>Implementation:</b> money takes time to be spent &mdash; a road project starts with surveying, not with big payments.</p>
+
+  <p>The exam asks you to say <b>why</b> there are lags; naming the three delays is a good answer.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A lag does not mean fiscal policy never works. It means the effect can come too late to help.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 206.</span> A road project begins with activities such as surveying that &ldquo;don&rsquo;t involve spending large sums.&rdquo;</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Review, multiple choice 1.</span> Three statements are true: Congress takes time to pass changes, data take time to collect and analyze, and a gap takes time to be recognised. The answer is <b>all three</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Disaster relief.</span> Relief paid out quickly after a hurricane has almost no lag. Relief that must first be legislated has a long one.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It makes <a href="#e6">expansionary</a> policy a risky tool (entry 6), applies to <a href="#e11">discretionary policy</a> (entry 11), and its worst result is in <a href="#e12">entry 12</a>.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">10.1</span> Name one reason for a lag in fiscal policy.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The government must <b>recognise</b> the gap, <b>decide</b> on a plan, or <b>spend</b> the money &mdash; each takes time.</p></div></details></div>
+    <div class="q"><p><span class="qn">10.2</span> Is relief that is already law quicker or slower than relief that must be legislated?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Quicker.</b> There is no decision lag.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got10"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e11">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e11-body"><span class="entry-num">11</span><h2>Discretionary fiscal policy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Discretionary fiscal policy is fiscal policy that results from a deliberate decision of the government: a new law, a new budget or a new tax rate, passed to deal with a particular situation.</p>
+  <div class="entry-body" id="e11-body">
+  <div class="notinbook"><p><b>&#9873; Not in this module &mdash; learn it from here.</b> The word <b>discretionary</b> does not appear in Module 20. Your exam uses it for the fiscal policy that has lags, and sets it against the <b>automatic stabilizers</b> of Module 21.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p><b>Discretionary fiscal policy</b> is fiscal policy that results from a deliberate decision of the government: a new law, a new budget or a new tax rate, passed to deal with a particular situation.</p></div>
+  <p class="reading">Not in this module; Module 21, pages 212&ndash;216.</p>
+
+  <p>Every example in Module 20 is discretionary: the 1968 surcharge, the 2008 stimulus package, closing military bases. Someone had to decide.</p>
+
+  <p>Discretionary policy is set against <b>automatic stabilizers</b>, which work without any new decision and are the subject of Module 21. That is why the lags of the last entry belong to discretionary policy.</p>
+
+  <div class="watch"><p><b>Watch out.</b> &ldquo;Discretionary&rdquo; is not a criticism. It only says that a decision was needed, and a decision takes time.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 204&ndash;205.</span> The 2008 stimulus package and the 1968 income tax surcharge were each deliberate acts of policy.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> A policy sized for a gap of &minus;10% shifts AD by $160 billion. If the gap has shrunk to &minus;5% by the time it takes effect, only $80 billion was needed.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A new law.</span> A tax cut passed by Congress is discretionary. Tax revenue that falls on its own when incomes fall is not.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the kind of policy that <a href="#e2">entry 2</a> describes and the policy to which the <a href="#e10">lags</a> of entry 10 apply.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">11.1</span> Is a stimulus package passed by the legislature discretionary?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Yes. It needs a <b>deliberate decision</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">11.2</span> What is discretionary fiscal policy set against?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Automatic stabilizers</b>, which need no new decision.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got11"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e12">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e12-body"><span class="entry-num">12</span><h2>Policy that arrives too late</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Because of the lags, an expansionary policy aimed at a recessionary gap can arrive after the economy has largely recovered, push output above YF and turn the recessionary gap into an inflationary gap.</p>
+  <div class="entry-body" id="e12-body">
+  <div class="defn"><span class="lbl">Definition</span><p>Because of the lags, an expansionary policy aimed at a recessionary gap can arrive after the economy has largely recovered, push output <b>above</b> Y<sub>F</sub> and turn the recessionary gap into an <b>inflationary gap</b>.</p></div>
+  <p class="reading">Textbook page 206.</p>
+
+  <p>The gap is not frozen while the government makes up its mind. With unemployment high, nominal wages fall and SRAS shifts right, so the gap shrinks <b>on its own</b>.</p>
+
+  <p>A policy designed for the old, bigger gap then overshoots. In the diagram, a stimulus sized for a 10% gap lands on an economy that is already only 5% below, and ends 5% <b>above</b>.</p>
+
+  <div class="watch"><p><b>Watch out.</b> The danger is not that stimulus is always wrong. In a long, deep slowdown the same policy is right. The risk is mistiming and mis-sizing.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 206.</span> &ldquo;The recessionary gap may have turned into an inflationary gap by the time the fiscal policy takes effect. In that case, the fiscal policy will make things worse instead of better.&rdquo;</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> The gap goes from &minus;10% to &minus;5% without policy. Then AD shifts right $160 billion, and the economy lands at <b>(840, 9.6)</b>: +5%, which is an inflationary gap.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A late heater.</span> Switching the heating on after the sun has already warmed the room makes it too hot.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It combines <a href="#e6">expansionary policy</a> (entry 6) with the <a href="#e10">lags</a> of entry 10, and shows why <a href="#e8">the size and the timing of the shift</a> (entry 8) matter. <a href="#e13">Entry 13</a> is the other reason policy is hard.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">12.1</span> What gap can an expansionary policy create if it arrives too late?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>An <b>inflationary</b> gap.</p></div></details></div>
+    <div class="q"><p><span class="qn">12.2</span> Why does the gap shrink while the government is deciding?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>High unemployment pulls <b>wages down</b>, and SRAS shifts right.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got12"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e13">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e13-body"><span class="entry-num">13</span><h2>Fiscal policy and a supply shock</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>After a negative supply shock fiscal policy faces a trade-off with no good answer: raising AD restores output but raises the price level further, and lowering AD curbs prices but deepens the fall in output.</p>
+  <div class="entry-body" id="e13-body">
+  <div class="defn"><span class="lbl">Definition</span><p>After a negative <b>supply shock</b> fiscal policy faces a trade-off with no good answer: raising AD restores output but raises the price level further, and lowering AD curbs prices but deepens the fall in output.</p></div>
+  <p class="reading">Textbook pages 200&ndash;201.</p>
+
+  <p>Policy shifts AD; it cannot easily shift SRAS back. And stagflation has <b>two bad things at once</b>, falling output and a rising price level. Any shift of AD helps one problem only by making the other worse.</p>
+
+  <p>In the end the United States and other advanced economies chose to stabilize prices in the 1970s, accepting higher unemployment.</p>
+
+  <div class="watch"><p><b>Watch out.</b> A recessionary gap after a supply shock is a different problem from one after a demand shock. Expansionary policy does not return the economy to where it was: the price level ends higher.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 201.</span> &ldquo;It&rsquo;s a trade-off with no good answer.&rdquo; The 1970s, and early 2008, meant facing harder choices than usual.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The diagram above.</span> From (720, 10.8), AD right by $160 billion gives <b>(800, 11.6)</b>: output back at 800, price level +7.4%. AD left by $160 billion gives <b>(640, 10)</b>: price level &minus;7.4%, output &minus;11.1%.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A dilemma.</span> A doctor with a patient who has a fever and low blood pressure: the treatment for one makes the other worse.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is where the rule of <a href="#e8">output and the price level</a> (entry 8) bites hardest, and the second reason after the <a href="#e12">lags</a> of entry 12 why policy is not simple.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">13.1</span> Can fiscal policy shift SRAS back after a negative supply shock?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Not easily. It shifts <b>AD</b>, not SRAS.</p></div></details></div>
+    <div class="q"><p><span class="qn">13.2</span> Expansionary policy after a negative supply shock: what happens to the price level?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It <b>rises further</b>, while output returns to Y<sub>F</sub>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got13"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e14">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e14-body"><span class="entry-num">14</span><h2>Is stabilization policy stabilizing?</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Since the Second World War, and especially since 1960, active stabilization policy has been standard practice, and the economy has become more stable &mdash; a qualified yes.</p>
+  <div class="entry-body" id="e14-body">
+  <div class="defn"><span class="lbl">Definition</span><p>Since the Second World War, and especially since 1960, <b>active stabilization policy</b> has been standard practice, and the economy has become <b>more stable</b> &mdash; a qualified yes.</p></div>
+  <p class="reading">Textbook page 201, the FYI.</p>
+
+  <p>The answer is qualified because data from before the war are less reliable, and the economy may simply have been luckier. Unemployment swung more widely before the Second World War than after.</p>
+
+  <p>The peaks in postwar unemployment in 1975 and 1982 followed major <b>supply shocks</b> &mdash; the kind of shock for which policy has no good answer.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Background only. It is context for entry 1, not an exam definition.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">The FYI figure.</span> The unemployment rate since 1890 shows smaller swings after the war.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Pages 199&ndash;200.</span> About 5 years of recessionary gap under active policy against &ldquo;a decade or more&rdquo; without it: at most <b>50%</b> as long.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A record of the weather.</span> Calmer weather could be good luck or a better forecast; the record alone cannot say.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the evidence for <a href="#e1">stabilization policy</a> (entry 1).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">14.1</span> What is the textbook&rsquo;s answer to whether the economy became more stable?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A <b>qualified yes</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">14.2</span> Why is the answer qualified?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Older data are <b>less reliable</b>, and luck may explain part of it.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got14"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e15">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e15-body"><span class="entry-num">15</span><h2>The size and shape of government</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Social insurance programs are government programs intended to protect families against economic hardship: Social Security, Medicare and Medicaid, and smaller ones such as unemployment insurance and food stamps.</p>
+  <div class="entry-body" id="e15-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Social insurance</b> programs are government programs intended to protect families against economic hardship: Social Security, Medicare and Medicaid, and smaller ones such as unemployment insurance and food stamps.</p></div>
+  <p class="reading">Textbook pages 202&ndash;204, Figures 20.1&ndash;20.3.</p>
+
+  <p>In the United States social insurance is largely paid for with special taxes on wages. In 2008 taxes on personal income and corporate profits were 44% of government revenue and social insurance taxes 27%.</p>
+
+  <p>Government is large everywhere: in 2008 Sweden&rsquo;s government sector was more than half of its economy, and the United States&rsquo; was smaller than that of Canada or most European countries.</p>
+
+  <div class="watch"><p><b>Watch out.</b> Background only. The figures are context, not exam content.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Figure 20.2.</span> Personal income taxes 37%, corporate profit taxes 7%, social insurance taxes 27% and other taxes 29% of 2008 revenue.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Figure 20.2.</span> 37% + 7% = <b>44%</b> from income and profit taxes; adding social insurance, <b>71%</b> of revenue.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A payroll slip.</span> A line for Social Security and Medicare is a social insurance tax on wages.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the background to <a href="#e3">purchases</a> and <a href="#e4">transfers</a> (entries 3 and 4).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">15.1</span> What are the three biggest U.S. transfer programs?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Social Security, Medicare and Medicaid.</b></p></div></details></div>
+    <div class="q"><p><span class="qn">15.2</span> What mainly pays for social insurance in the United States?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Special <b>taxes on wages</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got15"> Got it</label>
+  </div>
+</div>
+</article>
+
+<!-- ============ MCQ ============ -->
+<section class="section" id="mcq">
+  <h2>Tackle the test &mdash; multiple choice</h2>
+  <p>The five questions from your textbook&rsquo;s AP Review, with <b>every option explained</b>.</p>
+
+  <div class="mcq" data-key="E">
+    <p class="stem"><span class="qn">1</span> Which of the following contributes to the lag in implementing fiscal policy? I. It takes time for Congress and the President to pass spending and tax changes. II. Current economic data take time to collect and analyze. III. It takes time to realize an output gap exists.</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>I only<span class="why" hidden>&#10007; II and III are true too.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>II only<span class="why" hidden>&#10007; I and III are true too.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>III only<span class="why" hidden>&#10007; I and II are true too.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>I and III only<span class="why" hidden>&#10007; II is true as well.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>I, II and III<span class="why" hidden>&#10003; <b>Correct.</b> Recognition, decision and spending all take time.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="E">
+    <p class="stem"><span class="qn">2</span> Which of the following is a government transfer program?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>Social Security<span class="why" hidden>&#10007; It is one, but not the only one.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>Medicare/Medicaid<span class="why" hidden>&#10007; They are transfer programs, but not the only ones.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>unemployment insurance<span class="why" hidden>&#10007; It is one, but not the only one.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>food stamps<span class="why" hidden>&#10007; It is one, but not the only one.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>all of the above<span class="why" hidden>&#10003; <b>Correct.</b> Each pays households with nothing received in return.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="B">
+    <p class="stem"><span class="qn">3</span> Which of the following is an example of expansionary fiscal policy?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>increasing taxes<span class="why" hidden>&#10007; Higher taxes lower disposable income and AD.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>increasing government spending<span class="why" hidden>&#10003; <b>Correct.</b> More purchases raise AD.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>decreasing government transfers<span class="why" hidden>&#10007; Lower transfers reduce disposable income and AD.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>decreasing interest rates<span class="why" hidden>&#10007; That is monetary policy.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>increasing the money supply<span class="why" hidden>&#10007; That is monetary policy.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="B">
+    <p class="stem"><span class="qn">4</span> Which of the following is a fiscal policy that is appropriate to combat inflation?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>decreasing taxes<span class="why" hidden>&#10007; That raises AD and makes inflation worse.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>decreasing government spending<span class="why" hidden>&#10003; <b>Correct.</b> It lowers AD, a contractionary policy.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>increasing government transfers<span class="why" hidden>&#10007; That raises disposable income and AD.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>increasing interest rates<span class="why" hidden>&#10007; Appropriate against inflation, but monetary, not fiscal.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>expansionary fiscal policy<span class="why" hidden>&#10007; That raises AD.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="A">
+    <p class="stem"><span class="qn">5</span> An income tax rebate is an example of</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>an expansionary fiscal policy.<span class="why" hidden>&#10003; <b>Correct.</b> A rebate is a tax cut: it raises disposable income and AD.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>a contractionary fiscal policy.<span class="why" hidden>&#10007; A rebate lowers taxes, so it raises AD.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>an expansionary monetary policy.<span class="why" hidden>&#10007; Taxes are fiscal policy.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>a contractionary monetary policy.<span class="why" hidden>&#10007; Taxes are fiscal policy.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>none of the above.<span class="why" hidden>&#10007; It is an expansionary fiscal policy.</span></span></button>
+    </div>
+  </div>
+
+  <p class="score" id="mcqScore">0 of 5 answered</p>
+</section>
+
+<!-- ============ FRQ ============ -->
+<section class="section" id="frq">
+  <h2>Tackle the test &mdash; free response</h2>
+
+  <div class="frq">
+    <p><b>Question 1 (8 points).</b> An AD&ndash;AS graph shows short-run equilibrium at output Y<sub>E</sub> to the right
+    of potential output Y<sub>P</sub>, where AD and SRAS cross to the right of LRAS. (a) What type of gap exists in this
+    economy? (b) What type of fiscal policy is appropriate in this situation? (c) List the three variables the government
+    can change to implement fiscal policy. (d) How would the government change each of the three variables to implement
+    the policy you listed in part (b)?</p>
+    <details class="reveal"><summary>Show the answer and the rubric</summary><div class="ans">
+      <ol class="rubric">
+        <li>(a) Inflationary &mdash; one point</li>
+        <li>(b) Contractionary &mdash; one point</li>
+        <li>(c) Taxes &mdash; one point</li>
+        <li>(c) Government transfers &mdash; one point</li>
+        <li>(c) Government purchases of goods and services &mdash; one point</li>
+        <li>(d) Increase taxes &mdash; one point</li>
+        <li>(d) Decrease government transfers &mdash; one point</li>
+        <li>(d) Decrease government purchases of goods and services &mdash; one point</li>
+      </ol>
+    </div></details>
+  </div>
+
+  <div class="frq">
+    <p><b>Question 2.</b> (a) Draw a correctly labeled graph showing an economy experiencing a recessionary gap. (b) What
+    type of fiscal policy is appropriate in this situation? (c) Give an example of what the government could do to
+    implement the type of policy you listed in part (b).</p>
+    <details class="reveal"><summary>Show the answer</summary><div class="ans">
+      <p>(a) Price level on the vertical axis and real GDP on the horizontal axis; AD, SRAS and a vertical LRAS, with
+      AD and SRAS crossing to the <b>left</b> of LRAS; short-run equilibrium output below Y<sub>P</sub> (or Y<sub>F</sub>).
+      (b) <b>Expansionary</b>. (c) Any one of: increase government purchases, cut taxes, or increase transfers.</p>
+    </div></details>
+  </div>
+</section>
+
+<!-- ============ SUMMARY ============ -->
+<section class="section" id="summary">
+  <h2>One-page summary</h2>
+  <p><b>Matching the policy to the gap.</b></p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <thead><tr><th>Gap</th><th>Policy</th><th>Purchases</th><th>Taxes</th><th>Transfers</th><th>AD</th><th>Output</th><th>Price level</th></tr></thead>
+      <tbody>
+        <tr><td><b>Recessionary (negative)</b></td><td>Expansionary</td><td>up</td><td>down</td><td>up</td><td>shifts right</td><td>rises to Y<sub>F</sub></td><td>rises</td></tr>
+        <tr><td><b>Inflationary (positive)</b></td><td>Contractionary</td><td>down</td><td>up</td><td>down</td><td>shifts left</td><td>falls to Y<sub>F</sub></td><td>falls</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><b>Why fiscal policy can arrive too late.</b></p>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <thead><tr><th>Lag</th><th>What takes the time</th></tr></thead>
+      <tbody>
+        <tr><td><b>Recognition</b></td><td>Data take time to collect and analyze, so a gap is seen months after it starts</td></tr>
+        <tr><td><b>Decision</b></td><td>A plan takes months to design, debate and pass</td></tr>
+        <tr><td><b>Implementation</b></td><td>Money takes time to be spent</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="figcap"><b>Spending multiplier</b> = 1 &divide; (1 &minus; MPC); <b>tax multiplier</b> = &minus;MPC &divide;
+  (1 &minus; MPC); the spending multiplier is greater in size. <b>Direct</b> effect: purchases. <b>Indirect</b> effect:
+  taxes and transfers, through disposable income. After a negative supply shock fiscal policy can fix output <b>or</b>
+  the price level, not both.</p>
+</section>
+
+<section class="section closing" id="final">
+  <h2>The five things to get right from Module 20</h2>
+  <ol>
+    <li><b>Fiscal policy uses purchases, taxes and transfers to shift AD</b>, in order to close an output gap and reach
+      full employment.</li>
+    <li><b>Recessionary (negative) gap: expansionary policy</b> &mdash; raise purchases, cut taxes, raise transfers.
+      <b>Inflationary (positive) gap: contractionary policy</b> &mdash; the reverse.</li>
+    <li><b>Purchases act directly on AD; taxes and transfers act indirectly</b>, through disposable income, so the
+      <b>spending multiplier is greater than the tax multiplier</b>.</li>
+    <li><b>The price level moves as well as output</b>: it rises under expansionary policy and falls under contractionary
+      policy, and the AD shift needed is larger than the output gap.</li>
+    <li><b>Discretionary policy has lags</b> &mdash; recognition, decision and implementation &mdash; so it can arrive late
+      and turn a recessionary gap into an inflationary one.</li>
+  </ol>
+  <p>Next, in Module 21, you will see how the multiplier is calculated in detail, and the <b>automatic stabilizers</b>
+  that adjust without any new decision.</p>
+</section>
+
+<p class="footer">
+  Student guide &middot; Module 20, <i>Krugman&rsquo;s Economics for AP</i>, pages 199&ndash;208 &middot;
+  definitions quoted from the textbook &middot; tiers assigned against the AP Macroeconomics Course
+  and Exam Description, Course Framework V.1, &copy; 2020 &middot; every number on this page is computed
+  by the script that writes it, and checked again before it is written.
+</p>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- progress ---------- */
+  var KEY = "macro-mod20-progress";
+  var boxes = Array.prototype.slice.call(document.querySelectorAll(".gotbox"));
+  var fill = document.getElementById("pfill");
+  var num  = document.getElementById("pnum");
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(s){ try { localStorage.setItem(KEY, JSON.stringify(s)); } catch(e){} }
+  function paint(){
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    fill.style.width = (done / boxes.length * 100) + "%";
+    num.textContent = done + " / " + boxes.length;
+  }
+  var state = load();
+  boxes.forEach(function(b){
+    if (state[b.id]) b.checked = true;
+    b.addEventListener("change", function(){ var s = load(); s[b.id] = b.checked; save(s); paint(); });
+  });
+  paint();
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    boxes.forEach(function(b){ b.checked = false; });
+    save({}); paint();
+  });
+
+  /* ---------- the AD-AS diagram ---------- */
+  /* Every value below is written by build/make_m20_student.py from the curves it computes. */
+  var READ = {
+    "gap_r": ["9.2", "$720 billion", "&minus;10% (recessionary gap)", "Output is below Y<sub>F</sub>: unemployment is above its natural rate"],
+    "exp": ["10", "$800 billion", "0%", "AD shifts right: output and the price level rise"],
+    "gap_i": ["10.8", "$880 billion", "+10% (inflationary gap)", "Output is above Y<sub>F</sub>: unemployment is below its natural rate"],
+    "con": ["10", "$800 billion", "0%", "AD shifts left: output and the price level fall"],
+    "lag1": ["8.8", "$760 billion", "&minus;5% (recessionary gap)", "No policy yet: wages fall and SRAS drifts right"],
+    "lag2": ["9.6", "$840 billion", "+5% (inflationary gap)", "The policy sized for the old gap overshoots"],
+    "ss_up": ["11.6", "$800 billion", "0%", "AD right: output back, but the price level rises more"],
+    "ss_dn": ["10", "$640 billion", "&minus;20% (recessionary gap)", "AD left: the price level falls, but output falls more"]
+  };
+  var CAP = {
+    "gap_r": "Spending has fallen: AD1 lies $160 billion to the left of where it was. The economy is at (720, 9.2), which is $80 billion below Y<sub>F</sub> &mdash; an output gap of &minus;10%, a recessionary gap. Unemployment is above its natural rate.",
+    "exp": "Expansionary fiscal policy shifts AD right by $160 billion, from AD1 to AD2. The economy moves up SRAS from (720, 9.2) to (800, 10): output rises 11.1% to Y<sub>F</sub> and the price level rises 8.7%. The gap is closed, and the price level is back where it started.",
+    "gap_i": "Spending has risen: AD1 lies $160 billion to the right of where it was. The economy is at (880, 10.8), which is $80 billion above Y<sub>F</sub> &mdash; an output gap of +10%, an inflationary gap. Unemployment is below its natural rate.",
+    "con": "Contractionary fiscal policy shifts AD left by $160 billion, from AD1 to AD2. The economy moves down SRAS from (880, 10.8) to (800, 10): output falls 9.1% to Y<sub>F</sub> and the price level falls 7.4%.",
+    "lag1": "Months pass while the government collects data and debates a plan. Meanwhile unemployment is high, so wages are falling and SRAS drifts right by $80 billion without any policy. The economy has moved from (720, 9.2) to (760, 8.8): the gap has shrunk from &minus;10% to &minus;5%.",
+    "lag2": "The stimulus finally arrives, sized for the original gap, so it shifts AD right by $160 billion. But SRAS has already drifted right by $80 billion, so the economy goes from (760, 8.8) to (840, 9.6): $40 billion <b>above</b> Y<sub>F</sub>, an output gap of +5%. The recessionary gap has been turned into an inflationary gap.",
+    "ss_up": "A negative supply shock has left the economy at (720, 10.8), $80 billion below Y<sub>F</sub> &mdash; stagflation. Expansionary policy shifts AD right by $160 billion to (800, 11.6): output is back at Y<sub>F</sub>, but the price level has risen a further 7.4%, to 16% above its original 10.",
+    "ss_dn": "From the same stagflation, (720, 10.8), contractionary policy shifts AD left by $160 billion to (640, 10): the price level falls 7.4% back to its original 10, but output falls a further 11.1%, to $160 billion below Y<sub>F</sub> (a gap of &minus;20%)."
+  };
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#diagram .chip"));
+  var cap = document.getElementById("pcap");
+  function show(which){
+    Object.keys(READ).forEach(function(k){
+      var g = document.getElementById("as-" + k);
+      /* SVG elements have no .hidden property; toggle the attribute, which the CSS hides */
+      if (g) { if (k === which) g.removeAttribute("hidden"); else g.setAttribute("hidden", ""); }
+    });
+    READ[which].forEach(function(v, i){ document.getElementById("ro" + i).innerHTML = v; });
+    cap.innerHTML = CAP[which];
+    chips.forEach(function(c){ c.setAttribute("aria-pressed", String(c.getAttribute("data-show") === which)); });
+  }
+  chips.forEach(function(c){ c.addEventListener("click", function(){ show(c.getAttribute("data-show")); }); });
+  show("gap_r");
+
+  /* ---------- the drill ---------- */
+  var SCEN = [
+    { t: "The government raises its spending on highway construction to fight a recession.", a: "exp",
+      w: "EXPANSIONARY. More government purchases raise AD." },
+    { t: "The central bank lowers its interest rate to fight a recession.", a: "not",
+      w: "NOT FISCAL. An interest-rate change is monetary policy." },
+    { t: "A temporary surcharge of 10% is added to everyone&rsquo;s income tax to cool inflation.", a: "con",
+      w: "CONTRACTIONARY. Higher taxes lower disposable income and AD." },
+    { t: "Unemployed workers are made eligible for benefits for more weeks.", a: "exp",
+      w: "EXPANSIONARY. More transfers raise disposable income and AD." },
+    { t: "Several military bases are closed, ending the jobs they supported.", a: "con",
+      w: "CONTRACTIONARY. Lower government purchases reduce AD." },
+    { t: "A booming stock market makes households wealthier and they spend more.", a: "not",
+      w: "NOT FISCAL. It is a private demand shock, not a government decision." },
+    { t: "An income tax rebate is mailed to every household.", a: "exp",
+      w: "EXPANSIONARY. A rebate is a tax cut, so it raises disposable income and AD." },
+    { t: "The federal tax on gasoline is increased.", a: "con",
+      w: "CONTRACTIONARY. A higher tax lowers disposable income." },
+    { t: "The central bank sells government bonds to reduce the money supply.", a: "not",
+      w: "NOT FISCAL. Changing the money supply is monetary policy." },
+    { t: "The government cuts transfer payments to reduce an inflationary gap.", a: "con",
+      w: "CONTRACTIONARY. Lower transfers reduce disposable income and AD." },
+    { t: "Government buys more goods and services from firms after a hurricane.", a: "exp",
+      w: "EXPANSIONARY. More purchases raise AD." },
+    { t: "Foreign incomes rise and foreigners buy more of the country&rsquo;s exports.", a: "not",
+      w: "NOT FISCAL. Higher exports are a shift of AD from abroad, not a government decision." }
+  ];
+  var LABELS = {
+    "exp": "Expansionary fiscal policy",
+    "con": "Contractionary fiscal policy",
+    "not": "Not fiscal policy"
+  };
+  var list = document.getElementById("sorter-list");
+  var scoreEl = document.getElementById("sorter-score");
+  var answered = 0, right = 0;
+  function build(){
+    list.innerHTML = "";
+    answered = 0; right = 0;
+    SCEN.forEach(function(s, i){
+      var row = document.createElement("div");
+      row.className = "sortrow";
+      var opts = Object.keys(LABELS).map(function(k){
+        return '<button type="button" class="opt" data-a="' + k + '"><span>' + LABELS[k] + '</span></button>';
+      }).join("");
+      row.innerHTML =
+        '<p class="stem"><span class="qn">' + (i + 1) + '</span> ' + s.t + '</p>' +
+        '<div class="opts">' + opts + '</div>' +
+        '<p class="why" hidden></p>';
+      var btns = Array.prototype.slice.call(row.querySelectorAll(".opt"));
+      var why = row.querySelector(".why");
+      btns.forEach(function(b){
+        b.addEventListener("click", function(){
+          if (row.getAttribute("data-done")) return;
+          row.setAttribute("data-done", "1");
+          var ok = b.getAttribute("data-a") === s.a;
+          btns.forEach(function(x){
+            x.disabled = true;
+            if (x.getAttribute("data-a") === s.a) x.setAttribute("data-state", "right");
+            else if (x === b) x.setAttribute("data-state", "wrong");
+          });
+          why.hidden = false;
+          why.innerHTML = (ok ? "\u2713 " : "\u2717 ") + s.w;
+          answered++; if (ok) right++;
+          scoreEl.textContent = right + " correct out of " + answered + " answered";
+        });
+      });
+      list.appendChild(row);
+    });
+    scoreEl.textContent = "0 of " + SCEN.length + " answered";
+  }
+  build();
+  document.getElementById("sorter-reset").addEventListener("click", build);
+
+  /* ---------- multiple choice ---------- */
+  var mcqs = Array.prototype.slice.call(document.querySelectorAll(".mcq[data-key]"));
+  var mcqScore = document.getElementById("mcqScore");
+  var mDone = 0, mRight = 0;
+  mcqs.forEach(function(q){
+    var key = q.getAttribute("data-key");
+    var opts = Array.prototype.slice.call(q.querySelectorAll(".opt"));
+    opts.forEach(function(o){
+      o.addEventListener("click", function(){
+        if (q.getAttribute("data-done")) return;
+        q.setAttribute("data-done", "1");
+        var ok = o.getAttribute("data-l") === key;
+        opts.forEach(function(x){
+          x.disabled = true;
+          x.querySelector(".why").hidden = false;
+          if (x.getAttribute("data-l") === key) x.setAttribute("data-state", "right");
+          else if (x === o) x.setAttribute("data-state", "wrong");
+        });
+        mDone++; if (ok) mRight++;
+        mcqScore.textContent = mRight + " correct out of " + mDone + " answered";
+      });
+    });
+  });
+})();
+</script>
+
+<script id="entry-toggle-js">
+(function(){
+  var OPENKEY = "macro-mod20-progress-open";
+  var arts = [].slice.call(document.querySelectorAll("article.entry"));
+  function load(){ try { return JSON.parse(localStorage.getItem(OPENKEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(o){ try { localStorage.setItem(OPENKEY, JSON.stringify(o)); } catch(e){} }
+  function parts(a){ return { btn: a.querySelector(".entry-toggle"), sum: a.querySelector(".entry-sum"),
+                              body: a.querySelector(".entry-body") }; }
+  function set(a, open){
+    var p = parts(a);
+    if (!p.btn || !p.body) return;
+    if (open){ p.body.removeAttribute("hidden"); p.sum.setAttribute("hidden", "hidden"); a.classList.remove("closed"); }
+    else { p.body.setAttribute("hidden", "hidden"); p.sum.removeAttribute("hidden"); a.classList.add("closed"); }
+    p.btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function count(){
+    var n = arts.filter(function(a){ return !a.classList.contains("closed"); }).length;
+    var c = document.getElementById("entryCount");
+    if (c) c.textContent = n + " of " + arts.length + " open";
+  }
+  function remember(){
+    var o = {};
+    arts.forEach(function(a){ if (a.classList.contains("closed")) o[a.id] = 1; });
+    save(o);
+  }
+  var closed = load();
+  arts.forEach(function(a){
+    if (closed[a.id]) set(a, false);
+    var p = parts(a);
+    if (p.btn) p.btn.addEventListener("click", function(){
+      set(a, a.classList.contains("closed")); remember(); count();
+    });
+  });
+  function all(open){ arts.forEach(function(a){ set(a, open); }); remember(); count(); }
+  var ea = document.getElementById("expandAll"), ca = document.getElementById("collapseAll");
+  if (ea) ea.addEventListener("click", function(){ all(true); });
+  if (ca) ca.addEventListener("click", function(){ all(false); });
+  function openTarget(hash){
+    var m = /^#(e\d+)$/.exec(hash || "");
+    if (!m) return;
+    var a = document.getElementById(m[1]);
+    if (a && a.classList.contains("closed")){ set(a, true); remember(); count(); }
+  }
+  document.addEventListener("click", function(ev){
+    var l = ev.target.closest ? ev.target.closest('a[href^="#e"]') : null;
+    if (l) openTarget(l.getAttribute("href"));
+  }, true);
+  window.addEventListener("hashchange", function(){ openTarget(location.hash); });
+  openTarget(location.hash);
+  var rb = document.getElementById("resetBtn");
+  if (rb) rb.addEventListener("click", function(){ save({}); arts.forEach(function(a){ set(a, true); }); count(); });
+  count();
+})();
+</script>
+</main>
+<script>window.COURSE_NAV={"kicker": "3.8 Fiscal policy", "title": "Module 20 · Economic Policy and the AD–AS Model", "map": [{"label": "Course", "items": [{"href": "index.html", "label": "Home", "current": false}, {"href": "spec.html", "label": "Course specification", "current": false}]}, {"label": "Unit 1 · Basic Economic Concepts", "items": [{"href": "m01-student.html", "label": "Module 1 · Student guide", "current": false}, {"href": "m01-notes.html", "label": "Module 1 · Teaching notes", "current": false}, {"href": "m01-test.html", "label": "Module 1 · Test", "current": false}, {"href": "m02-student.html", "label": "Module 2 · Student guide", "current": false}, {"href": "m02-notes.html", "label": "Module 2 · Teaching notes", "current": false}, {"href": "m02-test.html", "label": "Module 2 · Test", "current": false}, {"href": "m03-student.html", "label": "Module 3 · Student guide", "current": false}, {"href": "m03-notes.html", "label": "Module 3 · Teaching notes", "current": false}, {"href": "m03-test.html", "label": "Module 3 · Test", "current": false}, {"href": "m04-student.html", "label": "Module 4 · Student guide", "current": false}, {"href": "m04-notes.html", "label": "Module 4 · Teaching notes", "current": false}, {"href": "m04-test.html", "label": "Module 4 · Test", "current": false}, {"href": "m05-student.html", "label": "Module 5 · Student guide", "current": false}, {"href": "m05-notes.html", "label": "Module 5 · Teaching notes", "current": false}, {"href": "m05-test.html", "label": "Module 5 · Test", "current": false}, {"href": "m06-student.html", "label": "Module 6 · Student guide", "current": false}, {"href": "m06-notes.html", "label": "Module 6 · Teaching notes", "current": false}, {"href": "m06-test.html", "label": "Module 6 · Test", "current": false}, {"href": "m07-student.html", "label": "Module 7 · Student guide", "current": false}, {"href": "m07-notes.html", "label": "Module 7 · Teaching notes", "current": false}, {"href": "m07-test.html", "label": "Module 7 · Test", "current": false}]}, {"label": "Unit 2 · Economic Indicators and the Business Cycle", "items": [{"href": "m10-student.html", "label": "Module 10 · Student guide", "current": false}, {"href": "m10-notes.html", "label": "Module 10 · Teaching notes", "current": false}, {"href": "m10-test.html", "label": "Module 10 · Test", "current": false}, {"href": "m11-student.html", "label": "Module 11 · Student guide", "current": false}, {"href": "m11-notes.html", "label": "Module 11 · Teaching notes", "current": false}, {"href": "m11-test.html", "label": "Module 11 · Test", "current": false}, {"href": "m12-student.html", "label": "Module 12 · Student guide", "current": false}, {"href": "m12-notes.html", "label": "Module 12 · Teaching notes", "current": false}, {"href": "m12-test.html", "label": "Module 12 · Test", "current": false}, {"href": "m13-student.html", "label": "Module 13 · Student guide", "current": false}, {"href": "m13-notes.html", "label": "Module 13 · Teaching notes", "current": false}, {"href": "m13-test.html", "label": "Module 13 · Test", "current": false}, {"href": "m14-student.html", "label": "Module 14 · Student guide", "current": false}, {"href": "m14-notes.html", "label": "Module 14 · Teaching notes", "current": false}, {"href": "m14-test.html", "label": "Module 14 · Test", "current": false}, {"href": "m15-student.html", "label": "Module 15 · Student guide", "current": false}, {"href": "m15-notes.html", "label": "Module 15 · Teaching notes", "current": false}, {"href": "m15-test.html", "label": "Module 15 · Test", "current": false}, {"href": "u02-gap.html", "label": "Unit 2 · Gap analysis", "current": false}]}, {"label": "Unit 3 · National Income and Price Determination", "items": [{"href": "m16-student.html", "label": "Module 16 · Student guide", "current": false}, {"href": "m16-notes.html", "label": "Module 16 · Teaching notes", "current": false}, {"href": "m16-lecture.html", "label": "Module 16 · Lecture", "current": false}, {"href": "m16-test.html", "label": "Module 16 · Test", "current": false}, {"href": "m17-student.html", "label": "Module 17 · Student guide", "current": false}, {"href": "m17-notes.html", "label": "Module 17 · Teaching notes", "current": false}, {"href": "m17-test.html", "label": "Module 17 · Test", "current": false}, {"href": "m18-student.html", "label": "Module 18 · Student guide", "current": false}, {"href": "m18-notes.html", "label": "Module 18 · Teaching notes", "current": false}, {"href": "m18-test.html", "label": "Module 18 · Test", "current": false}, {"href": "m19-student.html", "label": "Module 19 · Student guide", "current": false}, {"href": "m19-notes.html", "label": "Module 19 · Teaching notes", "current": false}, {"href": "m19-test.html", "label": "Module 19 · Test", "current": false}, {"href": "m20-student.html", "label": "Module 20 · Student guide", "current": true}, {"href": "m20-notes.html", "label": "Module 20 · Teaching notes", "current": false}, {"href": "m20-test.html", "label": "Module 20 · Test", "current": false}, {"label": "Module 21 · Fiscal Policy and the Multiplier", "planned": true}, {"label": "Unit 3 · Gap analysis", "planned": true}]}, {"label": "Unit 4 · Financial Sector", "items": [{"label": "Module 22 · Saving, Investment and the Financial System", "planned": true}, {"label": "Module 23 · Definition and Measurement of Money", "planned": true}, {"label": "Module 24 · The Time Value of Money", "planned": true}, {"label": "Module 25 · Banking and Money Creation", "planned": true}, {"label": "Module 26 · The Federal Reserve System", "planned": true}, {"label": "Module 27 · The Federal Reserve: Monetary Policy", "planned": true}, {"label": "Module 28 · The Money Market", "planned": true}, {"label": "Module 29 · The Market for Loanable Funds", "planned": true}, {"label": "Unit 4 · Gap analysis", "planned": true}]}, {"label": "Unit 5 · Long-Run Consequences of Stabilization Policies", "items": [{"label": "Module 30 · Deficits and the Public Debt", "planned": true}, {"label": "Module 31 · Monetary Policy and the Interest Rate", "planned": true}, {"label": "Module 32 · Money, Output and Prices in the Long Run", "planned": true}, {"label": "Module 33 · Types of Inflation, Disinflation and Deflation", "planned": true}, {"href": "m34-student.html", "label": "Module 34 · Student guide", "current": false}, {"href": "m34-notes.html", "label": "Module 34 · Teaching notes", "current": false}, {"href": "m34-test.html", "label": "Module 34 · Test", "current": false}, {"label": "Modules 35–36 · Macroeconomic Schools of Thought", "planned": true}, {"label": "Modules 37–40 · Economic Growth", "planned": true}, {"label": "Unit 5 · Gap analysis", "planned": true}]}, {"label": "Unit 6 · Open Economy: International Trade and Finance", "items": [{"label": "Module 41 · Capital Flows and the Balance of Payments", "planned": true}, {"label": "Module 42 · The Foreign Exchange Market", "planned": true}, {"label": "Module 43 · Exchange Rate Policy", "planned": true}, {"label": "Modules 44–45 · Exchange Rates and Macroeconomic Policy", "planned": true}, {"label": "Unit 6 · Gap analysis", "planned": true}]}, {"label": "Practice exams", "items": [{"href": "practice-exam-units-1-2.html", "label": "Units 1–2 · Practice exam", "current": false}, {"label": "Units 3–4 · Practice exam", "planned": true}, {"label": "Units 5–6 · Practice exam", "planned": true}, {"label": "Full course · Practice exam", "planned": true}]}, {"label": "Interactive", "items": [{"label": "AD–AS explorer", "planned": true}, {"label": "Labour market rates", "planned": true}, {"label": "Money market and money creation", "planned": true}]}], "prev": {"href": "m19-test.html", "label": "Module 19 · Test"}, "next": {"href": "m20-notes.html", "label": "Module 20 · Teaching notes"}, "variants": [{"href": "m20-student.html", "label": "Student", "current": true}, {"href": "m20-notes.html", "label": "Notes", "current": false}, {"href": "m20-test.html", "label": "Test", "current": false}]};</script>
+<script src="assets/course.js"></script>
+</body>
+</html>
