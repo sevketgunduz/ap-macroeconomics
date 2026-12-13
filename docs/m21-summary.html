@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 21 · Summary · AP Macroeconomics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/course.css">
+<style>.page .bar{position:static;background:none;backdrop-filter:none}.page .bar-in{max-width:none;padding-inline:0}.page .wrap{max-width:none;padding-inline:0;padding-block:0 24px}.page .masthead{padding-block:10px 24px}</style></head>
+<body>
+<main class="page">
+<style>
+
+
+:root{
+  --paper:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef1f6;
+  --ink:#15181f;
+  --ink-2:#4d5566;
+  --ink-3:#737c8e;
+  --rule:#d6dae2;
+  --rule-strong:#b3bac7;
+  --accent:#1d4e89;
+  --accent-soft:#e6edf7;
+  --down:#a3372a;
+  --down-soft:#fbeeeb;
+  --up:#1a6b55;
+  --up-soft:#e6f2ee;
+  --flag:#7a5310;
+  --flag-soft:#f8f0e0;
+  --shadow:0 1px 2px rgba(21,24,31,.06), 0 8px 24px rgba(21,24,31,.05);
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1218;
+    --surface:#171b23;
+    --surface-2:#1e232d;
+    --ink:#e8ebf1;
+    --ink-2:#a3adc0;
+    --ink-3:#7e8799;
+    --rule:#2c323d;
+    --rule-strong:#3c4351;
+    --accent:#7dabe2;
+    --accent-soft:#1a2634;
+    --down:#e5907f;
+    --down-soft:#2a1d1a;
+    --up:#6cc4a7;
+    --up-soft:#16291f;
+    --flag:#d8b169;
+    --flag-soft:#2a2418;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1218;
+  --surface:#171b23;
+  --surface-2:#1e232d;
+  --ink:#e8ebf1;
+  --ink-2:#a3adc0;
+  --ink-3:#7e8799;
+  --rule:#2c323d;
+  --rule-strong:#3c4351;
+  --accent:#7dabe2;
+  --accent-soft:#1a2634;
+  --down:#e5907f;
+  --down-soft:#2a1d1a;
+  --up:#6cc4a7;
+  --up-soft:#16291f;
+  --flag:#d8b169;
+  --flag-soft:#2a2418;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.65;
+  margin:0;
+}
+.wrap{max-width:820px;margin:0 auto;padding-inline:18px;padding-block:0 72px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:40;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.bar-in{
+  max-width:820px;margin:0 auto;padding-inline:18px;
+  display:flex;align-items:center;gap:14px;min-height:50px;flex-wrap:wrap;
+}
+.bar-title{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.progress{flex:1 1 140px;min-width:120px;display:flex;align-items:center;gap:9px}
+.progress-track{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.progress-num{font-family:var(--mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar button{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:5px 10px;border-radius:4px;cursor:pointer;
+}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- masthead ---------- */
+.masthead{padding-block:40px 28px;border-bottom:2px solid var(--ink)}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 12px;
+}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(30px,6.4vw,44px);
+  line-height:1.1;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em;
+}
+.standfirst{font-size:17.5px;color:var(--ink-2);margin:0;max-width:62ch}
+.source-line{
+  font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:18px;
+  display:flex;gap:6px 18px;flex-wrap:wrap;
+}
+
+h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(21px,3.8vw,26px);
+  line-height:1.25;margin:0 0 10px;text-wrap:balance;
+}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:26px 0 8px;letter-spacing:.01em}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.section{padding-block:34px 4px}
+
+.kicker{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 8px;
+}
+
+/* ---------- entries ---------- */
+.entry{padding-block:34px 10px;border-top:1px solid var(--rule)}
+.entry-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.entry-num{
+  font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.entry h2{margin:0;flex:1 1 auto;min-width:0}
+.mark{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;white-space:nowrap;
+}
+.mark.exam{background:var(--accent-soft);color:var(--accent)}
+.mark.bg{background:var(--surface-2);color:var(--ink-3)}
+.defn{
+  background:var(--surface);border-left:3px solid var(--accent);
+  padding:14px 16px;border-radius:0 5px 5px 0;margin:14px 0 16px;box-shadow:var(--shadow);
+}
+.defn p{margin:0}
+.defn .lbl{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.reading{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:-6px 0 16px}
+
+.watch{
+  background:var(--down-soft);border:1px solid color-mix(in srgb, var(--down) 28%, transparent);
+  border-radius:5px;padding:13px 16px;margin:18px 0;
+}
+.watch p{margin:0;font-size:15.3px}
+.watch b{color:var(--down)}
+
+.notinbook{
+  background:var(--flag-soft);border:1px dashed color-mix(in srgb, var(--flag) 48%, transparent);
+  border-radius:5px;padding:13px 16px;margin:16px 0;
+}
+.notinbook p{margin:0;font-size:15.3px}
+.notinbook b{color:var(--flag)}
+
+.examples{margin:18px 0;display:flex;flex-direction:column;gap:12px}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.ex-n{
+  font-family:var(--mono);font-size:11px;font-weight:600;color:var(--ink-3);
+  border:1px solid var(--rule-strong);border-radius:3px;padding:1px 6px;margin-top:3px;white-space:nowrap;
+}
+.ex p{margin:0;font-size:15.3px}
+.ex .who{font-weight:600;color:var(--ink)}
+
+.connects{font-size:15.3px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:12px;margin-top:6px}
+.connects b{color:var(--ink)}
+
+/* ---------- check yourself ---------- */
+.check{margin:20px 0 6px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.check > .lbl{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);display:block;margin-bottom:10px;
+}
+.q{margin-bottom:12px}
+.q:last-child{margin-bottom:0}
+.q > p{margin:0 0 7px;font-size:15.3px}
+.q .qn{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:13.5px;margin-right:4px}
+details.reveal{border-top:1px dashed var(--rule)}
+details.reveal > summary{
+  list-style:none;cursor:pointer;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:7px 0 0;
+}
+details.reveal > summary::-webkit-details-marker{display:none}
+details.reveal > summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.reveal[open] > summary::before{content:"▾ "}
+details.reveal > summary:hover{text-decoration:underline}
+details.reveal .ans{font-size:15.3px;color:var(--ink-2);padding:6px 0 4px}
+details.reveal .ans p{margin:0 0 8px}
+details.reveal .ans p:last-child{margin:0}
+
+.got{
+  display:flex;align-items:center;gap:8px;margin-top:16px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+  cursor:pointer;user-select:none;
+}
+.got input{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:18px 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);background:var(--surface-2);font-weight:600;
+}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.tight td,.tight th{padding:8px 12px;font-size:14.5px}
+
+/* ---------- widgets ---------- */
+.widget{
+  background:var(--surface);border:1px solid var(--rule-strong);border-radius:8px;
+  padding:18px;margin:26px 0;box-shadow:var(--shadow);
+}
+.widget-title{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 4px;
+}
+.widget h3{margin-top:0}
+.widget-note{font-size:14.5px;color:var(--ink-2);margin:12px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1218}
+
+.cyclefig{width:100%;height:auto;display:block;overflow:visible}
+.figcap{font-size:14.5px;color:var(--ink-2);margin:10px 0 0;min-height:3em}
+.figcap b{color:var(--ink)}
+
+.svg-dim{opacity:.22;transition:opacity .2s}
+.svg-lit{opacity:1;transition:opacity .2s}
+
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:14px 0}
+.field label{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.field input[type=number]{
+  width:100%;font-family:var(--mono);font-size:16px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:5px;background:var(--paper);color:var(--ink);
+}
+.field input[type=range]{width:100%;accent-color:var(--accent)}
+.field input:focus-visible,.chip:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}
+.ro{background:var(--surface-2);padding:12px 14px}
+.ro .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:3px}
+.ro .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ro .v.hl{color:var(--accent)}
+
+/* ---------- quiz ---------- */
+.mcq{border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}
+.mcq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.mcq .stem{font-size:15.6px;margin:0 0 12px}
+.mcq .stem .qn{font-family:var(--mono);font-weight:600;color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  font-family:var(--sans);font-size:15.2px;line-height:1.5;color:var(--ink);
+  background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 13px;cursor:pointer;transition:border-color .15s,background .15s;
+}
+.opt:hover{border-color:var(--accent)}
+.opt .ltr{font-family:var(--mono);font-weight:600;color:var(--ink-3);flex:0 0 auto}
+.opt .why{display:block;font-size:14.3px;color:var(--ink-2);margin-top:6px}
+.opt[data-state="right"]{border-color:var(--up);background:var(--up-soft)}
+.opt[data-state="right"] .ltr{color:var(--up)}
+.opt[data-state="wrong"]{border-color:var(--down);background:var(--down-soft)}
+.opt[data-state="wrong"] .ltr{color:var(--down)}
+.opt[disabled]{cursor:default}
+.score{
+  font-family:var(--mono);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--rule-strong);border-radius:6px;padding:11px 14px;margin-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;
+}
+.score b{color:var(--ink);font-size:15px}
+
+.frq{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:15px 17px;margin:16px 0}
+.frq .stem{margin:0 0 6px;font-size:15.6px}
+.frq .pts{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rubric{margin:8px 0 0;padding:0;list-style:none}
+.rubric li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:7px 0;border-top:1px dotted var(--rule);font-size:15.2px}
+.rubric li .pt{font-family:var(--mono);font-size:11.5px;color:var(--up);white-space:nowrap;padding-top:3px}
+
+.closing{background:var(--accent-soft);border-radius:8px;padding:20px 22px;margin-top:28px}
+.closing h2{margin-top:0}
+.closing ol{margin:0;padding-left:20px}
+.closing li{margin-bottom:10px;font-size:15.5px}
+.closing li:last-child{margin-bottom:0}
+
+.toc{columns:2 220px;column-gap:26px;margin:16px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc .n{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.toc .m{font-size:11px;color:var(--ink-3);margin-left:5px}
+
+.footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media print{
+  .bar,.got,.chips{display:none}
+  body{background:#fff}
+  details.reveal > *{display:block!important}
+  .entry{break-inside:avoid-page}
+}
+@media (max-width:520px){
+  .toc{columns:1}
+  .ro .v{font-size:19px}
+}
+
+/* ---------- Module 3 supplement ---------- */
+.mark.flag{background:var(--flag-soft);color:var(--flag)}
+.ppc-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.ppc-wrap{grid-template-columns:1fr 210px}}
+.ppc-svg{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px;cursor:crosshair;touch-action:none}
+.ppc-side{display:flex;flex-direction:column;gap:10px}
+.status{font-family:var(--mono);font-size:12.5px;padding:9px 11px;border-radius:5px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);line-height:1.45}
+.status[data-s="on"]{border-color:color-mix(in srgb,var(--up) 45%,transparent);background:var(--up-soft);color:var(--up)}
+.status[data-s="in"]{border-color:var(--rule-strong);color:var(--ink-2)}
+.status[data-s="out"]{border-color:color-mix(in srgb,var(--down) 45%,transparent);background:var(--down-soft);color:var(--down)}
+.ppc-legend{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.6}
+.ppc-legend b{color:var(--ink-2);font-weight:600}
+.chips.tight{gap:6px}
+.tbl{overflow-x:auto;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0}
+.sumtable th,.sumtable td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+.sumtable th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.sumtable td.mk{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--accent)}
+.sumtable td.mk.bgm{color:var(--ink-3)}
+.sumtable td.mk.flagm{color:var(--flag)}
+.final{background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.final ol{margin:0;padding-left:20px}
+.final li{margin:0 0 9px}
+.final li:last-child{margin-bottom:0}
+
+/* ---------- PPC explorer svg ---------- */
+.ppc-svg .ax{stroke:var(--ink);stroke-width:1.6}
+.ppc-svg .tick{stroke:var(--ink-3);stroke-width:1.1}
+.ppc-svg .tl{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ppc-svg .al{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.ppc-svg .curve{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.ppc-svg .ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.8;stroke-dasharray:6 5}
+.ppc-svg .cl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.ppc-svg .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.ppc-svg .pt{stroke:var(--surface);stroke-width:2}
+.ppc-svg .pt-on{fill:var(--up)}
+.ppc-svg .pt-in{fill:var(--ink-3)}
+.ppc-svg .pt-out{fill:var(--down)}
+
+
+/* ---------- Module 4 supplement ---------- */
+.two-panel{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (min-width:640px){.ca-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ca-grid .field{display:flex;flex-direction:column;gap:5px}
+.ca-grid .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.ca-grid .field b{color:var(--ink-2);font-weight:600;text-transform:none;letter-spacing:0}
+.ca-grid input{font-family:var(--mono);font-size:15px;padding:7px 9px;width:100%;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.ca-grid input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.catab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px}
+.catab th,.catab td{border-bottom:1px solid var(--rule);padding:7px 9px;text-align:left}
+.catab th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600}
+.catab td.v{font-family:var(--mono);color:var(--ink)}
+.catab td.win{font-family:var(--mono);color:var(--up);font-weight:600}
+.dealrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 12px}
+.dealrow .field{display:flex;flex-direction:column;gap:5px;min-width:190px;flex:1}
+.dealrow .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.dealrow input{font-family:var(--mono);font-size:16px;padding:8px 10px;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.line-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.line-svg g[hidden]{display:none}
+.line-svg .band{fill:var(--up-soft);stroke:none}
+.line-svg .axl{stroke:var(--ink);stroke-width:1.6}
+.line-svg .tk{stroke:var(--ink-3);stroke-width:1.1}
+.line-svg .tlb{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.line-svg .edge{stroke:var(--up);stroke-width:2}
+.line-svg .edgel{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--up)}
+.line-svg .prop{stroke:var(--accent);stroke-width:2.4}
+.line-svg .propbad{stroke:var(--down);stroke-width:2.4}
+.line-svg .propl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.line-svg .propl.bad{fill:var(--down)}
+.two-panel .ax{stroke:var(--ink);stroke-width:1.6}
+.two-panel .tick{stroke:var(--ink-3);stroke-width:1.1}
+.two-panel .tl{font-family:var(--mono);font-size:10.5px;fill:var(--ink-3)}
+.two-panel .al{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink-2)}
+.two-panel .ph{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.two-panel .curve{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}
+.two-panel .slope{font-family:var(--mono);font-size:11px;fill:var(--accent)}
+.two-panel .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.two-panel .pt{stroke:var(--surface);stroke-width:2}
+.two-panel .pt-on{fill:var(--ink-2)}
+.two-panel .pt-out{fill:var(--up)}
+.two-panel .ptl{font-family:var(--mono);font-size:11px;fill:var(--ink-2)}
+.two-panel .ptl.good{fill:var(--up);font-weight:600}
+
+</style>
+<style>
+/* Module 21 figures */
+.figbox{margin:14px 0 6px;padding:12px 12px 8px;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+.figbox .figt{display:block;font:700 13px var(--sans);color:var(--ink);margin:0 0 6px}
+.figbox .figcap{margin:6px 0 0}
+.m21{width:100%;height:auto;display:block}
+.m21 g[hidden]{display:none}
+.m21 .ax{stroke:var(--ink);stroke-width:1.5;fill:none}
+.m21 .gl{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.m21 .ln{stroke:var(--accent);stroke-width:3;fill:none}
+.m21 .ln2{stroke:var(--down);stroke-width:3;stroke-dasharray:8 5;fill:none}
+.m21 .ln3{stroke:var(--ink-2);stroke-width:3;fill:none}
+.m21 .ln4{stroke:var(--up);stroke-width:3;fill:none}
+.m21 .bar1{fill:var(--accent);stroke:none}
+.m21 .bar2{fill:var(--down);stroke:none}
+.m21 .bar3{fill:var(--up);stroke:none}
+.m21 .bar4{fill:var(--rule-strong);stroke:none}
+.m21 .box{fill:var(--surface-2);stroke:var(--rule-strong);stroke-width:1.5}
+.m21 .boxa{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5}
+.m21 .boxd{fill:var(--down-soft);stroke:var(--down);stroke-width:1.5}
+.m21 .boxu{fill:var(--up-soft);stroke:var(--up);stroke-width:1.5}
+.m21 .arr{stroke:var(--flag);stroke-width:2;fill:none}
+.m21 .ahd{fill:var(--flag);stroke:none}
+.m21 .pt{fill:var(--flag);stroke:var(--paper);stroke-width:2}
+.m21 .tk{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.m21 .rl{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink)}
+.m21 .cl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink)}
+.m21 .vl{font-family:var(--mono);font-size:11px;font-weight:600;fill:var(--ink)}
+.m21 .sm{font-family:var(--sans);font-size:11.5px;fill:var(--ink-2)}
+
+.toc{margin:10px 0 4px;padding-left:20px}
+.sec details.reveal summary{text-transform:none;letter-spacing:0;font:600 14px var(--sans);padding:8px 12px}
+.toc li{margin:2px 0}
+.sec h2 .secn{font-family:var(--mono);color:var(--accent);margin-right:10px}
+.key{margin:12px 0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 6px 6px 0}
+.key b.k{display:block;font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.key p{margin:0}
+.formula{margin:12px 0;text-align:center;font:600 16px var(--mono);padding:10px;border:1px dashed var(--rule-strong);border-radius:6px}
+.trap{margin:12px 0;padding:10px 14px;border-left:4px solid var(--flag);background:var(--flag-soft);border-radius:0 6px 6px 0}
+</style>
+
+<div class="wrap">
+<p class="eyebrow">AP Macroeconomics &middot; Unit 3 &middot; Module 21 summary</p>
+  <h1>Fiscal Policy and the Multiplier</h1>
+  <p class="standfirst">The whole module on one page, for quick revision: seven short sections, 15 figures, and a
+  quick check at the end of each idea.</p>
+<section class="section">
+  <h2>In this summary</h2>
+  <ol class="toc"><li><a href="#s1">The multiplier: one payment, many rounds</a></li><li><a href="#s2">What it does to aggregate demand</a></li><li><a href="#s3">Transfers and taxes: the indirect tools</a></li><li><a href="#s4">Sizing a policy to close a gap</a></li><li><a href="#s5">Taxes make the multiplier smaller</a></li><li><a href="#s6">Automatic stabilizers</a></li><li><a href="#s7">Discretionary policy and its lags</a></li><li><a href="#sheet">Everything on one table</a></li></ol>
+</section>
+
+<section class="section sec" id="s1">
+<h2><span class="secn">21.1</span>The multiplier: one payment, many rounds</h2>
+<p>Government spending is somebody&rsquo;s <b>income</b>. Part of that income is spent again, which is another income, and so on. The share spent is the <b>marginal propensity to consume (MPC)</b>; the share saved is the <b>MPS</b> = 1 &minus; MPC.</p>
+<figure class="figbox"><span class="figt">Figure 21.1 &middot; The rounds</span><svg class="m21" viewBox="0 0 720 230" role="img" aria-label="Spending rounds after a 50 billion dollar rise in government purchases with MPC 0.5"><defs><marker id="m21r1-spendingroundsaftera50bi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M40.0 200.0 L700.0 200.0"></path><rect class="bar1" x="56.0" y="75.0" width="58.0" height="125.0" rx="3"></rect><text class="vl" x="85.0" y="69.0" text-anchor="middle">$50</text><text class="tk" x="85.0" y="216.0" text-anchor="middle">Round 1</text><rect class="bar1" x="148.0" y="137.5" width="58.0" height="62.5" rx="3"></rect><text class="vl" x="177.0" y="131.5" text-anchor="middle">$25</text><text class="tk" x="177.0" y="216.0" text-anchor="middle">Round 2</text><rect class="bar1" x="240.0" y="168.8" width="58.0" height="31.2" rx="3"></rect><text class="vl" x="269.0" y="162.8" text-anchor="middle">$12.5</text><text class="tk" x="269.0" y="216.0" text-anchor="middle">Round 3</text><rect class="bar1" x="332.0" y="184.4" width="58.0" height="15.6" rx="3"></rect><text class="vl" x="361.0" y="178.4" text-anchor="middle">$6.25</text><text class="tk" x="361.0" y="216.0" text-anchor="middle">Round 4</text><rect class="bar1" x="424.0" y="192.2" width="58.0" height="7.8" rx="3"></rect><text class="vl" x="453.0" y="186.2" text-anchor="middle">$3.13</text><text class="tk" x="453.0" y="216.0" text-anchor="middle">Round 5</text><rect class="bar1" x="516.0" y="196.1" width="58.0" height="3.9" rx="3"></rect><text class="vl" x="545.0" y="190.1" text-anchor="middle">$1.56</text><text class="tk" x="545.0" y="216.0" text-anchor="middle">Round 6</text><rect class="bar4" x="608.0" y="196.1" width="58.0" height="3.9" rx="3"></rect><text class="vl" x="637.0" y="190.1" text-anchor="middle">$1.56</text><text class="tk" x="637.0" y="216.0" text-anchor="middle">Later rounds</text><text class="cl" x="40.0" y="24.0" text-anchor="start">G rises by $50 billion, MPC = 0.5</text><text class="cl" x="700.0" y="24.0" text-anchor="end">All rounds: $100 billion</text><text class="sm" x="700.0" y="44.0" text-anchor="end">multiplier 1 &#247; (1 &#8722; 0.5) = 2</text></svg><p class="figcap">$50 billion of purchases becomes $100 billion of real GDP.</p></figure>
+<div class="formula">government spending multiplier = 1 &divide; (1 &minus; MPC)<br>change in real GDP = multiplier &times; change in G</div>
+<div class="key"><b class="k">Key idea</b><p>A higher MPC means less leaks into saving in each round, so the multiplier is larger.</p></div>
+<details class="reveal"><summary>Quick check: MPC = 0.8 and G rises by $30 billion. Change in real GDP?</summary><div class="ans"><p>5 &times; 30 = <b>+$150 billion</b>.</p></div></details>
+</section>
+
+<section class="section sec" id="s2">
+<h2><span class="secn">21.2</span>What it does to aggregate demand</h2>
+<p>The multiplier measures how far the <b>AD curve shifts</b> at a given price level: first the government&rsquo;s own spending, then the consumer spending it sets off. A cut works the same way to the left.</p>
+<figure class="figbox"><span class="figt">Figure 21.2 &middot; An increase in purchases</span><svg class="m21" viewBox="0 0 720 305" role="img" aria-label="Government purchases rise by 50 billion and aggregate demand shifts right by 100 billion"><defs><marker id="m21r2-governmentpurchasesriseb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M70 40 V260 H690"></path><text class="rl" x="30.0" y="30.0" text-anchor="start">Price level</text><text class="rl" x="690.0" y="298.0" text-anchor="end">Real GDP ($ billions)</text><path class="gl" d="M70.0 160.0 L660.0 160.0"></path><text class="tk" x="64.0" y="164.0" text-anchor="end">P1</text><path class="ln" d="M160.0 70.0 L340.0 250.0"></path><text class="cl" x="344.0" y="254.0" text-anchor="start">AD1</text><path class="gl" d="M250.0 160.0 L250.0 260.0"></path><path class="gl" d="M260.0 70.0 L440.0 250.0"></path><text class="sm" x="260.0" y="62.0" text-anchor="middle">after round 1</text><path class="gl" d="M350.0 160.0 L350.0 260.0"></path><path class="ln2" d="M360.0 70.0 L540.0 250.0"></path><text class="cl" x="544.0" y="254.0" text-anchor="start">AD2</text><path class="gl" d="M450.0 160.0 L450.0 260.0"></path><path class="arr" d="M314.0 220.0 L406.0 220.0" marker-end="url(#m21r2-governmentpurchasesriseb)"></path><path class="arr" d="M414.0 220.0 L506.0 220.0" marker-end="url(#m21r2-governmentpurchasesriseb)"></path><text class="vl" x="360.0" y="212.0" text-anchor="middle">+50 G</text><text class="vl" x="460.0" y="212.0" text-anchor="middle">+50 later</text><text class="tk" x="250.0" y="276.0" text-anchor="middle">800</text><text class="tk" x="350.0" y="276.0" text-anchor="middle">850</text><text class="tk" x="450.0" y="276.0" text-anchor="middle">900</text><text class="sm" x="690.0" y="30.0" text-anchor="end">MPC = 0.5: AD shifts $100 billion</text></svg><p class="figcap">AD moves right by twice the spending (MPC 0.5).</p></figure>
+<figure class="figbox"><span class="figt">Figure 21.3 &middot; A cut in purchases</span><svg class="m21" viewBox="0 0 720 305" role="img" aria-label="Government purchases fall by 50 billion and aggregate demand shifts left by 100 billion"><defs><marker id="m21r3-governmentpurchasesfallb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M70 40 V260 H690"></path><text class="rl" x="30.0" y="30.0" text-anchor="start">Price level</text><text class="rl" x="690.0" y="298.0" text-anchor="end">Real GDP ($ billions)</text><path class="gl" d="M70.0 160.0 L660.0 160.0"></path><text class="tk" x="64.0" y="164.0" text-anchor="end">P1</text><path class="ln" d="M360.0 70.0 L540.0 250.0"></path><text class="cl" x="544.0" y="254.0" text-anchor="start">AD1</text><path class="gl" d="M450.0 160.0 L450.0 260.0"></path><path class="gl" d="M260.0 70.0 L440.0 250.0"></path><text class="sm" x="260.0" y="62.0" text-anchor="middle">after round 1</text><path class="gl" d="M350.0 160.0 L350.0 260.0"></path><path class="ln2" d="M160.0 70.0 L340.0 250.0"></path><text class="cl" x="344.0" y="254.0" text-anchor="start">AD2</text><path class="gl" d="M250.0 160.0 L250.0 260.0"></path><path class="arr" d="M506.0 220.0 L414.0 220.0" marker-end="url(#m21r3-governmentpurchasesfallb)"></path><path class="arr" d="M406.0 220.0 L314.0 220.0" marker-end="url(#m21r3-governmentpurchasesfallb)"></path><text class="vl" x="460.0" y="212.0" text-anchor="middle">&#8722;50 G</text><text class="vl" x="360.0" y="212.0" text-anchor="middle">&#8722;50 later</text><text class="tk" x="450.0" y="276.0" text-anchor="middle">800</text><text class="tk" x="350.0" y="276.0" text-anchor="middle">750</text><text class="tk" x="250.0" y="276.0" text-anchor="middle">700</text><text class="sm" x="690.0" y="30.0" text-anchor="end">MPC = 0.5: AD shifts left $100 billion</text></svg><p class="figcap">AD moves left by twice the cut.</p></figure>
+<div class="trap"><p><b>Exam trap.</b> With an upward-sloping SRAS the price level changes too, so real GDP moves by <b>less</b> than the AD shift.</p></div>
+<details class="reveal"><summary>Quick check: The government cuts $20 billion, MPC 0.75. How far does AD move?</summary><div class="ans"><p><b>$80 billion to the left</b>.</p></div></details>
+</section>
+
+<section class="section sec" id="s3">
+<h2><span class="secn">21.3</span>Transfers and taxes: the indirect tools</h2>
+<p>Purchases hit real GDP <b>directly</b>. Transfers and tax cuts only change <b>disposable income</b>; households save part before anything is spent. So the effect is <b>indirect</b> and smaller.</p>
+<figure class="figbox"><span class="figt">Figure 21.4 &middot; Purchases against transfers</span><svg class="m21" viewBox="0 0 720 268" role="img" aria-label="Round by round, 50 billion of purchases adds 100 billion to real GDP and 50 billion of transfers adds 50"><defs><marker id="m21r4-roundbyround50billionofp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M40.0 220.0 L700.0 220.0"></path><rect class="bar1" x="62.0" y="145.0" width="50.0" height="75.0" rx="3"></rect><text class="vl" x="87.0" y="139.0" text-anchor="middle">$50</text><rect class="bar2" x="118.0" y="182.5" width="50.0" height="37.5" rx="3"></rect><text class="vl" x="143.0" y="176.5" text-anchor="middle">$25</text><text class="tk" x="115.0" y="237.0" text-anchor="middle">First round</text><rect class="bar1" x="226.0" y="182.5" width="50.0" height="37.5" rx="3"></rect><text class="vl" x="251.0" y="176.5" text-anchor="middle">$25</text><rect class="bar2" x="282.0" y="201.2" width="50.0" height="18.8" rx="3"></rect><text class="vl" x="307.0" y="195.2" text-anchor="middle">$12.5</text><text class="tk" x="279.0" y="237.0" text-anchor="middle">Second round</text><rect class="bar1" x="390.0" y="201.2" width="50.0" height="18.8" rx="3"></rect><text class="vl" x="415.0" y="195.2" text-anchor="middle">$12.5</text><rect class="bar2" x="446.0" y="210.6" width="50.0" height="9.4" rx="3"></rect><text class="vl" x="471.0" y="204.6" text-anchor="middle">$6.25</text><text class="tk" x="443.0" y="237.0" text-anchor="middle">Third round</text><rect class="bar1" x="554.0" y="70.0" width="50.0" height="150.0" rx="3"></rect><text class="vl" x="579.0" y="64.0" text-anchor="middle">$100</text><rect class="bar2" x="610.0" y="145.0" width="50.0" height="75.0" rx="3"></rect><text class="vl" x="635.0" y="139.0" text-anchor="middle">$50</text><text class="tk" x="607.0" y="237.0" text-anchor="middle">All rounds</text><rect class="bar1" x="60.0" y="14.0" width="13.0" height="13.0" rx="2"></rect><text class="cl" x="80.0" y="25.0" text-anchor="start">$50bn more government purchases</text><rect class="bar2" x="400.0" y="14.0" width="13.0" height="13.0" rx="2"></rect><text class="cl" x="420.0" y="25.0" text-anchor="start">$50bn more transfers</text><text class="sm" x="40.0" y="258.0" text-anchor="start">Billions of dollars added to real GDP, MPC = 0.5</text></svg><p class="figcap">Each transfer round is half as large (MPC 0.5).</p></figure>
+<figure class="figbox"><span class="figt">Figure 21.5 &middot; Where a tax cut goes</span><svg class="m21" viewBox="0 0 720 244" role="img" aria-label="A 50 billion tax cut: half is saved, so only 25 billion starts the multiplier"><defs><marker id="m21r5-a50billiontaxcuthalfissa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="16.0" y="80.0" width="150.0" height="64.0" rx="8"></rect><text class="cl" x="91.0" y="108.0" text-anchor="middle">Tax cut</text><text class="sm" x="91.0" y="124.0" text-anchor="middle">$50 billion</text><path class="arr" d="M166.0 100.0 L250.0 55.0" marker-end="url(#m21r5-a50billiontaxcuthalfissa)"></path><path class="arr" d="M166.0 124.0 L250.0 170.0" marker-end="url(#m21r5-a50billiontaxcuthalfissa)"></path><rect class="boxu" x="256.0" y="24.0" width="190.0" height="62.0" rx="8"></rect><text class="cl" x="351.0" y="51.0" text-anchor="middle">Spent: $25 billion</text><text class="sm" x="351.0" y="67.0" text-anchor="middle">MPC &#215; $50bn</text><rect class="boxd" x="256.0" y="142.0" width="190.0" height="62.0" rx="8"></rect><text class="cl" x="351.0" y="169.0" text-anchor="middle">Saved: $25 billion</text><text class="sm" x="351.0" y="185.0" text-anchor="middle">MPS &#215; $50bn</text><path class="arr" d="M446.0 55.0 L530.0 55.0" marker-end="url(#m21r5-a50billiontaxcuthalfissa)"></path><path class="arr" d="M446.0 173.0 L530.0 173.0" marker-end="url(#m21r5-a50billiontaxcuthalfissa)"></path><rect class="boxu" x="536.0" y="24.0" width="168.0" height="62.0" rx="8"></rect><text class="cl" x="620.0" y="51.0" text-anchor="middle">Rounds: $50bn</text><text class="sm" x="620.0" y="67.0" text-anchor="middle">$25bn &#215; 2</text><rect class="box" x="536.0" y="142.0" width="168.0" height="62.0" rx="8"></rect><text class="cl" x="620.0" y="169.0" text-anchor="middle">No rounds</text><text class="sm" x="620.0" y="185.0" text-anchor="middle">never enters spending</text><text class="sm" x="360.0" y="232.0" text-anchor="middle">The same $50 billion spent on purchases would raise real GDP by $100 billion.</text></svg><p class="figcap">Only the spent half starts the chain.</p></figure>
+<div class="formula">tax multiplier = &minus;MPC &divide; (1 &minus; MPC)<br>transfer multiplier = +MPC &divide; (1 &minus; MPC)</div>
+<figure class="figbox"><span class="figt">Figure 21.6 &middot; Multipliers and the MPC</span><svg class="m21" viewBox="0 0 720 310" role="img" aria-label="The multiplier rises with the MPC; the tax and transfer multiplier is always one smaller"><defs><marker id="m21r6-themultiplierriseswithth" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M70 30 V260 H700"></path><text class="rl" x="20.0" y="20.0" text-anchor="start">Size of the multiplier</text><text class="rl" x="700.0" y="298.0" text-anchor="end">Marginal propensity to consume (MPC)</text><text class="tk" x="62.0" y="264.0" text-anchor="end">0</text><text class="tk" x="62.0" y="220.0" text-anchor="end">2</text><text class="tk" x="62.0" y="176.0" text-anchor="end">4</text><text class="tk" x="62.0" y="132.0" text-anchor="end">6</text><text class="tk" x="62.0" y="88.0" text-anchor="end">8</text><text class="tk" x="62.0" y="44.0" text-anchor="end">10</text><text class="tk" x="70.0" y="276.0" text-anchor="middle">0</text><text class="tk" x="230.0" y="276.0" text-anchor="middle">0.25</text><text class="tk" x="390.0" y="276.0" text-anchor="middle">0.5</text><text class="tk" x="454.0" y="276.0" text-anchor="middle">0.6</text><text class="tk" x="550.0" y="276.0" text-anchor="middle">0.75</text><text class="tk" x="582.0" y="276.0" text-anchor="middle">0.8</text><text class="tk" x="646.0" y="276.0" text-anchor="middle">0.9</text><path class="ln" d="M70.0 238.0 L82.8 237.6 L95.6 237.1 L108.4 236.6 L121.2 236.1 L134.0 235.6 L146.8 235.0 L159.6 234.4 L172.4 233.8 L185.2 233.2 L198.0 232.5 L210.8 231.8 L223.6 231.1 L236.4 230.3 L249.2 229.4 L262.0 228.6 L274.8 227.6 L287.6 226.7 L300.4 225.6 L313.2 224.5 L326.0 223.3 L338.8 222.1 L351.6 220.7 L364.4 219.3 L377.2 217.7 L390.0 216.0 L402.8 214.2 L415.6 212.2 L428.4 210.0 L441.2 207.6 L454.0 205.0 L466.8 202.1 L479.6 198.9 L492.4 195.3 L505.2 191.2 L518.0 186.7 L530.8 181.4 L543.6 175.4 L556.4 168.3 L569.2 160.0 L582.0 150.0 L594.8 137.8 L607.6 122.5 L620.4 102.9 L633.2 76.7 L646.0 40.0"></path><path class="ln2" d="M70.0 260.0 L82.8 259.6 L95.6 259.1 L108.4 258.6 L121.2 258.1 L134.0 257.6 L146.8 257.0 L159.6 256.4 L172.4 255.8 L185.2 255.2 L198.0 254.5 L210.8 253.8 L223.6 253.1 L236.4 252.3 L249.2 251.4 L262.0 250.6 L274.8 249.6 L287.6 248.7 L300.4 247.6 L313.2 246.5 L326.0 245.3 L338.8 244.1 L351.6 242.7 L364.4 241.3 L377.2 239.7 L390.0 238.0 L402.8 236.2 L415.6 234.2 L428.4 232.0 L441.2 229.6 L454.0 227.0 L466.8 224.1 L479.6 220.9 L492.4 217.3 L505.2 213.2 L518.0 208.7 L530.8 203.4 L543.6 197.4 L556.4 190.3 L569.2 182.0 L582.0 172.0 L594.8 159.8 L607.6 144.5 L620.4 124.9 L633.2 98.7 L646.0 62.0"></path><circle class="pt" cx="390.0" cy="216.0" r="5.5"></circle><text class="vl" x="381.0" y="209.0" text-anchor="end">2</text><circle class="pt" cx="390.0" cy="238.0" r="5.5"></circle><text class="vl" x="400.0" y="251.0" text-anchor="start">1</text><circle class="pt" cx="550.0" cy="172.0" r="5.5"></circle><text class="vl" x="541.0" y="165.0" text-anchor="end">4</text><circle class="pt" cx="550.0" cy="194.0" r="5.5"></circle><text class="vl" x="560.0" y="207.0" text-anchor="start">3</text><circle class="pt" cx="582.0" cy="150.0" r="5.5"></circle><text class="vl" x="573.0" y="143.0" text-anchor="end">5</text><circle class="pt" cx="582.0" cy="172.0" r="5.5"></circle><text class="vl" x="592.0" y="185.0" text-anchor="start">4</text><circle class="pt" cx="646.0" cy="40.0" r="5.5"></circle><text class="vl" x="637.0" y="33.0" text-anchor="end">10</text><circle class="pt" cx="646.0" cy="62.0" r="5.5"></circle><text class="vl" x="656.0" y="75.0" text-anchor="start">9</text><path class="ln" d="M90.0 52.0 L120.0 52.0"></path><text class="cl" x="128.0" y="56.0" text-anchor="start">Government purchases: 1 &#247; (1 &#8722; MPC)</text><path class="ln2" d="M90.0 76.0 L120.0 76.0"></path><text class="cl" x="128.0" y="80.0" text-anchor="start">Taxes and transfers: MPC &#247; (1 &#8722; MPC)</text></svg><p class="figcap">The two curves are always exactly 1 apart.</p></figure>
+<div class="key"><b class="k">Key idea</b><p><b>Spending multiplier &gt; tax multiplier.</b> A recipient with a high MPC gives more effect per dollar.</p></div>
+<details class="reveal"><summary>Quick check: MPC = 0.8. A $10 billion tax cut raises real GDP by?</summary><div class="ans"><p>4 &times; 10 = <b>$40 billion</b>.</p></div></details>
+</section>
+
+<section class="section sec" id="s4">
+<h2><span class="secn">21.4</span>Sizing a policy to close a gap</h2>
+<p>Step 1: which gap, so which direction? Step 2: divide the gap by the multiplier of the tool you use.</p>
+<figure class="figbox"><span class="figt">Figure 21.7 &middot; A recessionary gap</span><svg class="m21" viewBox="0 0 720 295" role="img" aria-label="A recessionary gap of 100 billion closed by 20 billion of purchases or a 25 billion tax cut"><defs><marker id="m21r7-arecessionarygapof100bil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M70 40 V250 H690"></path><text class="rl" x="30.0" y="30.0" text-anchor="start">Price level</text><text class="rl" x="690.0" y="288.0" text-anchor="end">Real GDP ($ billions)</text><path class="ln4" d="M70.0 160.0 L650.0 160.0"></path><text class="cl" x="654.0" y="164.0" text-anchor="start">SRAS</text><path class="ln3" d="M460.0 50.0 L460.0 250.0"></path><text class="cl" x="460.0" y="44.0" text-anchor="middle">LRAS</text><path class="ln" d="M260.0 70.0 L400.0 250.0"></path><text class="cl" x="254.0" y="74.0" text-anchor="end">AD1</text><circle class="pt" cx="330.0" cy="160.0" r="5.5"></circle><path class="ln2" d="M390.0 70.0 L530.0 250.0"></path><text class="cl" x="384.0" y="74.0" text-anchor="end">AD2</text><circle class="pt" cx="460.0" cy="160.0" r="5.5"></circle><text class="tk" x="330.0" y="266.0" text-anchor="middle">700</text><text class="tk" x="460.0" y="266.0" text-anchor="middle">800 = potential</text><path class="arr" d="M338.0 118.0 L452.0 118.0" marker-end="url(#m21r7-arecessionarygapof100bil)"></path><text class="vl" x="290.0" y="118.0" text-anchor="end">shift of 100</text><rect class="boxa" x="500.0" y="56.0" width="200.0" height="82.0" rx="8"></rect><text class="cl" x="600.0" y="85.0" text-anchor="middle">Cheapest way to shift 100</text><text class="sm" x="600.0" y="101.0" text-anchor="middle">purchases +20  (&#215; 5)</text><text class="sm" x="600.0" y="117.0" text-anchor="middle">or tax cut 25  (&#215; 4)</text></svg><p class="figcap">Gap 100, MPC 0.8, flat SRAS.</p></figure>
+<div class="tablewrap"><table class="sumtable"><thead><tr><th>Gap</th><th>Purchases</th><th>Taxes</th><th>Transfers</th><th>AD</th></tr></thead><tbody><tr><td><b>Recessionary</b></td><td>raise</td><td>cut</td><td>raise</td><td>right</td></tr><tr><td><b>Inflationary</b></td><td>cut</td><td>raise</td><td>cut</td><td>left</td></tr></tbody></table></div>
+<div class="trap"><p><b>Exam trap.</b> The tax cut needed is <b>larger</b> than the purchases rise: here $25 billion against $20 billion.</p></div>
+<details class="reveal"><summary>Quick check: Inflationary gap $45 billion, MPC 0.9, tool: purchases. What change?</summary><div class="ans"><p>Cut purchases by 45 &divide; 10 = <b>$4.5 billion</b>.</p></div></details>
+</section>
+
+<section class="section sec" id="s5">
+<h2><span class="secn">21.5</span>Taxes make the multiplier smaller</h2>
+<p>Real taxes depend on income (a <b>lump-sum</b> tax does not). As income rises in each round, the government takes a share, so less is spent again.</p>
+<figure class="figbox"><span class="figt">Figure 21.8 &middot; Lump-sum tax and income tax</span><svg class="m21" viewBox="0 0 720 278" role="img" aria-label="A lump-sum tax is flat; an income tax rises with income"><defs><marker id="m21r8-alumpsumtaxisflatanincom" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M80 30 V230 H660"></path><text class="rl" x="20.0" y="20.0" text-anchor="start">Tax owed ($)</text><text class="rl" x="660.0" y="268.0" text-anchor="end">A household&#8217;s income ($ thousands)</text><text class="tk" x="72.0" y="234.0" text-anchor="end">0</text><text class="tk" x="72.0" y="196.0" text-anchor="end">2,000</text><text class="tk" x="72.0" y="158.0" text-anchor="end">4,000</text><text class="tk" x="72.0" y="120.0" text-anchor="end">6,000</text><text class="tk" x="72.0" y="82.0" text-anchor="end">8,000</text><text class="tk" x="72.0" y="44.0" text-anchor="end">10,000</text><text class="tk" x="80.0" y="246.0" text-anchor="middle">0</text><text class="tk" x="192.0" y="246.0" text-anchor="middle">20</text><text class="tk" x="304.0" y="246.0" text-anchor="middle">40</text><text class="tk" x="416.0" y="246.0" text-anchor="middle">60</text><text class="tk" x="528.0" y="246.0" text-anchor="middle">80</text><text class="tk" x="640.0" y="246.0" text-anchor="middle">100</text><path class="ln2" d="M80.0 192.0 L640.0 192.0"></path><path class="ln" d="M80.0 230.0 L640.0 40.0"></path><text class="cl" x="640.0" y="182.0" text-anchor="end">Lump-sum tax: $2,000 whatever you earn</text><text class="cl" x="540.0" y="52.0" text-anchor="end">Income tax of 10%</text><circle class="pt" cx="192.0" cy="192.0" r="5.5"></circle><text class="vl" x="200.0" y="208.0" text-anchor="start">$2,000</text><circle class="pt" cx="528.0" cy="78.0" r="5.5"></circle><text class="vl" x="536.0" y="94.0" text-anchor="start">$8,000</text></svg><p class="figcap">Only the income tax moves with income.</p></figure>
+<figure class="figbox"><span class="figt">Figure 21.9 &middot; Rounds with and without an income tax</span><svg class="m21" viewBox="0 0 720 268" role="img" aria-label="With an income tax every round is smaller, so the total falls from 500 to 250"><defs><marker id="m21r9-withanincometaxeveryroun" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M40.0 220.0 L700.0 220.0"></path><rect class="bar1" x="60.0" y="80.0" width="40.0" height="140.0" rx="3"></rect><text class="vl" x="80.0" y="74.0" text-anchor="middle">100</text><rect class="bar2" x="106.0" y="80.0" width="40.0" height="140.0" rx="3"></rect><text class="vl" x="126.0" y="74.0" text-anchor="middle">100</text><text class="tk" x="103.0" y="236.0" text-anchor="middle">Round 1</text><rect class="bar1" x="188.0" y="108.0" width="40.0" height="112.0" rx="3"></rect><text class="vl" x="208.0" y="102.0" text-anchor="middle">80</text><rect class="bar2" x="234.0" y="136.0" width="40.0" height="84.0" rx="3"></rect><text class="vl" x="254.0" y="130.0" text-anchor="middle">60</text><text class="tk" x="231.0" y="236.0" text-anchor="middle">Round 2</text><rect class="bar1" x="316.0" y="130.4" width="40.0" height="89.6" rx="3"></rect><text class="vl" x="336.0" y="124.4" text-anchor="middle">64</text><rect class="bar2" x="362.0" y="169.6" width="40.0" height="50.4" rx="3"></rect><text class="vl" x="382.0" y="163.6" text-anchor="middle">36</text><text class="tk" x="359.0" y="236.0" text-anchor="middle">Round 3</text><rect class="bar1" x="444.0" y="148.3" width="40.0" height="71.7" rx="3"></rect><text class="vl" x="464.0" y="142.3" text-anchor="middle">51.2</text><rect class="bar2" x="490.0" y="189.8" width="40.0" height="30.2" rx="3"></rect><text class="vl" x="510.0" y="183.8" text-anchor="middle">21.6</text><text class="tk" x="487.0" y="236.0" text-anchor="middle">Round 4</text><rect class="bar1" x="572.0" y="162.7" width="40.0" height="57.3" rx="3"></rect><text class="vl" x="592.0" y="156.7" text-anchor="middle">40.96</text><rect class="bar2" x="618.0" y="201.9" width="40.0" height="18.1" rx="3"></rect><text class="vl" x="638.0" y="195.9" text-anchor="middle">12.96</text><text class="tk" x="615.0" y="236.0" text-anchor="middle">Round 5</text><rect class="bar1" x="60.0" y="14.0" width="13.0" height="13.0" rx="2"></rect><text class="cl" x="80.0" y="25.0" text-anchor="start">No taxes: all rounds total 500</text><rect class="bar2" x="400.0" y="14.0" width="13.0" height="13.0" rx="2"></rect><text class="cl" x="420.0" y="25.0" text-anchor="start">25% income tax: total 250</text><text class="sm" x="40.0" y="258.0" text-anchor="start">$100 billion of purchases, MPC = 0.8, billions of dollars in each round</text></svg><p class="figcap">The same $100 billion gives 500 without taxes and 250 with a 25% tax.</p></figure>
+<div class="key"><b class="k">Key idea</b><p>Taxes and some transfers that move with the economy <b>reduce the multiplier</b>.</p></div>
+<details class="reveal"><summary>Quick check: Why does an income tax reduce the multiplier?</summary><div class="ans"><p>Part of every round of extra income goes to tax, so less is spent again.</p></div></details>
+</section>
+
+<section class="section sec" id="s6">
+<h2><span class="secn">21.6</span>Automatic stabilizers</h2>
+<p>Rules already in law that are <b>expansionary in a recession</b> and <b>contractionary in a boom</b>, with no new decision. Two of them: <b>tax revenue</b> (falls and rises with real GDP) and <b>transfers</b> such as unemployment insurance, Medicaid and food stamps (move the opposite way).</p>
+<figure class="figbox"><span class="figt">Figure 21.10 &middot; No new law needed</span><svg class="m21" viewBox="0 0 720 298" role="img" aria-label="Tax revenue rises and transfers fall as real GDP rises, without any new law"><defs><marker id="m21r10-taxrevenuerisesandtransf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M90 30 V250 H690"></path><text class="rl" x="20.0" y="20.0" text-anchor="start">$ billions</text><text class="rl" x="690.0" y="290.0" text-anchor="end">Real GDP ($ billions)</text><text class="tk" x="82.0" y="254.0" text-anchor="end">0</text><text class="tk" x="82.0" y="204.0" text-anchor="end">50</text><text class="tk" x="82.0" y="154.0" text-anchor="end">100</text><text class="tk" x="82.0" y="104.0" text-anchor="end">150</text><text class="tk" x="82.0" y="54.0" text-anchor="end">200</text><path class="ln" d="M90.0 120.0 L690.0 60.0"></path><path class="ln2" d="M90.0 170.0 L690.0 230.0"></path><text class="cl" x="686.0" y="50.0" text-anchor="end">Tax revenue</text><text class="cl" x="686.0" y="220.0" text-anchor="end">Transfers</text><path class="gl" d="M190.0 60.0 L190.0 250.0"></path><text class="cl" x="190.0" y="42.0" text-anchor="middle">Recession</text><text class="tk" x="190.0" y="266.0" text-anchor="middle">700</text><circle class="pt" cx="190.0" cy="110.0" r="5.5"></circle><text class="vl" x="182.0" y="102.0" text-anchor="end">140</text><circle class="pt" cx="190.0" cy="180.0" r="5.5"></circle><text class="vl" x="182.0" y="172.0" text-anchor="end">70</text><path class="gl" d="M390.0 60.0 L390.0 250.0"></path><text class="cl" x="390.0" y="42.0" text-anchor="middle">Full employment</text><text class="tk" x="390.0" y="266.0" text-anchor="middle">800</text><circle class="pt" cx="390.0" cy="90.0" r="5.5"></circle><text class="vl" x="382.0" y="82.0" text-anchor="end">160</text><circle class="pt" cx="390.0" cy="200.0" r="5.5"></circle><text class="vl" x="382.0" y="192.0" text-anchor="end">50</text><path class="gl" d="M590.0 60.0 L590.0 250.0"></path><text class="cl" x="590.0" y="42.0" text-anchor="middle">Boom</text><text class="tk" x="590.0" y="266.0" text-anchor="middle">900</text><circle class="pt" cx="590.0" cy="70.0" r="5.5"></circle><text class="vl" x="582.0" y="62.0" text-anchor="end">180</text><circle class="pt" cx="590.0" cy="220.0" r="5.5"></circle><text class="vl" x="582.0" y="212.0" text-anchor="end">30</text></svg><p class="figcap">Only real GDP changes between the three points.</p></figure>
+<figure class="figbox"><span class="figt">Figure 21.11 &middot; In a recession</span><svg class="m21" viewBox="0 0 720 234" role="img" aria-label="In a recession transfers such as unemployment insurance rise automatically and support spending"><defs><marker id="m21r11-inarecessiontransferssuc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxd" x="16.0" y="20.0" width="170.0" height="58.0" rx="8"></rect><text class="cl" x="101.0" y="45.0" text-anchor="middle">Real GDP falls</text><text class="sm" x="101.0" y="61.0" text-anchor="middle">a recession begins</text><rect class="boxd" x="276.0" y="20.0" width="170.0" height="58.0" rx="8"></rect><text class="cl" x="361.0" y="45.0" text-anchor="middle">People lose jobs</text><text class="sm" x="361.0" y="61.0" text-anchor="middle">incomes fall</text><rect class="boxa" x="536.0" y="20.0" width="170.0" height="58.0" rx="8"></rect><text class="cl" x="621.0" y="45.0" text-anchor="middle">More qualify</text><text class="sm" x="621.0" y="61.0" text-anchor="middle">for benefits</text><rect class="boxa" x="536.0" y="132.0" width="170.0" height="58.0" rx="8"></rect><text class="cl" x="621.0" y="157.0" text-anchor="middle">Transfers rise</text><text class="sm" x="621.0" y="173.0" text-anchor="middle">with no new law</text><rect class="boxu" x="276.0" y="132.0" width="170.0" height="58.0" rx="8"></rect><text class="cl" x="361.0" y="157.0" text-anchor="middle">Disposable income</text><text class="sm" x="361.0" y="173.0" text-anchor="middle">falls by less</text><rect class="boxu" x="16.0" y="132.0" width="170.0" height="58.0" rx="8"></rect><text class="cl" x="101.0" y="157.0" text-anchor="middle">Consumption and</text><text class="sm" x="101.0" y="173.0" text-anchor="middle">real GDP fall less</text><path class="arr" d="M186.0 49.0 L270.0 49.0" marker-end="url(#m21r11-inarecessiontransferssuc)"></path><path class="arr" d="M446.0 49.0 L530.0 49.0" marker-end="url(#m21r11-inarecessiontransferssuc)"></path><path class="arr" d="M621.0 78.0 L621.0 126.0" marker-end="url(#m21r11-inarecessiontransferssuc)"></path><path class="arr" d="M536.0 161.0 L452.0 161.0" marker-end="url(#m21r11-inarecessiontransferssuc)"></path><path class="arr" d="M276.0 161.0 L192.0 161.0" marker-end="url(#m21r11-inarecessiontransferssuc)"></path><text class="sm" x="360.0" y="222.0" text-anchor="middle">In a boom every step runs the other way: transfers fall and spending is held back.</text></svg><p class="figcap">The chain that holds up spending.</p></figure>
+<figure class="figbox"><span class="figt">Figure 21.12 &middot; Smaller swings</span><svg class="m21" viewBox="0 0 720 280" role="img" aria-label="Automatic stabilizers make booms and recessions smaller around potential output"><defs><marker id="m21r12-automaticstabilizersmake" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M60 30 V250 H690"></path><text class="rl" x="20.0" y="20.0" text-anchor="start">Real GDP</text><text class="rl" x="690.0" y="272.0" text-anchor="end">Time</text><path class="gl" d="M60.0 185.0 L670.0 90.0"></path><path class="ln2" d="M60.0 185.0 L63.0 181.3 L66.1 177.5 L69.2 173.8 L72.2 170.2 L75.2 166.6 L78.3 163.0 L81.3 159.5 L84.4 156.1 L87.5 152.9 L90.5 149.7 L93.5 146.6 L96.6 143.7 L99.7 140.9 L102.7 138.3 L105.8 135.8 L108.8 133.5 L111.8 131.4 L114.9 129.4 L118.0 127.6 L121.0 126.0 L124.0 124.7 L127.1 123.5 L130.2 122.5 L133.2 121.7 L136.2 121.1 L139.3 120.8 L142.4 120.6 L145.4 120.6 L148.4 120.9 L151.5 121.3 L154.6 121.9 L157.6 122.7 L160.7 123.8 L163.7 124.9 L166.8 126.3 L169.8 127.8 L172.8 129.5 L175.9 131.4 L178.9 133.3 L182.0 135.4 L185.1 137.7 L188.1 140.0 L191.2 142.4 L194.2 145.0 L197.2 147.6 L200.3 150.2 L203.3 152.9 L206.4 155.7 L209.4 158.5 L212.5 161.2 L215.6 164.0 L218.6 166.8 L221.7 169.6 L224.7 172.3 L227.8 174.9 L230.8 177.5 L233.8 180.1 L236.9 182.5 L239.9 184.8 L243.0 187.1 L246.0 189.2 L249.1 191.1 L252.2 193.0 L255.2 194.7 L258.2 196.2 L261.3 197.6 L264.4 198.7 L267.4 199.8 L270.4 200.6 L273.5 201.2 L276.5 201.6 L279.6 201.9 L282.6 201.9 L285.7 201.7 L288.8 201.4 L291.8 200.8 L294.9 200.0 L297.9 199.0 L301.0 197.8 L304.0 196.5 L307.1 194.9 L310.1 193.1 L313.1 191.1 L316.2 189.0 L319.2 186.7 L322.3 184.2 L325.4 181.6 L328.4 178.8 L331.4 175.9 L334.5 172.8 L337.6 169.6 L340.6 166.4 L343.7 163.0 L346.7 159.5 L349.8 155.9 L352.8 152.3 L355.8 148.7 L358.9 145.0 L361.9 141.2 L365.0 137.5 L368.1 133.8 L371.1 130.0 L374.2 126.3 L377.2 122.7 L380.2 119.1 L383.3 115.5 L386.4 112.0 L389.4 108.6 L392.5 105.4 L395.5 102.2 L398.6 99.1 L401.6 96.2 L404.6 93.4 L407.7 90.8 L410.8 88.3 L413.8 86.0 L416.8 83.9 L419.9 81.9 L422.9 80.1 L426.0 78.5 L429.1 77.2 L432.1 76.0 L435.1 75.0 L438.2 74.2 L441.2 73.6 L444.3 73.3 L447.4 73.1 L450.4 73.1 L453.4 73.4 L456.5 73.8 L459.6 74.4 L462.6 75.2 L465.7 76.3 L468.7 77.4 L471.8 78.8 L474.8 80.3 L477.9 82.0 L480.9 83.9 L483.9 85.8 L487.0 87.9 L490.0 90.2 L493.1 92.5 L496.1 94.9 L499.2 97.5 L502.2 100.1 L505.3 102.7 L508.3 105.4 L511.4 108.2 L514.5 111.0 L517.5 113.7 L520.5 116.5 L523.6 119.3 L526.7 122.1 L529.7 124.8 L532.8 127.4 L535.8 130.0 L538.9 132.6 L541.9 135.0 L545.0 137.3 L548.0 139.6 L551.0 141.7 L554.1 143.6 L557.1 145.5 L560.2 147.2 L563.2 148.7 L566.3 150.1 L569.3 151.2 L572.4 152.3 L575.4 153.1 L578.5 153.7 L581.5 154.1 L584.6 154.4 L587.6 154.4 L590.7 154.2 L593.8 153.9 L596.8 153.3 L599.9 152.5 L602.9 151.5 L606.0 150.3 L609.0 149.0 L612.1 147.4 L615.1 145.6 L618.1 143.6 L621.2 141.5 L624.2 139.2 L627.3 136.7 L630.4 134.1 L633.4 131.3 L636.4 128.4 L639.5 125.3 L642.5 122.1 L645.6 118.9 L648.6 115.5 L651.7 112.0 L654.8 108.4 L657.8 104.8 L660.9 101.2 L663.9 97.5 L667.0 93.7 L670.0 90.0"></path><path class="ln" d="M60.0 185.0 L63.0 182.9 L66.1 180.8 L69.2 178.7 L72.2 176.6 L75.2 174.6 L78.3 172.6 L81.3 170.6 L84.4 168.7 L87.5 166.8 L90.5 165.0 L93.5 163.2 L96.6 161.5 L99.7 159.9 L102.7 158.3 L105.8 156.8 L108.8 155.4 L111.8 154.1 L114.9 152.9 L118.0 151.8 L121.0 150.8 L124.0 149.8 L127.1 149.0 L130.2 148.3 L133.2 147.7 L136.2 147.1 L139.3 146.7 L142.4 146.4 L145.4 146.2 L148.4 146.0 L151.5 146.0 L154.6 146.1 L157.6 146.3 L160.7 146.5 L163.7 146.9 L166.8 147.3 L169.8 147.9 L172.8 148.5 L175.9 149.2 L178.9 149.9 L182.0 150.7 L185.1 151.6 L188.1 152.5 L191.2 153.5 L194.2 154.5 L197.2 155.6 L200.3 156.7 L203.3 157.8 L206.4 158.9 L209.4 160.1 L212.5 161.2 L215.6 162.4 L218.6 163.6 L221.7 164.7 L224.7 165.8 L227.8 166.9 L230.8 168.0 L233.8 169.0 L236.9 170.0 L239.9 170.9 L243.0 171.8 L246.0 172.6 L249.1 173.3 L252.2 174.0 L255.2 174.6 L258.2 175.2 L261.3 175.6 L264.4 176.0 L267.4 176.2 L270.4 176.4 L273.5 176.5 L276.5 176.5 L279.6 176.3 L282.6 176.1 L285.7 175.8 L288.8 175.4 L291.8 174.8 L294.9 174.2 L297.9 173.5 L301.0 172.7 L304.0 171.7 L307.1 170.7 L310.1 169.6 L313.1 168.4 L316.2 167.1 L319.2 165.7 L322.3 164.2 L325.4 162.6 L328.4 161.0 L331.4 159.3 L334.5 157.5 L337.6 155.7 L340.6 153.8 L343.7 151.9 L346.7 149.9 L349.8 147.9 L352.8 145.9 L355.8 143.8 L358.9 141.7 L361.9 139.6 L365.0 137.5 L368.1 135.4 L371.1 133.3 L374.2 131.2 L377.2 129.1 L380.2 127.1 L383.3 125.1 L386.4 123.1 L389.4 121.2 L392.5 119.3 L395.5 117.5 L398.6 115.7 L401.6 114.0 L404.6 112.4 L407.7 110.8 L410.8 109.3 L413.8 107.9 L416.8 106.6 L419.9 105.4 L422.9 104.3 L426.0 103.3 L429.1 102.3 L432.1 101.5 L435.1 100.8 L438.2 100.2 L441.2 99.6 L444.3 99.2 L447.4 98.9 L450.4 98.7 L453.4 98.5 L456.5 98.5 L459.6 98.6 L462.6 98.8 L465.7 99.0 L468.7 99.4 L471.8 99.8 L474.8 100.4 L477.9 101.0 L480.9 101.7 L483.9 102.4 L487.0 103.2 L490.0 104.1 L493.1 105.0 L496.1 106.0 L499.2 107.0 L502.2 108.1 L505.3 109.2 L508.3 110.3 L511.4 111.4 L514.5 112.6 L517.5 113.7 L520.5 114.9 L523.6 116.1 L526.7 117.2 L529.7 118.3 L532.8 119.4 L535.8 120.5 L538.9 121.5 L541.9 122.5 L545.0 123.4 L548.0 124.3 L551.0 125.1 L554.1 125.8 L557.1 126.5 L560.2 127.1 L563.2 127.7 L566.3 128.1 L569.3 128.5 L572.4 128.7 L575.4 128.9 L578.5 129.0 L581.5 129.0 L584.6 128.8 L587.6 128.6 L590.7 128.3 L593.8 127.9 L596.8 127.3 L599.9 126.7 L602.9 126.0 L606.0 125.2 L609.0 124.2 L612.1 123.2 L615.1 122.1 L618.1 120.9 L621.2 119.6 L624.2 118.2 L627.3 116.7 L630.4 115.1 L633.4 113.5 L636.4 111.8 L639.5 110.0 L642.5 108.2 L645.6 106.3 L648.6 104.4 L651.7 102.4 L654.8 100.4 L657.8 98.4 L660.9 96.3 L663.9 94.2 L667.0 92.1 L670.0 90.0"></path><path class="ln2" d="M80.0 40.0 L110.0 40.0"></path><text class="cl" x="118.0" y="44.0" text-anchor="start">Without automatic stabilizers</text><path class="ln" d="M80.0 62.0 L110.0 62.0"></path><text class="cl" x="118.0" y="66.0" text-anchor="start">With automatic stabilizers</text><path class="gl" d="M80.0 84.0 L110.0 84.0"></path><text class="sm" x="118.0" y="88.0" text-anchor="start">Potential output</text><text class="sm" x="137.0" y="238.0" text-anchor="middle">smaller boom</text><text class="sm" x="442.0" y="228.0" text-anchor="middle">shallower slump</text></svg><p class="figcap">Stabilizers moderate the business cycle; they do not end it.</p></figure>
+<figure class="figbox"><span class="figt">Figure 21.13 &middot; On the AD&ndash;AS diagram</span><svg class="m21" viewBox="0 0 720 305" role="img" aria-label="The same shock moves aggregate demand less when automatic stabilizers are at work"><defs><marker id="m21r13-thesameshockmovesaggrega" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M70 40 V260 H690"></path><text class="rl" x="30.0" y="30.0" text-anchor="start">Price level</text><text class="rl" x="690.0" y="298.0" text-anchor="end">Real GDP</text><path class="ln4" d="M130.0 240.0 L600.0 61.4"></path><text class="cl" x="606.0" y="65.4" text-anchor="start">SRAS</text><path class="ln" d="M352.0 56.0 L508.0 196.0"></path><text class="cl" x="348.0" y="54.0" text-anchor="end">AD1</text><circle class="pt" cx="430.0" cy="126.0" r="5.5"></circle><path class="gl" d="M430.0 126.0 L430.0 260.0"></path><path class="ln3" d="M277.0 84.5 L433.0 224.5"></path><text class="cl" x="273.0" y="82.5" text-anchor="end">AD2</text><circle class="pt" cx="355.0" cy="154.5" r="5.5"></circle><path class="gl" d="M355.0 154.5 L355.0 260.0"></path><path class="ln2" d="M192.0 116.8 L348.0 256.8"></path><text class="cl" x="188.0" y="114.8" text-anchor="end">AD3</text><circle class="pt" cx="270.0" cy="186.8" r="5.5"></circle><path class="gl" d="M270.0 186.8 L270.0 260.0"></path><text class="tk" x="270.0" y="276.0" text-anchor="middle">Y3</text><text class="tk" x="355.0" y="276.0" text-anchor="middle">Y2</text><text class="tk" x="430.0" y="276.0" text-anchor="middle">Y1</text><text class="cl" x="695.0" y="208.0" text-anchor="end">AD1: before the shock</text><text class="sm" x="695.0" y="226.0" text-anchor="end">AD2: after it, with stabilizers</text><text class="sm" x="695.0" y="244.0" text-anchor="end">AD3: after it, without stabilizers</text></svg><p class="figcap">The same shock, a smaller shift of AD.</p></figure>
+<details class="reveal"><summary>Quick check: GDP rises fast. What do tax revenue and transfers do, and why does it help?</summary><div class="ans"><p>Revenue rises and transfers fall, slowing spending and helping to prevent overheating.</p></div></details>
+</section>
+
+<section class="section sec" id="s7">
+<h2><span class="secn">21.7</span>Discretionary policy and its lags</h2>
+<p><b>Discretionary</b> fiscal policy is a deliberate decision by policy makers. It takes time: to <b>recognize</b> the problem, to <b>decide</b> and to <b>implement</b>. Late policy can push the economy the wrong way, so many economists save it for severe recessions.</p>
+<figure class="figbox"><span class="figt">Figure 21.14 &middot; Two routes</span><svg class="m21" viewBox="0 0 720 224" role="img" aria-label="Discretionary policy passes through three lags; automatic stabilizers act at once"><defs><marker id="m21r14-discretionarypolicypasse" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Discretionary fiscal policy: somebody has to decide</text><rect class="boxd" x="16.0" y="40.0" width="114.0" height="44.0" rx="8"></rect><text class="cl" x="73.0" y="66.0" text-anchor="middle">The slump starts</text><path class="arr" d="M130.0 62.0 L155.0 62.0" marker-end="url(#m21r14-discretionarypolicypasse)"></path><rect class="box" x="158.0" y="40.0" width="114.0" height="44.0" rx="8"></rect><text class="cl" x="215.0" y="66.0" text-anchor="middle">Data show it</text><path class="arr" d="M272.0 62.0 L297.0 62.0" marker-end="url(#m21r14-discretionarypolicypasse)"></path><rect class="box" x="300.0" y="40.0" width="114.0" height="44.0" rx="8"></rect><text class="cl" x="357.0" y="66.0" text-anchor="middle">A law is passed</text><path class="arr" d="M414.0 62.0 L439.0 62.0" marker-end="url(#m21r14-discretionarypolicypasse)"></path><rect class="box" x="442.0" y="40.0" width="114.0" height="44.0" rx="8"></rect><text class="cl" x="499.0" y="66.0" text-anchor="middle">Money is spent</text><path class="arr" d="M556.0 62.0 L581.0 62.0" marker-end="url(#m21r14-discretionarypolicypasse)"></path><rect class="boxa" x="584.0" y="40.0" width="114.0" height="44.0" rx="8"></rect><text class="cl" x="641.0" y="66.0" text-anchor="middle">AD shifts</text><text class="sm" x="144.0" y="102.0" text-anchor="middle">recognition lag</text><text class="sm" x="286.0" y="102.0" text-anchor="middle">decision lag</text><text class="sm" x="428.0" y="102.0" text-anchor="middle">implementation lag</text><text class="cl" x="20.0" y="148.0" text-anchor="start">Automatic stabilizers: the rules are already law</text><rect class="boxd" x="16.0" y="164.0" width="114.0" height="44.0" rx="8"></rect><text class="cl" x="73.0" y="190.0" text-anchor="middle">The slump starts</text><path class="arr" d="M130.0 186.0 L243.0 186.0" marker-end="url(#m21r14-discretionarypolicypasse)"></path><rect class="boxu" x="246.0" y="164.0" width="230.0" height="44.0" rx="8"></rect><text class="cl" x="361.0" y="190.0" text-anchor="middle">Taxes fall, transfers rise</text><path class="arr" d="M476.0 186.0 L581.0 186.0" marker-end="url(#m21r14-discretionarypolicypasse)"></path><rect class="boxa" x="584.0" y="164.0" width="114.0" height="44.0" rx="8"></rect><text class="cl" x="641.0" y="190.0" text-anchor="middle">AD is held up</text></svg><p class="figcap">The automatic route skips the first two delays.</p></figure>
+<figure class="figbox"><span class="figt">Figure 21.15 &middot; A stimulus with a small multiplier</span><svg class="m21" viewBox="0 0 720 162" role="img" aria-label="A 100 dollar rebate with an estimated multiplier of 0.75 adds 75 dollars to real GDP"><defs><marker id="m21r15-a100dollarrebatewithanes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">What $100 of the 2008 rebate was thought to add to real GDP</text><text class="sm" x="20.0" y="62.0" text-anchor="start">Rebate sent to households</text><rect class="bar4" x="220.0" y="44.0" width="400.0" height="26.0" rx="3"></rect><text class="vl" x="628.0" y="62.0" text-anchor="start">$100</text><text class="sm" x="20.0" y="106.0" text-anchor="start">Estimated rise in real GDP</text><rect class="bar2" x="220.0" y="88.0" width="300.0" height="26.0" rx="3"></rect><text class="vl" x="528.0" y="106.0" text-anchor="start">$75</text><text class="sm" x="20.0" y="148.0" text-anchor="start">A multiplier below 1: much of a one-off payment is saved.</text></svg><p class="figcap">Background: the 2008 rebate was expected to add less than it cost.</p></figure>
+<details class="reveal"><summary>Quick check: Law or rule? A rise in unemployment benefit payments during layoffs.</summary><div class="ans"><p>A <b>rule</b>: an automatic stabilizer.</p></div></details>
+</section>
+
+<section class="section closing" id="sheet">
+  <h2>Everything on one table</h2>
+  <div class="tablewrap"><table class="sumtable">
+    <thead><tr><th>Multiplier</th><th>Formula</th><th>Value at MPC 0.75</th></tr></thead>
+    <tbody><tr><td><b>Government spending multiplier</b></td><td>1 &divide; (1 &minus; MPC)</td><td>4</td></tr><tr><td><b>Tax multiplier</b></td><td>&minus;MPC &divide; (1 &minus; MPC)</td><td>&minus;3</td></tr><tr><td><b>Transfer multiplier</b></td><td>MPC &divide; (1 &minus; MPC)</td><td>3</td></tr><tr><td><b>Equal rise in G and taxes</b></td><td>1</td><td>1</td></tr></tbody>
+  </table></div>
+  <ol>
+    <li>Multiplier: spending passes round the economy, losing the saved part each time.</li>
+    <li>Purchases act directly; taxes and transfers act indirectly and are weaker.</li>
+    <li>Policy size = gap &divide; multiplier. Direction first.</li>
+    <li>Taxes that move with income make the multiplier smaller.</li>
+    <li>Automatic = rule; discretionary = decision, with lags.</li>
+  </ol>
+</section>
+</div>
+</main>
+<script>window.COURSE_NAV={"kicker": "Quick revision", "title": "Module 21 · Summary", "map": [{"label": "Course", "items": [{"href": "index.html", "label": "Home", "current": false}, {"href": "spec.html", "label": "Course specification", "current": false}]}, {"label": "Unit 1 · Basic Economic Concepts", "items": [{"href": "m01-student.html", "label": "Module 1 · Student guide", "current": false}, {"href": "m01-notes.html", "label": "Module 1 · Teaching notes", "current": false}, {"href": "m01-test.html", "label": "Module 1 · Test", "current": false}, {"href": "m02-student.html", "label": "Module 2 · Student guide", "current": false}, {"href": "m02-notes.html", "label": "Module 2 · Teaching notes", "current": false}, {"href": "m02-test.html", "label": "Module 2 · Test", "current": false}, {"href": "m03-student.html", "label": "Module 3 · Student guide", "current": false}, {"href": "m03-notes.html", "label": "Module 3 · Teaching notes", "current": false}, {"href": "m03-test.html", "label": "Module 3 · Test", "current": false}, {"href": "m04-student.html", "label": "Module 4 · Student guide", "current": false}, {"href": "m04-notes.html", "label": "Module 4 · Teaching notes", "current": false}, {"href": "m04-test.html", "label": "Module 4 · Test", "current": false}, {"href": "m05-student.html", "label": "Module 5 · Student guide", "current": false}, {"href": "m05-notes.html", "label": "Module 5 · Teaching notes", "current": false}, {"href": "m05-test.html", "label": "Module 5 · Test", "current": false}, {"href": "m06-student.html", "label": "Module 6 · Student guide", "current": false}, {"href": "m06-notes.html", "label": "Module 6 · Teaching notes", "current": false}, {"href": "m06-test.html", "label": "Module 6 · Test", "current": false}, {"href": "m07-student.html", "label": "Module 7 · Student guide", "current": false}, {"href": "m07-notes.html", "label": "Module 7 · Teaching notes", "current": false}, {"href": "m07-test.html", "label": "Module 7 · Test", "current": false}]}, {"label": "Unit 2 · Economic Indicators and the Business Cycle", "items": [{"href": "m10-student.html", "label": "Module 10 · Student guide", "current": false}, {"href": "m10-notes.html", "label": "Module 10 · Teaching notes", "current": false}, {"href": "m10-test.html", "label": "Module 10 · Test", "current": false}, {"href": "m11-student.html", "label": "Module 11 · Student guide", "current": false}, {"href": "m11-notes.html", "label": "Module 11 · Teaching notes", "current": false}, {"href": "m11-test.html", "label": "Module 11 · Test", "current": false}, {"href": "m12-student.html", "label": "Module 12 · Student guide", "current": false}, {"href": "m12-notes.html", "label": "Module 12 · Teaching notes", "current": false}, {"href": "m12-test.html", "label": "Module 12 · Test", "current": false}, {"href": "m13-student.html", "label": "Module 13 · Student guide", "current": false}, {"href": "m13-notes.html", "label": "Module 13 · Teaching notes", "current": false}, {"href": "m13-test.html", "label": "Module 13 · Test", "current": false}, {"href": "m14-student.html", "label": "Module 14 · Student guide", "current": false}, {"href": "m14-notes.html", "label": "Module 14 · Teaching notes", "current": false}, {"href": "m14-test.html", "label": "Module 14 · Test", "current": false}, {"href": "m15-student.html", "label": "Module 15 · Student guide", "current": false}, {"href": "m15-notes.html", "label": "Module 15 · Teaching notes", "current": false}, {"href": "m15-test.html", "label": "Module 15 · Test", "current": false}, {"href": "u02-gap.html", "label": "Unit 2 · Gap analysis", "current": false}]}, {"label": "Unit 3 · National Income and Price Determination", "items": [{"href": "m16-student.html", "label": "Module 16 · Student guide", "current": false}, {"href": "m16-notes.html", "label": "Module 16 · Teaching notes", "current": false}, {"href": "m16-lecture.html", "label": "Module 16 · Lecture", "current": false}, {"href": "m16-test.html", "label": "Module 16 · Test", "current": false}, {"href": "m17-student.html", "label": "Module 17 · Student guide", "current": false}, {"href": "m17-notes.html", "label": "Module 17 · Teaching notes", "current": false}, {"href": "m17-test.html", "label": "Module 17 · Test", "current": false}, {"href": "m18-student.html", "label": "Module 18 · Student guide", "current": false}, {"href": "m18-notes.html", "label": "Module 18 · Teaching notes", "current": false}, {"href": "m18-test.html", "label": "Module 18 · Test", "current": false}, {"href": "m19-student.html", "label": "Module 19 · Student guide", "current": false}, {"href": "m19-notes.html", "label": "Module 19 · Teaching notes", "current": false}, {"href": "m19-test.html", "label": "Module 19 · Test", "current": false}, {"href": "m20-student.html", "label": "Module 20 · Student guide", "current": false}, {"href": "m20-notes.html", "label": "Module 20 · Teaching notes", "current": false}, {"href": "m20-test.html", "label": "Module 20 · Test", "current": false}, {"href": "m21-student.html", "label": "Module 21 · Fiscal Policy and the Multiplier", "current": false}, {"href": "m21-summary.html", "label": "Module 21 · Summary", "current": true}, {"href": "m21-notes.html", "label": "Module 21 · Teaching notes", "current": false}, {"href": "m21-test.html", "label": "Module 21 · Test", "current": false}, {"label": "Unit 3 · Gap analysis", "planned": true}]}, {"label": "Unit 4 · Financial Sector", "items": [{"label": "Module 22 · Saving, Investment and the Financial System", "planned": true}, {"label": "Module 23 · Definition and Measurement of Money", "planned": true}, {"label": "Module 24 · The Time Value of Money", "planned": true}, {"label": "Module 25 · Banking and Money Creation", "planned": true}, {"label": "Module 26 · The Federal Reserve System", "planned": true}, {"label": "Module 27 · The Federal Reserve: Monetary Policy", "planned": true}, {"label": "Module 28 · The Money Market", "planned": true}, {"label": "Module 29 · The Market for Loanable Funds", "planned": true}, {"label": "Unit 4 · Gap analysis", "planned": true}]}, {"label": "Unit 5 · Long-Run Consequences of Stabilization Policies", "items": [{"label": "Module 30 · Deficits and the Public Debt", "planned": true}, {"label": "Module 31 · Monetary Policy and the Interest Rate", "planned": true}, {"label": "Module 32 · Money, Output and Prices in the Long Run", "planned": true}, {"label": "Module 33 · Types of Inflation, Disinflation and Deflation", "planned": true}, {"href": "m34-student.html", "label": "Module 34 · Student guide", "current": false}, {"href": "m34-notes.html", "label": "Module 34 · Teaching notes", "current": false}, {"href": "m34-test.html", "label": "Module 34 · Test", "current": false}, {"label": "Modules 35–36 · Macroeconomic Schools of Thought", "planned": true}, {"label": "Modules 37–40 · Economic Growth", "planned": true}, {"label": "Unit 5 · Gap analysis", "planned": true}]}, {"label": "Unit 6 · Open Economy: International Trade and Finance", "items": [{"label": "Module 41 · Capital Flows and the Balance of Payments", "planned": true}, {"label": "Module 42 · The Foreign Exchange Market", "planned": true}, {"label": "Module 43 · Exchange Rate Policy", "planned": true}, {"label": "Modules 44–45 · Exchange Rates and Macroeconomic Policy", "planned": true}, {"label": "Unit 6 · Gap analysis", "planned": true}]}, {"label": "Practice exams", "items": [{"href": "practice-exam-units-1-2.html", "label": "Units 1–2 · Practice exam", "current": false}, {"label": "Units 3–4 · Practice exam", "planned": true}, {"label": "Units 5–6 · Practice exam", "planned": true}, {"label": "Full course · Practice exam", "planned": true}]}, {"label": "Interactive", "items": [{"label": "AD–AS explorer", "planned": true}, {"label": "Labour market rates", "planned": true}, {"label": "Money market and money creation", "planned": true}]}], "prev": {"href": "m21-student.html", "label": "Module 21 · Fiscal Policy and the Multiplier"}, "next": {"href": "m21-notes.html", "label": "Module 21 · Teaching notes"}, "variants": [{"href": "m21-student.html", "label": "Student", "current": false}, {"href": "m21-summary.html", "label": "Summary", "current": true}, {"href": "m21-notes.html", "label": "Notes", "current": false}, {"href": "m21-test.html", "label": "Test", "current": false}]};</script>
+<script src="assets/course.js"></script>
+</body>
+</html>
