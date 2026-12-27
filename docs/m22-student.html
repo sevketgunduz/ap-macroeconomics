@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 22 · Saving, Investment, and the Financial System · AP Macroeconomics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/course.css">
+<style>.page .bar{position:static;background:none;backdrop-filter:none}.page .bar-in{max-width:none;padding-inline:0}.page .wrap{max-width:none;padding-inline:0;padding-block:0 24px}.page .masthead{padding-block:10px 24px}</style></head>
+<body>
+<main class="page">
+<style>
+
+
+:root{
+  --paper:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef1f6;
+  --ink:#15181f;
+  --ink-2:#4d5566;
+  --ink-3:#737c8e;
+  --rule:#d6dae2;
+  --rule-strong:#b3bac7;
+  --accent:#1d4e89;
+  --accent-soft:#e6edf7;
+  --down:#a3372a;
+  --down-soft:#fbeeeb;
+  --up:#1a6b55;
+  --up-soft:#e6f2ee;
+  --flag:#7a5310;
+  --flag-soft:#f8f0e0;
+  --shadow:0 1px 2px rgba(21,24,31,.06), 0 8px 24px rgba(21,24,31,.05);
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1218;
+    --surface:#171b23;
+    --surface-2:#1e232d;
+    --ink:#e8ebf1;
+    --ink-2:#a3adc0;
+    --ink-3:#7e8799;
+    --rule:#2c323d;
+    --rule-strong:#3c4351;
+    --accent:#7dabe2;
+    --accent-soft:#1a2634;
+    --down:#e5907f;
+    --down-soft:#2a1d1a;
+    --up:#6cc4a7;
+    --up-soft:#16291f;
+    --flag:#d8b169;
+    --flag-soft:#2a2418;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1218;
+  --surface:#171b23;
+  --surface-2:#1e232d;
+  --ink:#e8ebf1;
+  --ink-2:#a3adc0;
+  --ink-3:#7e8799;
+  --rule:#2c323d;
+  --rule-strong:#3c4351;
+  --accent:#7dabe2;
+  --accent-soft:#1a2634;
+  --down:#e5907f;
+  --down-soft:#2a1d1a;
+  --up:#6cc4a7;
+  --up-soft:#16291f;
+  --flag:#d8b169;
+  --flag-soft:#2a2418;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.65;
+  margin:0;
+}
+.wrap{max-width:820px;margin:0 auto;padding-inline:18px;padding-block:0 72px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:40;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.bar-in{
+  max-width:820px;margin:0 auto;padding-inline:18px;
+  display:flex;align-items:center;gap:14px;min-height:50px;flex-wrap:wrap;
+}
+.bar-title{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.progress{flex:1 1 140px;min-width:120px;display:flex;align-items:center;gap:9px}
+.progress-track{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.progress-num{font-family:var(--mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar button{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:5px 10px;border-radius:4px;cursor:pointer;
+}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- masthead ---------- */
+.masthead{padding-block:40px 28px;border-bottom:2px solid var(--ink)}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 12px;
+}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(30px,6.4vw,44px);
+  line-height:1.1;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em;
+}
+.standfirst{font-size:17.5px;color:var(--ink-2);margin:0;max-width:62ch}
+.source-line{
+  font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:18px;
+  display:flex;gap:6px 18px;flex-wrap:wrap;
+}
+
+h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(21px,3.8vw,26px);
+  line-height:1.25;margin:0 0 10px;text-wrap:balance;
+}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:26px 0 8px;letter-spacing:.01em}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.section{padding-block:34px 4px}
+
+.kicker{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 8px;
+}
+
+/* ---------- entries ---------- */
+.entry{padding-block:34px 10px;border-top:1px solid var(--rule)}
+.entry-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.entry-num{
+  font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.entry h2{margin:0;flex:1 1 auto;min-width:0}
+.mark{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;white-space:nowrap;
+}
+.mark.exam{background:var(--accent-soft);color:var(--accent)}
+.mark.bg{background:var(--surface-2);color:var(--ink-3)}
+.defn{
+  background:var(--surface);border-left:3px solid var(--accent);
+  padding:14px 16px;border-radius:0 5px 5px 0;margin:14px 0 16px;box-shadow:var(--shadow);
+}
+.defn p{margin:0}
+.defn .lbl{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.reading{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:-6px 0 16px}
+
+.watch{
+  background:var(--down-soft);border:1px solid color-mix(in srgb, var(--down) 28%, transparent);
+  border-radius:5px;padding:13px 16px;margin:18px 0;
+}
+.watch p{margin:0;font-size:15.3px}
+.watch b{color:var(--down)}
+
+.notinbook{
+  background:var(--flag-soft);border:1px dashed color-mix(in srgb, var(--flag) 48%, transparent);
+  border-radius:5px;padding:13px 16px;margin:16px 0;
+}
+.notinbook p{margin:0;font-size:15.3px}
+.notinbook b{color:var(--flag)}
+
+.examples{margin:18px 0;display:flex;flex-direction:column;gap:12px}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.ex-n{
+  font-family:var(--mono);font-size:11px;font-weight:600;color:var(--ink-3);
+  border:1px solid var(--rule-strong);border-radius:3px;padding:1px 6px;margin-top:3px;white-space:nowrap;
+}
+.ex p{margin:0;font-size:15.3px}
+.ex .who{font-weight:600;color:var(--ink)}
+
+.connects{font-size:15.3px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:12px;margin-top:6px}
+.connects b{color:var(--ink)}
+
+/* ---------- check yourself ---------- */
+.check{margin:20px 0 6px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.check > .lbl{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);display:block;margin-bottom:10px;
+}
+.q{margin-bottom:12px}
+.q:last-child{margin-bottom:0}
+.q > p{margin:0 0 7px;font-size:15.3px}
+.q .qn{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:13.5px;margin-right:4px}
+details.reveal{border-top:1px dashed var(--rule)}
+details.reveal > summary{
+  list-style:none;cursor:pointer;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:7px 0 0;
+}
+details.reveal > summary::-webkit-details-marker{display:none}
+details.reveal > summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.reveal[open] > summary::before{content:"▾ "}
+details.reveal > summary:hover{text-decoration:underline}
+details.reveal .ans{font-size:15.3px;color:var(--ink-2);padding:6px 0 4px}
+details.reveal .ans p{margin:0 0 8px}
+details.reveal .ans p:last-child{margin:0}
+
+.got{
+  display:flex;align-items:center;gap:8px;margin-top:16px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+  cursor:pointer;user-select:none;
+}
+.got input{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:18px 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);background:var(--surface-2);font-weight:600;
+}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.tight td,.tight th{padding:8px 12px;font-size:14.5px}
+
+/* ---------- widgets ---------- */
+.widget{
+  background:var(--surface);border:1px solid var(--rule-strong);border-radius:8px;
+  padding:18px;margin:26px 0;box-shadow:var(--shadow);
+}
+.widget-title{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 4px;
+}
+.widget h3{margin-top:0}
+.widget-note{font-size:14.5px;color:var(--ink-2);margin:12px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1218}
+
+.cyclefig{width:100%;height:auto;display:block;overflow:visible}
+.figcap{font-size:14.5px;color:var(--ink-2);margin:10px 0 0;min-height:3em}
+.figcap b{color:var(--ink)}
+
+.svg-dim{opacity:.22;transition:opacity .2s}
+.svg-lit{opacity:1;transition:opacity .2s}
+
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:14px 0}
+.field label{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.field input[type=number]{
+  width:100%;font-family:var(--mono);font-size:16px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:5px;background:var(--paper);color:var(--ink);
+}
+.field input[type=range]{width:100%;accent-color:var(--accent)}
+.field input:focus-visible,.chip:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}
+.ro{background:var(--surface-2);padding:12px 14px}
+.ro .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:3px}
+.ro .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ro .v.hl{color:var(--accent)}
+
+/* ---------- quiz ---------- */
+.mcq{border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}
+.mcq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.mcq .stem{font-size:15.6px;margin:0 0 12px}
+.mcq .stem .qn{font-family:var(--mono);font-weight:600;color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  font-family:var(--sans);font-size:15.2px;line-height:1.5;color:var(--ink);
+  background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 13px;cursor:pointer;transition:border-color .15s,background .15s;
+}
+.opt:hover{border-color:var(--accent)}
+.opt .ltr{font-family:var(--mono);font-weight:600;color:var(--ink-3);flex:0 0 auto}
+.opt .why{display:block;font-size:14.3px;color:var(--ink-2);margin-top:6px}
+.opt[data-state="right"]{border-color:var(--up);background:var(--up-soft)}
+.opt[data-state="right"] .ltr{color:var(--up)}
+.opt[data-state="wrong"]{border-color:var(--down);background:var(--down-soft)}
+.opt[data-state="wrong"] .ltr{color:var(--down)}
+.opt[disabled]{cursor:default}
+.score{
+  font-family:var(--mono);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--rule-strong);border-radius:6px;padding:11px 14px;margin-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;
+}
+.score b{color:var(--ink);font-size:15px}
+
+.frq{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:15px 17px;margin:16px 0}
+.frq .stem{margin:0 0 6px;font-size:15.6px}
+.frq .pts{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rubric{margin:8px 0 0;padding:0;list-style:none}
+.rubric li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:7px 0;border-top:1px dotted var(--rule);font-size:15.2px}
+.rubric li .pt{font-family:var(--mono);font-size:11.5px;color:var(--up);white-space:nowrap;padding-top:3px}
+
+.closing{background:var(--accent-soft);border-radius:8px;padding:20px 22px;margin-top:28px}
+.closing h2{margin-top:0}
+.closing ol{margin:0;padding-left:20px}
+.closing li{margin-bottom:10px;font-size:15.5px}
+.closing li:last-child{margin-bottom:0}
+
+.toc{columns:2 220px;column-gap:26px;margin:16px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc .n{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.toc .m{font-size:11px;color:var(--ink-3);margin-left:5px}
+
+.footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media print{
+  .bar,.got,.chips{display:none}
+  body{background:#fff}
+  details.reveal > *{display:block!important}
+  .entry{break-inside:avoid-page}
+}
+@media (max-width:520px){
+  .toc{columns:1}
+  .ro .v{font-size:19px}
+}
+
+/* ---------- Module 3 supplement ---------- */
+.mark.flag{background:var(--flag-soft);color:var(--flag)}
+.ppc-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.ppc-wrap{grid-template-columns:1fr 210px}}
+.ppc-svg{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px;cursor:crosshair;touch-action:none}
+.ppc-side{display:flex;flex-direction:column;gap:10px}
+.status{font-family:var(--mono);font-size:12.5px;padding:9px 11px;border-radius:5px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);line-height:1.45}
+.status[data-s="on"]{border-color:color-mix(in srgb,var(--up) 45%,transparent);background:var(--up-soft);color:var(--up)}
+.status[data-s="in"]{border-color:var(--rule-strong);color:var(--ink-2)}
+.status[data-s="out"]{border-color:color-mix(in srgb,var(--down) 45%,transparent);background:var(--down-soft);color:var(--down)}
+.ppc-legend{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.6}
+.ppc-legend b{color:var(--ink-2);font-weight:600}
+.chips.tight{gap:6px}
+.tbl{overflow-x:auto;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0}
+.sumtable th,.sumtable td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+.sumtable th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.sumtable td.mk{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--accent)}
+.sumtable td.mk.bgm{color:var(--ink-3)}
+.sumtable td.mk.flagm{color:var(--flag)}
+.final{background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.final ol{margin:0;padding-left:20px}
+.final li{margin:0 0 9px}
+.final li:last-child{margin-bottom:0}
+
+/* ---------- PPC explorer svg ---------- */
+.ppc-svg .ax{stroke:var(--ink);stroke-width:1.6}
+.ppc-svg .tick{stroke:var(--ink-3);stroke-width:1.1}
+.ppc-svg .tl{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ppc-svg .al{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.ppc-svg .curve{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.ppc-svg .ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.8;stroke-dasharray:6 5}
+.ppc-svg .cl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.ppc-svg .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.ppc-svg .pt{stroke:var(--surface);stroke-width:2}
+.ppc-svg .pt-on{fill:var(--up)}
+.ppc-svg .pt-in{fill:var(--ink-3)}
+.ppc-svg .pt-out{fill:var(--down)}
+
+
+/* ---------- Module 4 supplement ---------- */
+.two-panel{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (min-width:640px){.ca-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ca-grid .field{display:flex;flex-direction:column;gap:5px}
+.ca-grid .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.ca-grid .field b{color:var(--ink-2);font-weight:600;text-transform:none;letter-spacing:0}
+.ca-grid input{font-family:var(--mono);font-size:15px;padding:7px 9px;width:100%;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.ca-grid input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.catab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px}
+.catab th,.catab td{border-bottom:1px solid var(--rule);padding:7px 9px;text-align:left}
+.catab th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600}
+.catab td.v{font-family:var(--mono);color:var(--ink)}
+.catab td.win{font-family:var(--mono);color:var(--up);font-weight:600}
+.dealrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 12px}
+.dealrow .field{display:flex;flex-direction:column;gap:5px;min-width:190px;flex:1}
+.dealrow .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.dealrow input{font-family:var(--mono);font-size:16px;padding:8px 10px;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.line-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.line-svg g[hidden]{display:none}
+.line-svg .band{fill:var(--up-soft);stroke:none}
+.line-svg .axl{stroke:var(--ink);stroke-width:1.6}
+.line-svg .tk{stroke:var(--ink-3);stroke-width:1.1}
+.line-svg .tlb{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.line-svg .edge{stroke:var(--up);stroke-width:2}
+.line-svg .edgel{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--up)}
+.line-svg .prop{stroke:var(--accent);stroke-width:2.4}
+.line-svg .propbad{stroke:var(--down);stroke-width:2.4}
+.line-svg .propl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.line-svg .propl.bad{fill:var(--down)}
+.two-panel .ax{stroke:var(--ink);stroke-width:1.6}
+.two-panel .tick{stroke:var(--ink-3);stroke-width:1.1}
+.two-panel .tl{font-family:var(--mono);font-size:10.5px;fill:var(--ink-3)}
+.two-panel .al{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink-2)}
+.two-panel .ph{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.two-panel .curve{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}
+.two-panel .slope{font-family:var(--mono);font-size:11px;fill:var(--accent)}
+.two-panel .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.two-panel .pt{stroke:var(--surface);stroke-width:2}
+.two-panel .pt-on{fill:var(--ink-2)}
+.two-panel .pt-out{fill:var(--up)}
+.two-panel .ptl{font-family:var(--mono);font-size:11px;fill:var(--ink-2)}
+.two-panel .ptl.good{fill:var(--up);font-weight:600}
+
+</style>
+<style>
+/* Module 5 additions: the movement-or-shift sorter */
+.sortrow{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;margin:0 0 10px;
+  background:var(--surface)}
+.sortrow .stem{margin:0 0 10px}
+.sortrow .opts{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.sortrow .opt{flex:1 1 220px;justify-content:center;text-align:center}
+.sortrow .why{display:block;margin:10px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.sortrow[data-done] .opt{cursor:default}
+#sorter-reset{font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer}
+#sorter-reset:hover{border-color:var(--accent);color:var(--accent)}
+</style>
+<style>
+/* Module 21 figures */
+.figbox{margin:14px 0 6px;padding:12px 12px 8px;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+.figbox .figt{display:block;font:700 13px var(--sans);color:var(--ink);margin:0 0 6px}
+.figbox .figcap{margin:6px 0 0}
+.m21{width:100%;height:auto;display:block}
+.m21 g[hidden]{display:none}
+.m21 .ax{stroke:var(--ink);stroke-width:1.5;fill:none}
+.m21 .gl{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.m21 .ln{stroke:var(--accent);stroke-width:3;fill:none}
+.m21 .ln2{stroke:var(--down);stroke-width:3;stroke-dasharray:8 5;fill:none}
+.m21 .ln3{stroke:var(--ink-2);stroke-width:3;fill:none}
+.m21 .ln4{stroke:var(--up);stroke-width:3;fill:none}
+.m21 .bar1{fill:var(--accent);stroke:none}
+.m21 .bar2{fill:var(--down);stroke:none}
+.m21 .bar3{fill:var(--up);stroke:none}
+.m21 .bar4{fill:var(--rule-strong);stroke:none}
+.m21 .box{fill:var(--surface-2);stroke:var(--rule-strong);stroke-width:1.5}
+.m21 .boxa{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5}
+.m21 .boxd{fill:var(--down-soft);stroke:var(--down);stroke-width:1.5}
+.m21 .boxu{fill:var(--up-soft);stroke:var(--up);stroke-width:1.5}
+.m21 .arr{stroke:var(--flag);stroke-width:2;fill:none}
+.m21 .ahd{fill:var(--flag);stroke:none}
+.m21 .pt{fill:var(--flag);stroke:var(--paper);stroke-width:2}
+.m21 .tk{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.m21 .rl{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink)}
+.m21 .cl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink)}
+.m21 .vl{font-family:var(--mono);font-size:11px;font-weight:600;fill:var(--ink)}
+.m21 .sm{font-family:var(--sans);font-size:11.5px;fill:var(--ink-2)}
+
+.sortrow .opts .opt{flex:1 1 150px}
+.chipsrow{margin:4px 0}
+</style>
+<style id="entry-toggle-css">
+/* collapsible term entries: build/collapsible.py */
+:where(button.entry-toggle){padding:0;margin:0}
+button.entry-toggle{font:inherit;color:inherit;background:none;border:0;width:100%;text-align:left;cursor:pointer}
+button.entry-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+button.entry-toggle::after{content:"\25BE";margin-left:auto;align-self:center;font-family:var(--mono);font-size:15px;color:var(--ink-3);padding-left:8px}
+.entry.closed button.entry-toggle::after{content:"\25B8"}
+.entry-sum{margin:2px 0 0;color:var(--ink-2);font-size:.97em}
+.entry-sum .entry-sum-l{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-right:8px}
+.entry-body[hidden],.entry-sum[hidden]{display:none!important}
+.entry.closed{padding-bottom:14px}
+.entry-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 18px}
+.entry-tools button{font:600 13px var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--rule-strong);border-radius:999px;padding:6px 14px;cursor:pointer}
+.entry-tools button:hover{border-color:var(--accent);color:var(--accent)}
+.entry-tools .entry-count{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-left:4px}
+@media print{.entry-body[hidden]{display:block!important}.entry-sum,.entry-tools{display:none!important}button.entry-toggle::after{content:none}}
+</style>
+
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="bar-title">Macro &middot; Module 22</span>
+    <span class="progress">
+      <span class="progress-track"><span class="progress-fill" id="pfill"></span></span>
+      <span class="progress-num" id="pnum">0 / 20</span>
+    </span>
+    <button type="button" id="resetBtn">Reset progress</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+<p class="eyebrow">AP Macroeconomics &middot; Unit 4 &middot; Student guide</p>
+  <h1>Saving, Investment, and the Financial System</h1>
+  <p class="standfirst">20 terms, each with its own figure: how savings pay for investment spending in a
+  closed and an open economy, what bonds, stocks and bank deposits are, how to compare them, and why bond prices fall when
+  interest rates rise. You can study this page on its own, without the textbook.</p>
+  <div class="source-line">
+    <span>Textbook pages 222&ndash;229</span><span>&middot;</span><span>20 terms</span><span>&middot;</span>
+    <span>Topics 4.1 and 4.7</span>
+  </div>
+<section class="section" id="howto">
+  <h2>How to use this guide</h2>
+  <ul>
+    <li>Read an entry, then study its figure until you can redraw it.</li>
+    <li>Answer the two <b>Check yourself</b> questions before opening the answers, then tick <b>Got it</b>.</li>
+    <li>Use the savings calculator after entry 8 and the drill after entry 9.</li>
+    <li>For a fast review, use the <b>Summary</b> tab.</li>
+  </ul>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <tbody>
+        <tr><td><span class="mark exam">&#9733; Exam</span></td><td><b>Exam term.</b> Define it, explain it, use it. 17 of these.</td></tr>
+        <tr><td><span class="mark bg">&#9675; Background</span></td><td><b>Background.</b> Worth knowing, not tested. 3 of these.</td></tr>
+        <tr><td><span class="mark flag">&#9873; Not in the textbook</span></td><td><b>Learn it from here.</b> 6 entries carry this flag.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2>The 20 terms</h2>
+</section>
+<div class="entry-tools" id="entryTools"><button type="button" id="expandAll">Expand all</button><button type="button" id="collapseAll">Collapse all</button><span class="entry-count" id="entryCount"></span></div>
+
+<article class="entry" id="e1">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e1-body"><span class="entry-num">01</span><h2>Investment spending and physical capital</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Investment spending is spending on new physical capital: machines, factories, equipment and new buildings that will be used to make other goods and services.</p>
+  <div class="entry-body" id="e1-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Investment spending</b> is spending on new <b>physical capital</b>: machines, factories, equipment and new buildings that will be used to make other goods and services.</p></div>
+
+  <p>Physical capital is made by people and used in production. It is different from <b>human capital</b>, which is the skill and knowledge of workers. More of either helps an economy to grow.</p>
+
+  <p>In everyday speech people say they &lsquo;invest&rsquo; when they buy shares. An economist does not call that investment spending. The buyer is <b>saving</b>: a paper claim has changed hands, and no new machine exists.</p>
+
+  <figure class="figbox"><span class="figt">What counts as I</span><svg class="m21" viewBox="0 0 720 200" role="img" aria-label="Buying a new machine is investment spending; buying shares is not"><defs><marker id="m22e1-0-buyinganewmachineisinves" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxu" x="16.0" y="26.0" width="214.0" height="62.0" rx="8"></rect><text class="cl" x="123.0" y="53.0" text-anchor="middle">Investment spending</text><text class="sm" x="123.0" y="69.0" text-anchor="middle">a firm buys new capital</text><rect class="boxa" x="16.0" y="122.0" width="214.0" height="62.0" rx="8"></rect><text class="cl" x="123.0" y="149.0" text-anchor="middle">Buying a financial asset</text><text class="sm" x="123.0" y="165.0" text-anchor="middle">a household buys shares</text><path class="arr" d="M230.0 57.0 L296.0 57.0" marker-end="url(#m22e1-0-buyinganewmachineisinves)"></path><path class="arr" d="M230.0 153.0 L296.0 153.0" marker-end="url(#m22e1-0-buyinganewmachineisinves)"></path><rect class="box" x="302.0" y="26.0" width="190.0" height="62.0" rx="8"></rect><text class="cl" x="397.0" y="53.0" text-anchor="middle">New machine</text><text class="sm" x="397.0" y="69.0" text-anchor="middle">new factory, new house</text><rect class="box" x="302.0" y="122.0" width="190.0" height="62.0" rx="8"></rect><text class="cl" x="397.0" y="149.0" text-anchor="middle">A paper claim</text><text class="sm" x="397.0" y="165.0" text-anchor="middle">ownership changes hands</text><path class="arr" d="M492.0 57.0 L548.0 57.0" marker-end="url(#m22e1-0-buyinganewmachineisinves)"></path><path class="arr" d="M492.0 153.0 L548.0 153.0" marker-end="url(#m22e1-0-buyinganewmachineisinves)"></path><rect class="boxu" x="554.0" y="26.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="629.0" y="53.0" text-anchor="middle">Counted in I</text><text class="sm" x="629.0" y="69.0" text-anchor="middle">physical capital rises</text><rect class="boxd" x="554.0" y="122.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="629.0" y="149.0" text-anchor="middle">Not in I</text><text class="sm" x="629.0" y="165.0" text-anchor="middle">it is saving</text></svg><p class="figcap">Ask one question: is there a new machine or building?</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> In GDP = C + I + G + (X &minus; IM), the letter <b>I</b> never includes buying stocks, bonds or an old house.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 222.</span> A corporation reinvests part of its profit to build a new factory. That is investment spending.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">One year in one town.</span> A bakery buys a new oven for $20,000 and Ana buys $5,000 of shares. Investment spending is <b>$20,000</b>, not $25,000.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Two houses.</span> Building a new house is investment spending. Buying a house that already exists is not.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Somebody has to pay for it: see <a href="#e2">the interest rate</a> (entry 2) and <a href="#e3">the savings&ndash;investment identity</a> (entry 3). The papers that people buy instead are <a href="#e9">financial assets</a> (entry 9).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">1.1</span> Maria buys $3,000 of newly issued shares in a car company. Is this investment spending?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> She is saving. It becomes investment spending when the company buys new capital with the money.</p></div></details></div>
+    <div class="q"><p><span class="qn">1.2</span> Is a university degree physical capital?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. The skill it gives is <b>human</b> capital.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got1"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e2">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e2-body"><span class="entry-num">02</span><h2>The interest rate</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The interest rate is the price that lenders charge borrowers for the use of their savings for one year, as a percentage of the amount borrowed.</p>
+  <div class="entry-body" id="e2-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>interest rate</b> is the price that lenders charge borrowers for the use of their savings for one year, as a <b>percentage</b> of the amount borrowed.</p></div>
+
+  <p>Firms often build with other people&rsquo;s money. They either borrow it and pay interest, or sell stock. A firm compares the interest rate with what it expects to earn from the new capital.</p>
+
+  <p>The same rate is a <b>cost</b> to the borrower and a <b>reward</b> to the lender.</p>
+
+  <figure class="figbox"><span class="figt">One loan, one year</span><svg class="m21" viewBox="0 0 720 180" role="img" aria-label="A loan of 20,000 dollars at 6 percent costs 1,200 dollars of interest for one year"><defs><marker id="m22e2-0-aloanof20000dollarsat6pe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="20.0" y="60.0" width="170.0" height="64.0" rx="8"></rect><text class="cl" x="105.0" y="88.0" text-anchor="middle">Lender (saver)</text><text class="sm" x="105.0" y="104.0" text-anchor="middle">gives up $20,000</text><rect class="boxu" x="530.0" y="60.0" width="170.0" height="64.0" rx="8"></rect><text class="cl" x="615.0" y="88.0" text-anchor="middle">Borrower (firm)</text><text class="sm" x="615.0" y="104.0" text-anchor="middle">buys equipment</text><path class="arr" d="M190.0 76.0 L524.0 76.0" marker-end="url(#m22e2-0-aloanof20000dollarsat6pe)"></path><path class="arr" d="M530.0 110.0 L196.0 110.0" marker-end="url(#m22e2-0-aloanof20000dollarsat6pe)"></path><text class="vl" x="360.0" y="66.0" text-anchor="middle">Today: $20,000</text><text class="vl" x="360.0" y="132.0" text-anchor="middle">In one year: $21,200</text><text class="sm" x="360.0" y="164.0" text-anchor="middle">$20,000 + interest of $1,200</text><text class="cl" x="20.0" y="26.0" text-anchor="start">Interest rate = interest &#247; amount borrowed = $1,200 &#247; $20,000 = 6%</text></svg><p class="figcap">The price of using $20,000 for a year at 6% is $1,200.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Interest is an amount in dollars. The interest <b>rate</b> is a percentage.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 222.</span> The interest rate is the price, calculated as a percentage of the amount borrowed.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">$20,000 at 6%.</span> Interest for one year is $20,000 &times; 0.06 = <b>$1,200</b>, so the borrower repays $21,200.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Renting money.</span> Rent is the price of using somebody&rsquo;s flat. Interest is the price of using somebody&rsquo;s savings.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the cost of paying for <a href="#e1">investment spending</a> (entry 1) with borrowed money. It decides <a href="#e15">the price of old bonds</a> (entry 15) and <a href="#e20">the opportunity cost of holding money</a> (entry 20).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">2.1</span> You lend $500 for a year at 4%. How much interest do you receive?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>500 &times; 0.04 = <b>$20</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">2.2</span> A borrower repays $1,080 after one year on a loan of $1,000. What was the rate?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>80 &divide; 1,000 = <b>8%</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got2"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e3">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e3-body"><span class="entry-num">03</span><h2>The savings&ndash;investment spending identity</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The savings&ndash;investment spending identity says that, for the economy as a whole, savings and investment spending are always equal.</p>
+  <div class="entry-body" id="e3-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>savings&ndash;investment spending identity</b> says that, for the economy as a whole, savings and investment spending are <b>always equal</b>.</p></div>
+
+  <p>Start with an economy that has no government and no foreign trade. Every dollar spent is a dollar of income for somebody, so total income = total spending. Income is either consumed or saved. Spending is either consumer spending or investment spending. Take consumer spending away from both sides and you have <b>savings = investment spending</b>.</p>
+
+  <p>It is an <b>identity</b>: a fact of accounting, true in every year. It is not a theory about how people behave. If firms sell less than they expected, the unsold goods are added to <b>inventories</b>, and those count as investment spending too.</p>
+
+  <figure class="figbox"><span class="figt">The same bar cut in two ways</span><svg class="m21" viewBox="0 0 720 186" role="img" aria-label="Income and spending are equal and both contain consumer spending, so savings equal investment"><defs><marker id="m22e3-0-incomeandspendingareequa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">One economy, no government, no trade ($ billions)</text><text class="cl" x="20.0" y="66.0" text-anchor="start">Total income</text><rect class="box" x="170.0" y="40.0" width="350.0" height="42.0" rx="0"></rect><rect class="bar1" x="520.0" y="40.0" width="150.0" height="42.0" rx="0"></rect><text class="rl" x="345.0" y="66.0" text-anchor="middle">Consumer spending 700</text><text class="vl" x="678.0" y="66.0" text-anchor="start">300</text><text class="cl" x="20.0" y="130.0" text-anchor="start">Total spending</text><rect class="box" x="170.0" y="104.0" width="350.0" height="42.0" rx="0"></rect><rect class="bar3" x="520.0" y="104.0" width="150.0" height="42.0" rx="0"></rect><text class="rl" x="345.0" y="130.0" text-anchor="middle">Consumer spending 700</text><text class="vl" x="678.0" y="130.0" text-anchor="start">300</text><path class="gl" d="M520.0 34.0 L520.0 156.0"></path><text class="cl" x="595.0" y="172.0" text-anchor="middle">savings = investment spending</text></svg><p class="figcap">Consumer spending is in both bars, so the parts that remain must be equal.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> It is true for the <b>whole economy</b>, not for one person. You can save without buying any machine.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 222&ndash;223.</span> Total income = consumer spending + savings; total spending = consumer spending + investment spending. So savings = investment spending.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> Income is $1,000 billion and consumers spend $700 billion. Savings are $300 billion, so investment spending is <b>$300 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Seed corn.</span> A village eats part of its harvest. What it does not eat (saves) is what it can plant (invest).</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It explains who pays for <a href="#e1">investment spending</a> (entry 1). Add a government and you need <a href="#e6">national savings</a> (entry 6); add foreigners and you get <a href="#e8">the open economy</a> (entry 8).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">3.1</span> No government and no trade. Income is $400 billion and consumption is $310 billion. Investment spending?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>400 &minus; 310 = <b>$90 billion</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">3.2</span> Is the identity a theory that data could prove wrong?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> It is true by definition.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got3"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e4">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e4-body"><span class="entry-num">04</span><h2>Private savings</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Private savings = disposable income &minus; consumption = GDP &minus; T &minus; C, where T is net taxes (taxes minus transfers).</p>
+  <div class="entry-body" id="e4-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Private savings</b> = disposable income &minus; consumption = GDP &minus; T &minus; C, where <b>T</b> is net taxes (taxes minus transfers).</p></div>
+
+  <p>Households and firms receive the economy&rsquo;s income. They pay net taxes; what remains is <b>disposable income</b>. What they do not consume, they save.</p>
+
+  <p>The word <i>private</i> means that the government is not included.</p>
+
+  <figure class="figbox"><span class="figt">What is left of income</span><svg class="m21" viewBox="0 0 720 150" role="img" aria-label="Private savings are what is left of income after net taxes and consumption"><defs><marker id="m22e4-0-privatesavingsarewhatisl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">GDP (income) = $1,000 billion</text><rect class="bar4" x="20.0" y="38.0" width="136.0" height="40.0" rx="0"></rect><text class="sm" x="88.0" y="96.0" text-anchor="middle">Net taxes 200</text><rect class="box" x="156.0" y="38.0" width="442.0" height="40.0" rx="0"></rect><text class="sm" x="377.0" y="96.0" text-anchor="middle">Consumption 650</text><rect class="bar1" x="598.0" y="38.0" width="102.0" height="40.0" rx="0"></rect><text class="sm" x="649.0" y="96.0" text-anchor="middle">Private savings 150</text><path class="ax" d="M156.0 118.0 L700.0 118.0"></path><text class="cl" x="428.0" y="136.0" text-anchor="middle">Disposable income 800</text></svg><p class="figcap">Disposable income is everything to the right of net taxes.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Take away <b>both</b> taxes and consumption. GDP &minus; C alone is not private savings when there is a government.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 223.</span> Private savings are disposable income (income after taxes) minus consumption.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> 1,000 &minus; 200 &minus; 650 = <b>$150 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Your own pay.</span> You earn $900, pay $150 of tax and spend $600. You save <b>$150</b>.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the first part of <a href="#e6">national savings</a> (entry 6). The other part belongs to the government: <a href="#e5">public savings</a> (entry 5).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">4.1</span> GDP $800bn, net taxes $120bn, consumption $560bn. Private savings?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>800 &minus; 120 &minus; 560 = <b>$120 billion</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">4.2</span> Taxes rise by $10bn and consumption falls by $8bn, GDP unchanged. What happens to private savings?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>&minus;10 + 8: they <b>fall by $2 billion</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got4"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e5">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e5-body"><span class="entry-num">05</span><h2>The budget balance: public savings</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Public savings (the budget balance) = T &minus; G: net taxes minus government purchases.</p>
+  <div class="entry-body" id="e5-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> The textbook calls it the <b>budget balance</b>. Your exam also calls it <b>public savings</b>, a name that is nowhere in the book.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p><b>Public savings</b> (the budget balance) = T &minus; G: net taxes minus government purchases. A positive number is a <b>budget surplus</b>; a negative number is a <b>budget deficit</b>.</p></div>
+
+  <p>The government can save too. When it collects more than it spends, the surplus is saving. When it spends more than it collects, it must borrow the difference. The textbook calls this <b>dissaving</b>.</p>
+
+  <p>The textbook writes &lsquo;tax revenue minus government spending&rsquo;. That gives the same answer, because transfers can be counted as spending or taken away from taxes. Count them <b>once</b>.</p>
+
+  <figure class="figbox"><span class="figt">Three budgets</span><svg class="m21" viewBox="0 0 720 246" role="img" aria-label="Public savings are negative in a budget deficit, zero when balanced and positive in a surplus"><defs><marker id="m22e5-0-publicsavingsarenegative" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M30.0 200.0 L700.0 200.0"></path><rect class="bar1" x="60.0" y="100.0" width="54.0" height="100.0" rx="3"></rect><text class="vl" x="87.0" y="94.0" text-anchor="middle">T 200</text><rect class="bar4" x="120.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="147.0" y="69.0" text-anchor="middle">G 250</text><text class="cl" x="117.0" y="218.0" text-anchor="middle">Deficit</text><text class="sm" x="117.0" y="235.0" text-anchor="middle">public savings = &#8722;50</text><rect class="bar1" x="280.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="307.0" y="69.0" text-anchor="middle">T 250</text><rect class="bar4" x="340.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="367.0" y="69.0" text-anchor="middle">G 250</text><text class="cl" x="337.0" y="218.0" text-anchor="middle">Balanced</text><text class="sm" x="337.0" y="235.0" text-anchor="middle">public savings = 0</text><rect class="bar1" x="500.0" y="60.0" width="54.0" height="140.0" rx="3"></rect><text class="vl" x="527.0" y="54.0" text-anchor="middle">T 280</text><rect class="bar4" x="560.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="587.0" y="69.0" text-anchor="middle">G 250</text><text class="cl" x="557.0" y="218.0" text-anchor="middle">Surplus</text><text class="sm" x="557.0" y="235.0" text-anchor="middle">public savings = +30</text><text class="sm" x="30.0" y="22.0" text-anchor="start">T = net taxes, G = government purchases ($ billions)</text></svg><p class="figcap">Compare the two bars in each pair.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> A deficit is <b>negative</b> savings. Keep the minus sign when you add.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 224.</span> In 2008 the United States had a budget deficit of $683 billion: public savings were <b>&minus;$683 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The example economy.</span> T = 200 and G = 250, so public savings = <b>&minus;$50 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A student&rsquo;s month.</span> Income $400, spending $450. The saving is &minus;$50, and somebody has to lend it.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Add it to <a href="#e4">private savings</a> (entry 4) and you have <a href="#e6">national savings</a> (entry 6).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">5.1</span> Net taxes are $310bn and government purchases $280bn. Public savings?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>+$30 billion</b>, a surplus.</p></div></details></div>
+    <div class="q"><p><span class="qn">5.2</span> The government is &lsquo;dissaving&rsquo;. Is T larger or smaller than G?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Smaller</b>: a deficit.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got5"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e6">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e6-body"><span class="entry-num">06</span><h2>National savings in a closed economy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>National savings = private savings + public savings.</p>
+  <div class="entry-body" id="e6-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>National savings</b> = private savings + public savings. In a <b>closed economy</b> (no trade or capital flows with other countries), <b>investment = national savings</b>.</p></div>
+
+  <p>Write it out: (GDP &minus; T &minus; C) + (T &minus; G) = <b>GDP &minus; C &minus; G</b>. The taxes cancel. In a closed economy GDP = C + I + G, so GDP &minus; C &minus; G is exactly I.</p>
+
+  <p>A government deficit therefore uses up part of private savings. With private savings unchanged, a bigger deficit leaves less for investment spending.</p>
+
+  <figure class="figbox"><span class="figt">From private savings to investment</span><svg class="m21" viewBox="0 0 720 264" role="img" aria-label="Private savings of 150 less a budget deficit of 50 leave national savings of 100, equal to investment"><defs><marker id="m22e6-0-privatesavingsof150lessa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">Closed economy: national savings = investment ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="92.7" width="193.3" height="143.3" rx="2"></rect><text class="vl" x="136.7" y="85.7" text-anchor="middle">150</text><text class="tk" x="136.7" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M233.3 92.7 L273.3 92.7"></path><rect class="bar2" x="273.3" y="92.7" width="193.3" height="47.8" rx="2"></rect><text class="vl" x="370.0" y="85.7" text-anchor="middle">&#8722;50</text><text class="tk" x="370.0" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M466.7 140.4 L506.7 140.4"></path><rect class="bar4" x="506.7" y="140.4" width="193.3" height="95.6" rx="2"></rect><text class="vl" x="603.3" y="133.4" text-anchor="middle">100</text><text class="tk" x="603.3" y="253.0" text-anchor="middle">Investment</text></svg><p class="figcap">The deficit takes 50 of the 150.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> National savings are not the same as private savings, unless the budget is balanced.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 223.</span> National savings are the sum of private savings and the budget balance.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> 150 + (&minus;50) = 100. Check: 1,000 &minus; 650 &minus; 250 = <b>$100 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A family.</span> One parent saves $150 a month and the other overspends by $50. The family saves $100.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It adds <a href="#e4">private</a> (entry 4) and <a href="#e5">public savings</a> (entry 5), and it is the identity of <a href="#e3">the simple economy</a> (entry 3) with a government. Open the borders and you get <a href="#e8">investment in an open economy</a> (entry 8).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">6.1</span> Private savings $220bn, budget deficit $70bn, closed economy. Investment spending?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>220 &minus; 70 = <b>$150 billion</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">6.2</span> Closed economy: GDP $500bn, C $340bn, G $90bn. National savings?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>500 &minus; 340 &minus; 90 = <b>$70 billion</b>. You do not need T.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got6"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e7">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e7-body"><span class="entry-num">07</span><h2>Net capital inflow</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Net capital inflow = funds flowing into a country &minus; funds flowing out.</p>
+  <div class="entry-body" id="e7-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> The textbook module says <i>capital inflow</i>. Your exam says <b>net capital inflow (NCI)</b>. The module also does not say how it is linked to imports and exports.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p><b>Net capital inflow</b> = funds flowing into a country &minus; funds flowing out. It equals <b>imports &minus; exports</b>.</p></div>
+
+  <p>Savings can cross borders. Foreigners may buy our bonds, shares and bank deposits (an inflow), and we may buy theirs (an outflow).</p>
+
+  <p>If we import more than we export, we have not paid for all of it with our own goods. Foreigners accept our financial assets for the rest. That is why a trade <b>deficit</b> goes with a <b>positive</b> NCI, and a trade surplus with a negative one.</p>
+
+  <figure class="figbox"><span class="figt">Why imports minus exports</span><svg class="m21" viewBox="0 0 720 204" role="img" aria-label="Imports of 140 and exports of 100 mean a net capital inflow of 40"><defs><marker id="m22e7-0-importsof140andexportsof" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxd" x="20.0" y="46.0" width="200.0" height="62.0" rx="8"></rect><text class="cl" x="120.0" y="73.0" text-anchor="middle">Our imports: $140 bn</text><text class="sm" x="120.0" y="89.0" text-anchor="middle">we pay foreigners</text><rect class="boxu" x="20.0" y="128.0" width="200.0" height="62.0" rx="8"></rect><text class="cl" x="120.0" y="155.0" text-anchor="middle">Our exports: $100 bn</text><text class="sm" x="120.0" y="171.0" text-anchor="middle">foreigners pay us</text><path class="arr" d="M220.0 77.0 L288.0 104.0" marker-end="url(#m22e7-0-importsof140andexportsof)"></path><path class="arr" d="M220.0 159.0 L288.0 132.0" marker-end="url(#m22e7-0-importsof140andexportsof)"></path><rect class="box" x="294.0" y="84.0" width="180.0" height="68.0" rx="8"></rect><text class="cl" x="384.0" y="114.0" text-anchor="middle">Shortfall: $40 bn</text><text class="sm" x="384.0" y="130.0" text-anchor="middle">imports &#8722; exports</text><path class="arr" d="M474.0 118.0 L530.0 118.0" marker-end="url(#m22e7-0-importsof140andexportsof)"></path><rect class="boxa" x="536.0" y="76.0" width="168.0" height="84.0" rx="8"></rect><text class="cl" x="620.0" y="106.0" text-anchor="middle">Net capital inflow</text><text class="sm" x="620.0" y="122.0" text-anchor="middle">$40 bn</text><text class="sm" x="620.0" y="138.0" text-anchor="middle">foreign savings lent to us</text><text class="cl" x="20.0" y="24.0" text-anchor="start">A country that buys more than it sells must borrow the difference</text></svg><p class="figcap">The shortfall is paid for with foreign savings.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> NCI is imports minus exports, the <b>opposite sign</b> to net exports. And &lsquo;capital&rsquo; here means funds, not machines.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 223&ndash;224.</span> In 2008 the United States had a capital inflow of $707 billion.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> Imports 140 and exports 100: NCI = <b>+$40 billion</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Germany&rsquo;s position.</span> A country that exports far more than it imports lends to the rest of the world: its NCI is negative.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the foreign part of <a href="#e8">investment in an open economy</a> (entry 8).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">7.1</span> Exports $210bn, imports $180bn. NCI?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>180 &minus; 210 = <b>&minus;$30 billion</b>, a net outflow.</p></div></details></div>
+    <div class="q"><p><span class="qn">7.2</span> NCI is positive. Does the country have a trade deficit or surplus?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A trade <b>deficit</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got7"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e8">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e8-body"><span class="entry-num">08</span><h2>Investment in an open economy</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>In an open economy, investment = national savings + net capital inflow.</p>
+  <div class="entry-body" id="e8-body">
+  <div class="defn"><span class="lbl">Definition</span><p>In an <b>open economy</b>, <b>investment = national savings + net capital inflow</b>.</p></div>
+
+  <p>Two sources pay for new capital: the country&rsquo;s own savings and foreign savings. If NCI is negative, part of national savings pays for investment in <b>other</b> countries, so investment at home is smaller than national savings.</p>
+
+  <p>A dollar from abroad buys the same machine as a dollar from home, but the interest on it must be paid to a <b>foreigner</b>. That makes foreign funds more expensive for the nation.</p>
+
+  <figure class="figbox"><span class="figt">Two sources of funds</span><svg class="m21" viewBox="0 0 720 264" role="img" aria-label="National savings of 100 plus a net capital inflow of 40 pay for investment of 140"><defs><marker id="m22e8-0-nationalsavingsof100plus" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">Open economy: investment = national savings + NCI ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="92.7" width="135.0" height="143.3" rx="2"></rect><text class="vl" x="107.5" y="85.7" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 92.7 L215.0 92.7"></path><rect class="bar2" x="215.0" y="92.7" width="135.0" height="47.8" rx="2"></rect><text class="vl" x="282.5" y="85.7" text-anchor="middle">&#8722;50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 140.4 L390.0 140.4"></path><rect class="bar3" x="390.0" y="102.2" width="135.0" height="38.2" rx="2"></rect><text class="vl" x="457.5" y="95.2" text-anchor="middle">+40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 102.2 L565.0 102.2"></path><rect class="bar4" x="565.0" y="102.2" width="135.0" height="133.8" rx="2"></rect><text class="vl" x="632.5" y="95.2" text-anchor="middle">140</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></svg><p class="figcap">Foreign savings raise investment from 100 to 140.</p></figure>
+
+  <figure class="figbox"><span class="figt">The real numbers</span><svg class="m21" viewBox="0 0 720 264" role="img" aria-label="United States 2008: the sources add up to 2,530.9 and investment was 2,632, a discrepancy of 101.1"><defs><marker id="m22e8-1-unitedstates2008thesourc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">United States, 2008 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="92.3" width="100.0" height="143.7" rx="2"></rect><text class="vl" x="90.0" y="85.3" text-anchor="middle">2,506.9</text><text class="tk" x="90.0" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M140.0 92.3 L180.0 92.3"></path><rect class="bar2" x="180.0" y="92.3" width="100.0" height="39.2" rx="2"></rect><text class="vl" x="230.0" y="85.3" text-anchor="middle">&#8722;683</text><text class="tk" x="230.0" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M280.0 131.4 L320.0 131.4"></path><rect class="bar3" x="320.0" y="90.9" width="100.0" height="40.5" rx="2"></rect><text class="vl" x="370.0" y="83.9" text-anchor="middle">+707</text><text class="tk" x="370.0" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M420.0 90.9 L460.0 90.9"></path><rect class="bar3" x="460.0" y="85.1" width="100.0" height="5.8" rx="2"></rect><text class="vl" x="510.0" y="78.1" text-anchor="middle">+101.1</text><text class="tk" x="510.0" y="253.0" text-anchor="middle">Discrepancy</text><path class="gl" d="M560.0 85.1 L600.0 85.1"></path><rect class="bar4" x="600.0" y="85.1" width="100.0" height="150.9" rx="2"></rect><text class="vl" x="650.0" y="78.1" text-anchor="middle">2,632</text><text class="tk" x="650.0" y="253.0" text-anchor="middle">Investment</text></svg><p class="figcap">The last step is the error in the data. The identity itself must hold.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> &lsquo;Savings = investment&rsquo; is still true in an open economy, but only if you count foreign savings.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 224.</span> United States, 2008: 2,506.9 &minus; 683 + 707 = 2,530.9, and measured investment was $2,632 billion. The gap of about $101 billion is a <b>statistical discrepancy</b>, a mistake in the data.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> 100 + 40 = <b>$140 billion</b>. Check: C + I + G + (X &minus; IM) = 650 + 140 + 250 &minus; 40 = 1,000.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Railroads.</span> In the 1800s British savings helped to build American railroads.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It joins <a href="#e6">national savings</a> (entry 6) and <a href="#e7">net capital inflow</a> (entry 7), and it is the full form of <a href="#e3">the identity</a> (entry 3).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">8.1</span> National savings $300bn, NCI &minus;$60bn. Investment spending?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>300 &minus; 60 = <b>$240 billion</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">8.2</span> Investment is $90bn and national savings $65bn. What is NCI, and is it an inflow or outflow?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>90 &minus; 65 = <b>+$25 billion</b>, an inflow.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got8"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="diagram">
+  <h2>Where does the money for investment come from?</h2>
+  <p>Private savings stay at $150 billion. Pick a government budget and a capital flow, and watch national savings and
+  investment spending.</p>
+  <div class="widget">
+    <div class="widget-title">Investment = private savings + public savings + net capital inflow</div>
+    <div class="chips chipsrow">
+      <button type="button" class="chip" aria-pressed="false" data-b="d">Budget deficit 50</button>
+      <button type="button" class="chip" aria-pressed="false" data-b="z">Balanced budget</button>
+      <button type="button" class="chip" aria-pressed="false" data-b="s">Budget surplus 50</button>
+    </div>
+    <div class="chips chipsrow">
+      <button type="button" class="chip" aria-pressed="false" data-f="o">Net outflow 40</button>
+      <button type="button" class="chip" aria-pressed="false" data-f="c">Closed economy</button>
+      <button type="button" class="chip" aria-pressed="false" data-f="i">Net inflow 40</button>
+    </div>
+<svg class="m21" id="calcfig" viewBox="0 0 720 264" role="img" aria-label="Where the funds for investment spending come from, for the chosen budget and capital flow"><defs><marker id="m21ah-calcfig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><g id="calc-do" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Budget deficit 50, net outflow 40 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><rect class="bar2" x="215.0" y="136.8" width="135.0" height="33.1" rx="2"></rect><text class="vl" x="282.5" y="129.8" text-anchor="middle">&#8722;50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 169.8 L390.0 169.8"></path><rect class="bar2" x="390.0" y="169.8" width="135.0" height="26.5" rx="2"></rect><text class="vl" x="457.5" y="162.8" text-anchor="middle">&#8722;40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 196.3 L565.0 196.3"></path><rect class="bar4" x="565.0" y="196.3" width="135.0" height="39.7" rx="2"></rect><text class="vl" x="632.5" y="189.3" text-anchor="middle">60</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-dc" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Budget deficit 50, closed economy ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><rect class="bar2" x="215.0" y="136.8" width="135.0" height="33.1" rx="2"></rect><text class="vl" x="282.5" y="129.8" text-anchor="middle">&#8722;50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 169.8 L390.0 169.8"></path><path class="ax" d="M390.0 169.8 L525.0 169.8"></path><text class="vl" x="457.5" y="162.8" text-anchor="middle">0</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 169.8 L565.0 169.8"></path><rect class="bar4" x="565.0" y="169.8" width="135.0" height="66.2" rx="2"></rect><text class="vl" x="632.5" y="162.8" text-anchor="middle">100</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-di" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Budget deficit 50, net inflow 40 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><rect class="bar2" x="215.0" y="136.8" width="135.0" height="33.1" rx="2"></rect><text class="vl" x="282.5" y="129.8" text-anchor="middle">&#8722;50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 169.8 L390.0 169.8"></path><rect class="bar3" x="390.0" y="143.4" width="135.0" height="26.5" rx="2"></rect><text class="vl" x="457.5" y="136.4" text-anchor="middle">+40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 143.4 L565.0 143.4"></path><rect class="bar4" x="565.0" y="143.4" width="135.0" height="92.6" rx="2"></rect><text class="vl" x="632.5" y="136.4" text-anchor="middle">140</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-zo" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Balanced budget, net outflow 40 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><path class="ax" d="M215.0 136.8 L350.0 136.8"></path><text class="vl" x="282.5" y="129.8" text-anchor="middle">0</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 136.8 L390.0 136.8"></path><rect class="bar2" x="390.0" y="136.8" width="135.0" height="26.5" rx="2"></rect><text class="vl" x="457.5" y="129.8" text-anchor="middle">&#8722;40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 163.2 L565.0 163.2"></path><rect class="bar4" x="565.0" y="163.2" width="135.0" height="72.8" rx="2"></rect><text class="vl" x="632.5" y="156.2" text-anchor="middle">110</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-zc" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Balanced budget, closed economy ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><path class="ax" d="M215.0 136.8 L350.0 136.8"></path><text class="vl" x="282.5" y="129.8" text-anchor="middle">0</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 136.8 L390.0 136.8"></path><path class="ax" d="M390.0 136.8 L525.0 136.8"></path><text class="vl" x="457.5" y="129.8" text-anchor="middle">0</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 136.8 L565.0 136.8"></path><rect class="bar4" x="565.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="632.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-zi" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Balanced budget, net inflow 40 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><path class="ax" d="M215.0 136.8 L350.0 136.8"></path><text class="vl" x="282.5" y="129.8" text-anchor="middle">0</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 136.8 L390.0 136.8"></path><rect class="bar3" x="390.0" y="110.3" width="135.0" height="26.5" rx="2"></rect><text class="vl" x="457.5" y="103.3" text-anchor="middle">+40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 110.3 L565.0 110.3"></path><rect class="bar4" x="565.0" y="110.3" width="135.0" height="125.7" rx="2"></rect><text class="vl" x="632.5" y="103.3" text-anchor="middle">190</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-so" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Budget surplus 50, net outflow 40 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><rect class="bar3" x="215.0" y="103.7" width="135.0" height="33.1" rx="2"></rect><text class="vl" x="282.5" y="96.7" text-anchor="middle">+50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 103.7 L390.0 103.7"></path><rect class="bar2" x="390.0" y="103.7" width="135.0" height="26.5" rx="2"></rect><text class="vl" x="457.5" y="96.7" text-anchor="middle">&#8722;40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 130.2 L565.0 130.2"></path><rect class="bar4" x="565.0" y="130.2" width="135.0" height="105.8" rx="2"></rect><text class="vl" x="632.5" y="123.2" text-anchor="middle">160</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-sc" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Budget surplus 50, closed economy ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><rect class="bar3" x="215.0" y="103.7" width="135.0" height="33.1" rx="2"></rect><text class="vl" x="282.5" y="96.7" text-anchor="middle">+50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 103.7 L390.0 103.7"></path><path class="ax" d="M390.0 103.7 L525.0 103.7"></path><text class="vl" x="457.5" y="96.7" text-anchor="middle">0</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 103.7 L565.0 103.7"></path><rect class="bar4" x="565.0" y="103.7" width="135.0" height="132.3" rx="2"></rect><text class="vl" x="632.5" y="96.7" text-anchor="middle">200</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g><g id="calc-si" hidden><text class="cl" x="20.0" y="22.0" text-anchor="start">Budget surplus 50, net inflow 40 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="136.8" width="135.0" height="99.2" rx="2"></rect><text class="vl" x="107.5" y="129.8" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 136.8 L215.0 136.8"></path><rect class="bar3" x="215.0" y="103.7" width="135.0" height="33.1" rx="2"></rect><text class="vl" x="282.5" y="96.7" text-anchor="middle">+50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 103.7 L390.0 103.7"></path><rect class="bar3" x="390.0" y="77.2" width="135.0" height="26.5" rx="2"></rect><text class="vl" x="457.5" y="70.2" text-anchor="middle">+40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 77.2 L565.0 77.2"></path><rect class="bar4" x="565.0" y="77.2" width="135.0" height="158.8" rx="2"></rect><text class="vl" x="632.5" y="70.2" text-anchor="middle">240</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></g></svg>
+    <p class="figcap" id="calccap"></p>
+  </div>
+</section>
+<article class="entry" id="e9">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e9-body"><span class="entry-num">09</span><h2>Financial assets, physical assets and liabilities</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A financial asset is a paper claim that gives its buyer the right to future income from the seller.</p>
+  <div class="entry-body" id="e9-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>financial asset</b> is a paper claim that gives its buyer the right to <b>future income</b> from the seller. A <b>physical asset</b> is a claim on a real object. A <b>liability</b> is a requirement to pay in the future.</p></div>
+
+  <p>The four main financial assets are <b>loans, bonds, stocks and bank deposits</b>. Your <b>wealth</b> is the value of all your accumulated savings, held in assets of both kinds.</p>
+
+  <p>A financial asset always has two sides. What the owner will receive, somebody else must pay. So it is the owner&rsquo;s asset and the issuer&rsquo;s liability.</p>
+
+  <figure class="figbox"><span class="figt">Two sides of each paper</span><svg class="m21" viewBox="0 0 720 254" role="img" aria-label="Loans, bonds, stocks and bank deposits are assets of one side and liabilities of the other"><defs><marker id="m22e9-0-loansbondsstocksandbankd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Every financial asset is somebody else&#8217;s liability</text><rect class="box" x="250.0" y="42.0" width="220.0" height="36.0" rx="8"></rect><text class="cl" x="360.0" y="65.0" text-anchor="middle">Car loan</text><rect class="boxu" x="20.0" y="42.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="110.0" y="65.0" text-anchor="middle">the bank</text><rect class="boxd" x="520.0" y="42.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="610.0" y="65.0" text-anchor="middle">you, the borrower</text><path class="arr" d="M250.0 60.0 L204.0 60.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><path class="arr" d="M470.0 60.0 L516.0 60.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><rect class="box" x="250.0" y="88.0" width="220.0" height="36.0" rx="8"></rect><text class="cl" x="360.0" y="111.0" text-anchor="middle">Bond</text><rect class="boxu" x="20.0" y="88.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="110.0" y="111.0" text-anchor="middle">the bondholder</text><rect class="boxd" x="520.0" y="88.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="610.0" y="111.0" text-anchor="middle">the firm or government</text><path class="arr" d="M250.0 106.0 L204.0 106.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><path class="arr" d="M470.0 106.0 L516.0 106.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><rect class="box" x="250.0" y="134.0" width="220.0" height="36.0" rx="8"></rect><text class="cl" x="360.0" y="157.0" text-anchor="middle">Share of stock</text><rect class="boxu" x="20.0" y="134.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="110.0" y="157.0" text-anchor="middle">the shareholder</text><rect class="boxd" x="520.0" y="134.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="610.0" y="157.0" text-anchor="middle">the company</text><path class="arr" d="M250.0 152.0 L204.0 152.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><path class="arr" d="M470.0 152.0 L516.0 152.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><rect class="box" x="250.0" y="180.0" width="220.0" height="36.0" rx="8"></rect><text class="cl" x="360.0" y="203.0" text-anchor="middle">Bank deposit</text><rect class="boxu" x="20.0" y="180.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="110.0" y="203.0" text-anchor="middle">the depositor</text><rect class="boxd" x="520.0" y="180.0" width="180.0" height="36.0" rx="8"></rect><text class="sm" x="610.0" y="203.0" text-anchor="middle">the bank</text><path class="arr" d="M250.0 198.0 L204.0 198.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><path class="arr" d="M470.0 198.0 L516.0 198.0" marker-end="url(#m22e9-0-loansbondsstocksandbankd)"></path><text class="rl" x="110.0" y="242.0" text-anchor="middle">Asset of &#8230;</text><text class="rl" x="610.0" y="242.0" text-anchor="middle">Liability of &#8230;</text></svg><p class="figcap">Read each row from the middle.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Whose point of view? Your loan is a liability to you and an <b>asset to the bank</b>. Your deposit is an asset to you and a liability to the bank.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 224.</span> You borrow from a bank to buy a car. The loan is the bank&rsquo;s asset and your liability.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Omar&rsquo;s wealth.</span> Deposit $2,000, bonds $3,000, car $9,000, student loan $4,000. Assets of $14,000 less a liability of $4,000 leave <b>$10,000</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">An IOU.</span> You write &lsquo;I owe Lena $20&rsquo;. The paper is worth something to Lena because it costs you something.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Buying one is saving, not <a href="#e1">investment spending</a> (entry 1). The kinds are <a href="#e13">loans</a> (entry 13), <a href="#e14">bonds</a> (entry 14), <a href="#e16">stocks</a> (entry 16) and <a href="#e19">bank deposits</a> (entry 19).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">9.1</span> Is a government bond that you own an asset or a liability to you?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>An <b>asset</b>. It is the government&rsquo;s liability.</p></div></details></div>
+    <div class="q"><p><span class="qn">9.2</span> Which is not a financial asset: a bond, a house, a share?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The <b>house</b>. It is a physical asset.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got9"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="sorter">
+  <h2>Drill: is it investment spending?</h2>
+  <div class="widget">
+    <div id="sorter-list"></div>
+    <p class="score" id="sorter-score">0 of 10 answered</p>
+    <button type="button" id="sorter-reset">Start again</button>
+  </div>
+</section>
+<article class="entry" id="e10">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e10-body"><span class="entry-num">10</span><h2>The financial system and transaction costs</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The financial system brings savers and borrowers together.</p>
+  <div class="entry-body" id="e10-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>financial system</b> brings savers and borrowers together. Its three tasks are to reduce <b>transaction costs</b>, to reduce <b>risk</b> and to provide <b>liquidity</b>. Transaction costs are the expenses of negotiating and executing a deal.</p></div>
+
+  <p>Without banks and markets, a firm that needs $1 billion would have to find thousands of lenders and sign a contract with each one. A bank loan or a bond issue replaces all of that with one deal.</p>
+
+  <p>When deals are cheaper, safer and easier to get out of, more of them happen. Savings then find their way to investment spending, and the economy grows faster.</p>
+
+  <figure class="figbox"><span class="figt">One deal or ten thousand</span><svg class="m21" viewBox="0 0 720 168" role="img" aria-label="Ten thousand separate loans cost 20 million dollars to arrange; one bond issue costs 1 million"><defs><marker id="m22e10-0-tenthousandseparateloans" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Cost of borrowing $1 billion (illustrative)</text><text class="rl" x="20.0" y="60.0" text-anchor="start">10,000 separate loans</text><text class="sm" x="20.0" y="78.0" text-anchor="start">$2,000 of paperwork each</text><rect class="bar2" x="210.0" y="48.0" width="420.0" height="28.0" rx="3"></rect><text class="vl" x="638.0" y="67.0" text-anchor="start">$20 million</text><text class="rl" x="20.0" y="122.0" text-anchor="start">One bond issue</text><text class="sm" x="20.0" y="140.0" text-anchor="start">one contract, many buyers</text><rect class="bar3" x="210.0" y="110.0" width="21.0" height="28.0" rx="3"></rect><text class="vl" x="239.0" y="129.0" text-anchor="start">$1 million</text></svg><p class="figcap">The same $1 billion is raised both ways.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Two tasks <b>reduce</b> something (costs, risk). The third <b>provides</b> something (liquidity). The system does not reduce liquidity.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 225.</span> Loans from thousands of people would cost so much to arrange that the deal would probably be unprofitable.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> 10,000 loans at $2,000 each cost <b>$20 million</b> to arrange.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Selling a sofa.</span> The hours you spend on messages and photos are a transaction cost.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> The other two tasks are <a href="#e11">reducing risk</a> (entry 11) and <a href="#e12">providing liquidity</a> (entry 12). High transaction costs are the weakness of <a href="#e13">loans</a> (entry 13), and <a href="#e18">financial intermediaries</a> (entry 18) cut them.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">10.1</span> Name the three tasks of a financial system.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Reduce transaction costs, reduce risk, provide liquidity.</p></div></details></div>
+    <div class="q"><p><span class="qn">10.2</span> Is the lawyer&rsquo;s fee for a loan contract interest or a transaction cost?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A <b>transaction cost</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got10"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e11">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e11-body"><span class="entry-num">11</span><h2>Risk and diversification</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Financial risk is uncertainty about future outcomes that involve financial losses and gains.</p>
+  <div class="entry-body" id="e11-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Financial risk</b> is uncertainty about future outcomes that involve financial losses and gains. <b>Diversification</b> is holding several assets whose risks are unrelated, so that the total risk is lower.</p></div>
+
+  <p>Risk is one of the three qualities by which assets are compared. Most people are <b>risk-averse</b>: they accept more risk only if they expect a higher return.</p>
+
+  <p>Diversification works because unrelated bad events seldom happen all at once. A business owner who sells some shares and keeps other assets also diversifies.</p>
+
+  <figure class="figbox"><span class="figt">Do not put it all in one place</span><svg class="m21" viewBox="0 0 720 166" role="img" aria-label="Spreading 1,000 dollars over ten companies turns a total loss into a loss of 100 dollars"><defs><marker id="m22e11-0-spreading1000dollarsover" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">All $1,000 in one company</text><text class="cl" x="380.0" y="24.0" text-anchor="start">$100 in each of ten companies</text><rect class="boxd" x="20.0" y="40.0" width="300.0" height="92.0" rx="6"></rect><text class="rl" x="170.0" y="82.0" text-anchor="middle">that company fails</text><text class="vl" x="170.0" y="102.0" text-anchor="middle">you lose $1,000</text><rect class="boxu" x="380.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="408.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="444.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="472.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="508.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="536.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="572.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="600.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="636.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="664.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="380.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="408.0" y="114.0" text-anchor="middle">$100</text><rect class="boxu" x="444.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="472.0" y="114.0" text-anchor="middle">$100</text><rect class="boxd" x="508.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="536.0" y="114.0" text-anchor="middle">&#8722;$100</text><rect class="boxu" x="572.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="600.0" y="114.0" text-anchor="middle">$100</text><rect class="boxu" x="636.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="664.0" y="114.0" text-anchor="middle">$100</text><text class="sm" x="380.0" y="154.0" text-anchor="start">one fails: you lose $100 and keep $900</text><text class="sm" x="20.0" y="154.0" text-anchor="start">nothing is left</text></svg><p class="figcap">The same bad event does a tenth of the damage.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Diversification needs <b>unrelated</b> risks. Ten airlines are not diversified: one fuel-price shock hits them all. And it lowers risk; it does not remove it.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 225.</span> A business owner sells shares instead of her house. If the business fails, she has not lost everything.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> $1,000 in one company that fails: you lose <b>$1,000</b>. $100 in each of ten and one fails: you lose <b>$100</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Eggs and baskets.</span> Do not carry all your eggs in one basket.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is one of the tasks in <a href="#e10">the financial system</a> (entry 10), the reason people issue and spread their <a href="#e16">stocks</a> (entry 16), a column in the comparison of <a href="#e17">returns</a> (entry 17), and the service sold by <a href="#e18">mutual funds</a> (entry 18).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">11.1</span> Why do ten airline shares give little diversification?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Their risks are <b>related</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">11.2</span> Does an investor who diversifies expect a loss-free portfolio?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No. Only a <b>less risky</b> one.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got11"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e12">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e12-body"><span class="entry-num">12</span><h2>Liquidity</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>An asset is liquid if it can be turned into cash quickly and without much loss of value.</p>
+  <div class="entry-body" id="e12-body">
+  <div class="defn"><span class="lbl">Definition</span><p>An asset is <b>liquid</b> if it can be turned into cash <b>quickly</b> and <b>without much loss of value</b>. It is <b>illiquid</b> if it cannot.</p></div>
+
+  <p>The future is uncertain, so people like to hold something they can spend at once. That is why savers do not lend everything for ten years.</p>
+
+  <p><b>Cash</b> and <b>demand deposits</b> (accounts you can spend from at any time) are the most liquid of all. Bonds and stocks can be sold in a day or two, at a price that may have changed. A house takes months.</p>
+
+  <figure class="figbox"><span class="figt">From liquid to illiquid</span><svg class="m21" viewBox="0 0 720 206" role="img" aria-label="Cash and demand deposits are the most liquid assets; a house is among the least liquid"><defs><marker id="m22e12-0-cashanddemanddepositsare" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">How fast can it become cash without losing value? (a ranking, not a measurement)</text><text class="rl" x="150.0" y="56.0" text-anchor="end">Cash</text><rect class="bar3" x="162.0" y="40.0" width="440.0" height="22.0" rx="3"></rect><text class="rl" x="150.0" y="88.0" text-anchor="end">Demand deposit</text><rect class="bar3" x="162.0" y="72.0" width="345.0" height="22.0" rx="3"></rect><text class="rl" x="150.0" y="120.0" text-anchor="end">Bonds and stocks</text><rect class="bar1" x="162.0" y="104.0" width="250.0" height="22.0" rx="3"></rect><text class="rl" x="150.0" y="152.0" text-anchor="end">Loan to a friend</text><rect class="bar4" x="162.0" y="136.0" width="155.0" height="22.0" rx="3"></rect><text class="rl" x="150.0" y="184.0" text-anchor="end">House</text><rect class="bar4" x="162.0" y="168.0" width="60.0" height="22.0" rx="3"></rect><text class="sm" x="610.0" y="56.0" text-anchor="start">most liquid</text><text class="sm" x="232.0" y="184.0" text-anchor="start">least liquid</text></svg><p class="figcap">The higher on the list, the sooner you can spend it.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Both halves matter. You can sell a house in one day if you accept half its value, so it is still illiquid.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 225&ndash;226.</span> A lender needs cash for a medical emergency, but the borrower has already bought equipment. The loan is illiquid.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Needing $5,000 today.</span> From a deposit you get $5,000. A $6,000 motorbike sold in a hurry brings $4,500, a loss of <b>$1,500</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">At the supermarket.</span> The cashier takes your card or your notes, not your shares.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the third task in <a href="#e10">the financial system</a> (entry 10), one column in the comparison of <a href="#e17">assets</a> (entry 17), and what <a href="#e19">banks</a> (entry 19) offer to savers.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">12.1</span> Rank from most to least liquid: a house, cash, a share of a large company.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Cash, share, house.</b></p></div></details></div>
+    <div class="q"><p><span class="qn">12.2</span> Why is a loan to a friend illiquid?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The friend cannot repay at once, and it is hard to find somebody to buy the loan.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got12"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e13">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e13-body"><span class="entry-num">13</span><h2>Loans and loan-backed securities</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A loan is a lending agreement between one lender and one borrower.</p>
+  <div class="entry-body" id="e13-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>loan</b> is a lending agreement between one lender and one borrower. A <b>loan-backed security</b> is an asset made by pooling many loans and selling shares in the pool (<b>securitization</b>).</p></div>
+
+  <p>A loan can be fitted to the borrower&rsquo;s needs. But checking one borrower and writing one contract is costly, and nobody else wants to buy such a special agreement. So a loan is illiquid.</p>
+
+  <p>A pool of thousands of loans is easier to trade and spreads the risk. The danger is that buyers cannot see how good the loans inside are. In 2007&ndash;2008 many home loans went into default and &lsquo;safe&rsquo; securities lost much of their value.</p>
+
+  <figure class="figbox"><span class="figt">How the pool is made</span><svg class="m21" viewBox="0 0 720 184" role="img" aria-label="Individual loans are pooled and shares in the pool are sold to investors"><defs><marker id="m22e13-0-individualloansarepooled" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="box" x="20.0" y="40.0" width="66.0" height="36.0" rx="5"></rect><text class="sm" x="53.0" y="63.0" text-anchor="middle">loan</text><rect class="box" x="94.0" y="40.0" width="66.0" height="36.0" rx="5"></rect><text class="sm" x="127.0" y="63.0" text-anchor="middle">loan</text><rect class="box" x="20.0" y="84.0" width="66.0" height="36.0" rx="5"></rect><text class="sm" x="53.0" y="107.0" text-anchor="middle">loan</text><rect class="box" x="94.0" y="84.0" width="66.0" height="36.0" rx="5"></rect><text class="sm" x="127.0" y="107.0" text-anchor="middle">loan</text><rect class="box" x="20.0" y="128.0" width="66.0" height="36.0" rx="5"></rect><text class="sm" x="53.0" y="151.0" text-anchor="middle">loan</text><rect class="box" x="94.0" y="128.0" width="66.0" height="36.0" rx="5"></rect><text class="sm" x="127.0" y="151.0" text-anchor="middle">loan</text><path class="arr" d="M170.0 102.0 L226.0 102.0" marker-end="url(#m22e13-0-individualloansarepooled)"></path><rect class="boxa" x="232.0" y="66.0" width="176.0" height="72.0" rx="8"></rect><text class="cl" x="320.0" y="98.0" text-anchor="middle">One pool</text><text class="sm" x="320.0" y="114.0" text-anchor="middle">thousands of loans</text><path class="arr" d="M408.0 102.0 L464.0 102.0" marker-end="url(#m22e13-0-individualloansarepooled)"></path><rect class="boxu" x="470.0" y="40.0" width="230.0" height="36.0" rx="8"></rect><text class="cl" x="585.0" y="62.0" text-anchor="middle">Investor A: shares in the pool</text><rect class="boxu" x="470.0" y="84.0" width="230.0" height="36.0" rx="8"></rect><text class="cl" x="585.0" y="106.0" text-anchor="middle">Investor B: shares in the pool</text><rect class="boxu" x="470.0" y="128.0" width="230.0" height="36.0" rx="8"></rect><text class="cl" x="585.0" y="150.0" text-anchor="middle">Investor C: shares in the pool</text><text class="cl" x="20.0" y="24.0" text-anchor="start">Single loans are hard to resell; shares in a pool are easy to trade</text></svg><p class="figcap">Many small loans go in; tradable shares come out.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Pooling spreads the risk of <b>single</b> defaults. It does not help when most borrowers get into trouble together.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 227.</span> Mortgage-backed securities pool thousands of home mortgages. Student loans, credit card loans and auto loans are pooled too.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A pool of 1,000 loans.</span> Each is $10,000, so the pool is $10 million. If 20 pay nothing back, the loss is $200,000, or <b>2%</b>, shared by all the investors.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Fruit salad.</span> One bad grape hardly matters. A whole bad harvest does.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Loans are one kind of <a href="#e9">financial asset</a> (entry 9). Their high costs belong to <a href="#e10">transaction costs</a> (entry 10), and large borrowers avoid them by selling <a href="#e14">bonds</a> (entry 14).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">13.1</span> Why is a single loan less liquid than a bond?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It is not <b>standardized</b>, so it is hard to resell.</p></div></details></div>
+    <div class="q"><p><span class="qn">13.2</span> What is securitization?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>Pooling loans and selling shares in the pool.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got13"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e14">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e14-body"><span class="entry-num">14</span><h2>Bonds</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A bond is an IOU sold by a borrower.</p>
+  <div class="entry-body" id="e14-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>bond</b> is an IOU sold by a borrower. The issuer promises to pay a <b>fixed sum of interest</b> each year and to repay the <b>principal</b> on a set date.</p></div>
+
+  <p>Governments and large firms sell bonds to borrow from many people at once. The buyer is a <b>lender</b>. Bonds are <b>interest-bearing assets</b>.</p>
+
+  <p>A <b>default</b> happens when the borrower does not make the payments. The higher the risk of default, the higher the interest rate an issuer must offer. Bonds are standardized, so owners can sell them to other people before the end date.</p>
+
+  <figure class="figbox"><span class="figt">Payments on one bond</span><svg class="m21" viewBox="0 0 720 222" role="img" aria-label="A bond pays 50 dollars a year for five years and returns the 1,000 dollar principal at the end"><defs><marker id="m22e14-0-abondpays50dollarsayearf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">A $1,000 bond, 5% interest, 5 years: what the owner pays and receives</text><path class="ax" d="M30.0 130.0 L700.0 130.0"></path><rect class="bar2" x="60.0" y="130.0" width="54.0" height="62.0" rx="2"></rect><text class="vl" x="87.0" y="210.0" text-anchor="middle">&#8722;$1,000</text><text class="tk" x="87.0" y="122.0" text-anchor="middle">Buy</text><rect class="bar3" x="172.0" y="118.0" width="54.0" height="12.0" rx="2"></rect><text class="vl" x="199.0" y="111.0" text-anchor="middle">+$50</text><text class="tk" x="199.0" y="146.0" text-anchor="middle">Year 1</text><rect class="bar3" x="284.0" y="118.0" width="54.0" height="12.0" rx="2"></rect><text class="vl" x="311.0" y="111.0" text-anchor="middle">+$50</text><text class="tk" x="311.0" y="146.0" text-anchor="middle">Year 2</text><rect class="bar3" x="396.0" y="118.0" width="54.0" height="12.0" rx="2"></rect><text class="vl" x="423.0" y="111.0" text-anchor="middle">+$50</text><text class="tk" x="423.0" y="146.0" text-anchor="middle">Year 3</text><rect class="bar3" x="508.0" y="118.0" width="54.0" height="12.0" rx="2"></rect><text class="vl" x="535.0" y="111.0" text-anchor="middle">+$50</text><text class="tk" x="535.0" y="146.0" text-anchor="middle">Year 4</text><rect class="bar3" x="620.0" y="65.0" width="54.0" height="65.0" rx="2"></rect><text class="vl" x="647.0" y="58.0" text-anchor="middle">+$1,050</text><text class="tk" x="647.0" y="146.0" text-anchor="middle">Year 5</text><text class="sm" x="700.0" y="210.0" text-anchor="end">Year 5 = last interest $50 + principal $1,000</text></svg><p class="figcap">The owner knows every payment in advance, unless the issuer defaults.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The yearly payment is <b>fixed</b>. If the company makes a record profit, the bondholder gets not one cent more.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 226.</span> Rating agencies publish how risky each issuer is, so buyers need not check it themselves.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> A $1,000 bond at 5% for five years pays $50 five times and then $1,000 back: <b>$1,250</b> in all.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Two issuers.</span> A stable government offers 3%. A shaky company must offer 9%, or nobody will buy.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a <a href="#e9">financial asset</a> (entry 9) that replaces many separate <a href="#e13">loans</a> (entry 13). Its resale price is the subject of <a href="#e15">bond prices and interest rates</a> (entry 15); its risky cousin is <a href="#e16">the stock</a> (entry 16).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">14.1</span> Who is the lender when a city sells bonds?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The people who <b>buy</b> the bonds.</p></div></details></div>
+    <div class="q"><p><span class="qn">14.2</span> Issuer A is more likely to default than issuer B. Whose bonds pay the higher rate?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>A&rsquo;s.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got14"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e15">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e15-body"><span class="entry-num">15</span><h2>Bond prices and interest rates</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The price of previously issued bonds and the interest rate move in opposite directions (they are inversely related).</p>
+  <div class="entry-body" id="e15-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> This rule is not explained anywhere in the textbook, and your exam uses it often.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>price of previously issued bonds</b> and the <b>interest rate</b> move in <b>opposite directions</b> (they are inversely related).</p></div>
+
+  <p>An old bond promises fixed payments. Suppose yours pays $1,050 in one year, which was fair when the rate was 5%. Now new bonds pay 8%. Nobody will give you $1,000 for the old one, because $1,000 in a new bond brings $1,080. Your bond can still be sold, but only at a <b>lower price</b>.</p>
+
+  <p>If the rate falls, your old bond pays better than new ones, so buyers push its price <b>up</b>. For a bond with one year left: <b>price = payment &divide; (1 + interest rate)</b>. The exam asks for the direction; the formula is there to show you why.</p>
+
+  <figure class="figbox"><span class="figt">One old bond, three interest rates</span><svg class="m21" viewBox="0 0 720 300" role="img" aria-label="The price of a previously issued bond falls as the market interest rate rises"><defs><marker id="m22e15-0-thepriceofapreviouslyiss" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M90 30 V250 H680"></path><text class="rl" x="20.0" y="20.0" text-anchor="start">Price of the old bond</text><text class="rl" x="680.0" y="290.0" text-anchor="end">Market interest rate on new bonds</text><text class="tk" x="82.0" y="222.0" text-anchor="end">$950</text><text class="tk" x="82.0" y="142.0" text-anchor="end">$1,000</text><text class="tk" x="82.0" y="62.0" text-anchor="end">$1,050</text><path class="ln" d="M114.0 66.4 L126.0 70.5 L138.0 74.6 L150.0 78.7 L162.0 82.8 L174.0 86.9 L186.0 90.9 L198.0 95.0 L210.0 99.0 L222.0 103.0 L234.0 106.9 L246.0 110.9 L258.0 114.8 L270.0 118.7 L282.0 122.6 L294.0 126.5 L306.0 130.3 L318.0 134.2 L330.0 138.0 L342.0 141.8 L354.0 145.6 L366.0 149.3 L378.0 153.1 L390.0 156.8 L402.0 160.5 L414.0 164.2 L426.0 167.9 L438.0 171.6 L450.0 175.2 L462.0 178.8 L474.0 182.4 L486.0 186.0 L498.0 189.6 L510.0 193.2 L522.0 196.7 L534.0 200.2 L546.0 203.8 L558.0 207.2 L570.0 210.7 L582.0 214.2 L594.0 217.6 L606.0 221.1 L618.0 224.5 L630.0 227.9 L642.0 231.3 L654.0 234.6 L666.0 238.0"></path><path class="gl" d="M186.0 90.9 L186.0 250.0"></path><path class="gl" d="M90.0 90.9 L186.0 90.9"></path><circle class="pt" cx="186.0" cy="90.9" r="5.5"></circle><text class="vl" x="196.0" y="82.9" text-anchor="start">$1,029.41</text><text class="tk" x="186.0" y="266.0" text-anchor="middle">2%</text><path class="gl" d="M330.0 138.0 L330.0 250.0"></path><path class="gl" d="M90.0 138.0 L330.0 138.0"></path><circle class="pt" cx="330.0" cy="138.0" r="5.5"></circle><text class="vl" x="340.0" y="130.0" text-anchor="start">$1,000</text><text class="tk" x="330.0" y="266.0" text-anchor="middle">5%</text><path class="gl" d="M474.0 182.4 L474.0 250.0"></path><path class="gl" d="M90.0 182.4 L474.0 182.4"></path><circle class="pt" cx="474.0" cy="182.4" r="5.5"></circle><text class="vl" x="484.0" y="174.4" text-anchor="start">$972.22</text><text class="tk" x="474.0" y="266.0" text-anchor="middle">8%</text><text class="sm" x="400.0" y="54.0" text-anchor="start">It pays $1,050 in one year, whatever happens</text><text class="cl" x="400.0" y="74.0" text-anchor="start">Rates up, price down</text></svg><p class="figcap">Move right along the curve: a higher rate, a lower price.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The payments on the old bond do not change. Only its <b>price</b> changes.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 226 stops here.</span> It says that bonds are easy to resell, but not at what price.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A payment of $1,050 in one year.</span> At 5% the price is $1,000; at 8% it is <b>$972.22</b>; at 2% it is <b>$1,029.41</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Last year&rsquo;s phone.</span> When a better one is sold at the same price, the old one must get cheaper.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is about reselling <a href="#e14">a bond</a> (entry 14) after <a href="#e2">the interest rate</a> (entry 2) has changed. The same rate is also the measure of <a href="#e20">the opportunity cost of holding money</a> (entry 20).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">15.1</span> The central bank raises interest rates. What happens to the price of previously issued bonds?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It <b>falls</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">15.2</span> Bond prices rise. What has happened to interest rates?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>They have <b>fallen</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got15"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e16">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e16-body"><span class="entry-num">16</span><h2>Stocks</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A stock is a share in the ownership of a company.</p>
+  <div class="entry-body" id="e16-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>stock</b> is a share in the <b>ownership</b> of a company. Stocks are also called <b>equity</b>. The owner has a claim on part of the profit and usually a vote.</p></div>
+
+  <p>Owners sell shares to raise money and to share the risk of the business. Buyers accept that risk because stocks have paid more than bonds on average.</p>
+
+  <p>The textbook puts it this way: a bond is a <b>promise</b>, a stock is a <b>hope</b>. By law the company pays its bondholders first. If it goes bankrupt, shareholders usually get nothing.</p>
+
+  <figure class="figbox"><span class="figt">More return, more risk</span><svg class="m21" viewBox="0 0 720 146" role="img" aria-label="Stocks have returned about 7 percent a year and bonds about 2 percent after inflation"><defs><marker id="m22e16-0-stockshavereturnedabout7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Average yearly return over the past century, after inflation</text><text class="cl" x="20.0" y="57.0" text-anchor="start">Stocks</text><text class="sm" x="20.0" y="73.0" text-anchor="start">paid last, so riskier</text><rect class="bar1" x="180.0" y="44.0" width="420.0" height="28.0" rx="3"></rect><text class="vl" x="608.0" y="63.0" text-anchor="start">about 7%</text><text class="cl" x="20.0" y="105.0" text-anchor="start">Bonds</text><text class="sm" x="20.0" y="121.0" text-anchor="start">paid first, by law</text><rect class="bar4" x="180.0" y="92.0" width="120.0" height="28.0" rx="3"></rect><text class="vl" x="308.0" y="111.0" text-anchor="start">about 2%</text></svg><p class="figcap">Averages from the past, not a promise for the future.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> A stock is not a loan. Nobody promises to pay the money back.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 227.</span> Over a century stocks returned about 7% a year after inflation and bonds about 2%.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">One share of 9 billion.</span> If the firm distributes $18 billion of profit, one share receives <b>$2</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A friend&rsquo;s café.</span> Lend her $1,000 and you want it back with interest. Buy a tenth of the café and you get a tenth of whatever it earns, even if that is nothing.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is a <a href="#e9">financial asset</a> (entry 9) with more <a href="#e11">risk</a> (entry 11) than <a href="#e14">a bond</a> (entry 14) and a higher expected <a href="#e17">rate of return</a> (entry 17).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">16.1</span> A firm earns ten times last year&rsquo;s profit. Who gains more: its bondholders or its shareholders?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The <b>shareholders</b>. The bond payments are fixed.</p></div></details></div>
+    <div class="q"><p><span class="qn">16.2</span> What is another name for stocks on the exam?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Equity.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got16"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e17">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e17-body"><span class="entry-num">17</span><h2>Rate of return, and how to compare assets</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The rate of return is what an asset earns in a year as a percentage of what you paid: (income + change in price) &divide; price paid.</p>
+  <div class="entry-body" id="e17-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> The module never uses the words <i>rate of return</i>. Your exam compares assets by three qualities: <b>liquidity, rate of return and risk</b>.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>rate of return</b> is what an asset earns in a year as a percentage of what you paid: (income + change in price) &divide; price paid.</p></div>
+
+  <p>Income can be interest (bonds, deposits) or a dividend (stocks). The change in price can be a gain or a loss, so a rate of return can be <b>negative</b>.</p>
+
+  <p>No asset is best at everything. Money is very liquid and very safe, but earns little or nothing. People give up liquidity or accept risk only for a higher expected return.</p>
+
+  <figure class="figbox"><span class="figt">Working out a return</span><svg class="m21" viewBox="0 0 720 150" role="img" aria-label="A share bought at 50, sold at 54 with a 2 dollar dividend, returns 12 percent"><defs><marker id="m22e17-0-ashareboughtat50soldat54" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="16.0" y="40.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="91.0" y="67.0" text-anchor="middle">Buy a share</text><text class="sm" x="91.0" y="83.0" text-anchor="middle">$50</text><path class="arr" d="M166.0 71.0 L214.0 71.0" marker-end="url(#m22e17-0-ashareboughtat50soldat54)"></path><rect class="box" x="220.0" y="40.0" width="180.0" height="62.0" rx="8"></rect><text class="cl" x="310.0" y="67.0" text-anchor="middle">Hold it one year</text><text class="sm" x="310.0" y="83.0" text-anchor="middle">dividend +$2</text><path class="arr" d="M400.0 71.0 L448.0 71.0" marker-end="url(#m22e17-0-ashareboughtat50soldat54)"></path><rect class="boxu" x="454.0" y="40.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="529.0" y="67.0" text-anchor="middle">Sell it</text><text class="sm" x="529.0" y="83.0" text-anchor="middle">$54 (gain +$4)</text><text class="cl" x="16.0" y="24.0" text-anchor="start">Rate of return on one share</text><text class="cl" x="16.0" y="134.0" text-anchor="start">($2 dividend + $4 gain) &#247; $50 paid = 12%</text></svg><p class="figcap">Income and price change both count.</p></figure>
+
+  <figure class="figbox"><span class="figt">Four assets, three qualities</span><svg class="m21" viewBox="0 0 720 210" role="img" aria-label="Money is the most liquid and least risky asset but earns the least; stocks are the riskiest"><defs><marker id="m22e17-1-moneyisthemostliquidandl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">The trade-off (a ranking, not a measurement)</text><text class="rl" x="250.0" y="52.0" text-anchor="middle">Liquidity</text><text class="rl" x="435.0" y="52.0" text-anchor="middle">Risk</text><text class="rl" x="620.0" y="52.0" text-anchor="middle">Expected rate of return</text><text class="cl" x="20.0" y="81.0" text-anchor="start">Cash</text><rect class="bar3" x="185.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="293.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="397.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="424.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="451.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="478.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="582.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="609.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="636.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="663.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><text class="cl" x="20.0" y="115.0" text-anchor="start">Demand deposit</text><rect class="bar3" x="185.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="293.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="397.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="424.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="451.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="478.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="582.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="609.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="636.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="663.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><text class="cl" x="20.0" y="149.0" text-anchor="start">Bonds</text><rect class="bar3" x="185.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="293.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="397.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="424.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="451.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="478.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="582.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="609.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="636.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="663.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><text class="cl" x="20.0" y="183.0" text-anchor="start">Stocks</text><rect class="bar3" x="185.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="293.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="397.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="424.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="451.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="478.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="582.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="609.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="636.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="663.0" y="168.0" width="22.0" height="20.0" rx="3"></rect></svg><p class="figcap">Look for the asset with full marks everywhere: there is none.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Divide by the price you <b>paid</b>, not by the price you sold for.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 227.</span> A stock generally gives a higher return than a bond, but it also carries higher risk.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">One share.</span> Bought at $50, dividend $2, sold at $54: (2 + 4) &divide; 50 = <b>12%</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Too good to be true.</span> Somebody offers 30% a year &lsquo;without risk&rsquo;. Ask where the risk is hidden.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is weighed against <a href="#e11">risk</a> (entry 11) and <a href="#e12">liquidity</a> (entry 12). <a href="#e16">Stocks</a> (entry 16) have the highest expected return; money has the lowest, which is <a href="#e20">its opportunity cost</a> (entry 20).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">17.1</span> You pay $200 for a share, receive a $4 dividend and sell it for $190. Rate of return?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>(4 &minus; 10) &divide; 200 = <b>&minus;3%</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">17.2</span> Name the three qualities used to compare assets.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Liquidity, rate of return and risk.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got17"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e18">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e18-body"><span class="entry-num">18</span><h2>Financial intermediaries</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A financial intermediary is an institution that turns the funds it gathers from many people into financial assets.</p>
+  <div class="entry-body" id="e18-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>financial intermediary</b> is an institution that turns the funds it gathers from many people into financial assets. The main kinds are <b>mutual funds, pension funds, life insurance companies and banks</b>.</p></div>
+
+  <p>A <b>mutual fund</b> buys shares in many companies and sells shares in that portfolio. A small saver gets diversification without paying for hundreds of trades. A <b>pension fund</b> does much the same to pay its members an income in retirement.</p>
+
+  <p>A <b>life insurance company</b> pays the family when the policyholder dies. A <b>bank</b> takes deposits and makes loans (entry 19).</p>
+
+  <figure class="figbox"><span class="figt">Between savers and borrowers</span><svg class="m21" viewBox="0 0 720 238" role="img" aria-label="Four kinds of financial intermediary stand between savers and borrowers"><defs><marker id="m22e18-0-fourkindsoffinancialinte" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="16.0" y="82.0" width="130.0" height="66.0" rx="8"></rect><text class="cl" x="81.0" y="111.0" text-anchor="middle">Savers</text><text class="sm" x="81.0" y="127.0" text-anchor="middle">many households</text><rect class="boxu" x="574.0" y="82.0" width="130.0" height="66.0" rx="8"></rect><text class="cl" x="639.0" y="111.0" text-anchor="middle">Borrowers</text><text class="sm" x="639.0" y="127.0" text-anchor="middle">firms, home buyers</text><rect class="box" x="240.0" y="6.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="26.0" text-anchor="middle">Mutual fund</text><text class="sm" x="360.0" y="42.0" text-anchor="middle">sells shares in a portfolio</text><path class="arr" d="M146.0 115.0 L234.0 30.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 30.0 L568.0 115.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path><rect class="box" x="240.0" y="63.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="83.0" text-anchor="middle">Pension fund</text><text class="sm" x="360.0" y="99.0" text-anchor="middle">pays income in retirement</text><path class="arr" d="M146.0 115.0 L234.0 87.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 87.0 L568.0 115.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path><rect class="box" x="240.0" y="120.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="140.0" text-anchor="middle">Life insurance company</text><text class="sm" x="360.0" y="156.0" text-anchor="middle">pays a family after a death</text><path class="arr" d="M146.0 115.0 L234.0 144.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 144.0 L568.0 115.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path><rect class="box" x="240.0" y="177.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="197.0" text-anchor="middle">Bank</text><text class="sm" x="360.0" y="213.0" text-anchor="middle">takes deposits, makes loans</text><path class="arr" d="M146.0 115.0 L234.0 201.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 201.0 L568.0 115.0" marker-end="url(#m22e18-0-fourkindsoffinancialinte)"></path></svg><p class="figcap">Funds move from left to right.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> A company that sells its <b>own</b> shares to build a factory is not an intermediary. It is the borrower at the end of the line.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 227.</span> About three-quarters of the financial assets Americans own are held through intermediaries.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">A fund of 500 companies.</span> $1,000 in it puts about <b>$2</b> into each company. If one fails, you lose about 0.2% of your money.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A wholesaler.</span> It stands between many farms and many shops so that they need not all deal with one another.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It cuts <a href="#e10">transaction costs</a> (entry 10) and helps with <a href="#e11">diversification</a> (entry 11). The most important one for your exam is <a href="#e19">the bank</a> (entry 19).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">18.1</span> Which intermediary lets a person with $500 own a piece of hundreds of companies?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A <b>mutual fund</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">18.2</span> Which one collects savings to pay an income after retirement?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A <b>pension fund</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got18"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e19">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e19-body"><span class="entry-num">19</span><h2>Banks and bank deposits</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A bank accepts deposits and lends most of them out.</p>
+  <div class="entry-body" id="e19-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> Your exam calls the most liquid accounts <b>demand deposits</b>. The module says only <i>bank deposits</i>.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>bank</b> accepts deposits and lends most of them out. A <b>bank deposit</b> is a claim on the bank: it must give you your cash when you ask. An account you can spend from at any time is a <b>demand deposit</b>.</p></div>
+
+  <p>Savers want to get their money back at any moment. Borrowers want to keep it for years. A bank serves both: it offers <b>liquid</b> deposits and uses the funds for <b>illiquid</b> loans.</p>
+
+  <p>This works because on a normal day only a few depositors want cash, and other people pay money in. In the United States the FDIC also guarantees each deposit up to $250,000, so there is little reason to rush to the bank.</p>
+
+  <figure class="figbox"><span class="figt">What the bank does with a deposit</span><svg class="m21" viewBox="0 0 720 196" role="img" aria-label="A bank keeps a small part of deposits as cash and lends the rest for long periods"><defs><marker id="m22e19-0-abankkeepsasmallpartofde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="16.0" y="60.0" width="160.0" height="66.0" rx="8"></rect><text class="cl" x="96.0" y="89.0" text-anchor="middle">Depositors</text><text class="sm" x="96.0" y="105.0" text-anchor="middle">put in $1,000</text><path class="arr" d="M176.0 93.0 L244.0 93.0" marker-end="url(#m22e19-0-abankkeepsasmallpartofde)"></path><rect class="box" x="250.0" y="60.0" width="180.0" height="66.0" rx="8"></rect><text class="cl" x="340.0" y="89.0" text-anchor="middle">Bank</text><text class="sm" x="340.0" y="105.0" text-anchor="middle">one pool of deposits</text><path class="arr" d="M430.0 80.0 L506.0 44.0" marker-end="url(#m22e19-0-abankkeepsasmallpartofde)"></path><path class="arr" d="M430.0 106.0 L506.0 146.0" marker-end="url(#m22e19-0-abankkeepsasmallpartofde)"></path><rect class="boxa" x="512.0" y="14.0" width="192.0" height="60.0" rx="8"></rect><text class="cl" x="608.0" y="40.0" text-anchor="middle">Cash on hand: $100</text><text class="sm" x="608.0" y="56.0" text-anchor="middle">for daily withdrawals</text><rect class="boxu" x="512.0" y="116.0" width="192.0" height="60.0" rx="8"></rect><text class="cl" x="608.0" y="142.0" text-anchor="middle">Loans: $900</text><text class="sm" x="608.0" y="158.0" text-anchor="middle">long term, illiquid</text><text class="cl" x="16.0" y="24.0" text-anchor="start">Liquid for the saver, long term for the borrower</text><text class="sm" x="16.0" y="168.0" text-anchor="start">Illustrative numbers. It works because few depositors</text><text class="sm" x="16.0" y="185.0" text-anchor="start">want their cash on the same day.</text></svg><p class="figcap">The mismatch between the two sides is the bank&rsquo;s business.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Your deposit is the bank&rsquo;s <b>liability</b>. The loans it makes are its <b>assets</b>. You will use this again when you learn how banks create money.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 229.</span> A bank lends for long periods although its depositors could ask for their funds at any time.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below (illustrative).</span> Of $1,000 deposited, the bank keeps $100 ready and lends <b>$900</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A coat check.</span> It would work with fewer coats than tickets if only a few guests ever left early.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is an <a href="#e18">intermediary</a> (entry 18) whose deposits are <a href="#e9">financial assets</a> (entry 9) with the highest <a href="#e12">liquidity</a> (entry 12). Money in a demand deposit earns little: <a href="#e20">the opportunity cost of holding money</a> (entry 20).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">19.1</span> Is a demand deposit an asset or a liability of the bank?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>A <b>liability</b>. It is the depositor&rsquo;s asset.</p></div></details></div>
+    <div class="q"><p><span class="qn">19.2</span> Which are the two most liquid forms of money?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Cash and demand deposits.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got19"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e20">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e20-body"><span class="entry-num">20</span><h2>The opportunity cost of holding money</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The opportunity cost of holding money is the interest you could have earned by holding another asset, such as a bond, instead.</p>
+  <div class="entry-body" id="e20-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> The textbook leaves this until Module 28 (page 268). It belongs with the assets you have just compared.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>opportunity cost of holding money</b> is the <b>interest you could have earned</b> by holding another asset, such as a bond, instead.</p></div>
+
+  <p>Cash is convenient, but it pays no interest. Every $100 in your pocket is $100 that is not in a bond or a savings certificate.</p>
+
+  <p>So when interest rates <b>rise</b>, holding money costs <b>more</b> and people want to hold less of it. When rates fall, holding money costs less. This is the reason the money demand curve slopes down, which you will meet later in this unit.</p>
+
+  <figure class="figbox"><span class="figt">What $1,000 of cash costs you</span><svg class="m21" viewBox="0 0 720 140" role="img" aria-label="Holding 1,000 dollars in cash cost 53 dollars a year in June 2007 and 25 dollars in June 2008"><defs><marker id="m22e20-0-holding1000dollarsincash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Interest given up in a year by holding $1,000 as cash instead of a CD</text><text class="cl" x="20.0" y="56.0" text-anchor="start">June 2007</text><text class="sm" x="20.0" y="72.0" text-anchor="start">CD rate 5.30%</text><rect class="bar2" x="170.0" y="42.0" width="424.0" height="28.0" rx="3"></rect><text class="vl" x="602.0" y="61.0" text-anchor="start">$53</text><text class="cl" x="20.0" y="102.0" text-anchor="start">June 2008</text><text class="sm" x="20.0" y="118.0" text-anchor="start">CD rate 2.50%</text><rect class="bar4" x="170.0" y="88.0" width="200.0" height="28.0" rx="3"></rect><text class="vl" x="378.0" y="107.0" text-anchor="start">$25</text></svg><p class="figcap">Lower interest rates make cash cheaper to hold.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The cost is the interest you <b>give up</b>, not a fee that you pay.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 269, Table 28.1.</span> In June 2007 a one-month certificate of deposit (CD) paid 5.30% and cash paid 0%.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">$1,000 in cash for a year.</span> At 5.30% you give up <b>$53</b>. At the June 2008 rate of 2.50% you give up <b>$25</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">The jar at home.</span> $2,000 in a jar for a year at 4% costs you $80, although nobody sends you a bill.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is measured by <a href="#e2">the interest rate</a> (entry 2), the same rate that sets <a href="#e15">bond prices</a> (entry 15). It is the price of the liquidity in <a href="#e17">the comparison of assets</a> (entry 17) and of keeping money in <a href="#e19">a demand deposit</a> (entry 19).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">20.1</span> The interest rate on bonds rises from 3% to 6%. What happens to the opportunity cost of holding $400 in cash?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It rises from $12 to <b>$24</b> a year.</p></div></details></div>
+    <div class="q"><p><span class="qn">20.2</span> Why does anybody hold cash, then?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>For its <b>liquidity</b>: you can spend it at once.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got20"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="mcq">
+  <h2>Practice &mdash; multiple choice</h2>
+  <p>Every option is explained after you answer.</p>
+  <div class="mcq" data-key="C">
+    <p class="stem"><span class="qn">1</span> In a closed economy GDP is $900 billion, consumption $600 billion, net taxes $150 billion and government purchases $180 billion. Investment spending is</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>$150 billion<span class="why" hidden>&#10007; That is private savings (900 &minus; 150 &minus; 600). The deficit is missing.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>$180 billion<span class="why" hidden>&#10007; You added the $30 billion deficit instead of taking it away.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>$120 billion<span class="why" hidden>&#10003; <b>Correct.</b> Private 150 + public (&minus;30) = 120, or 900 &minus; 600 &minus; 180.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>$300 billion<span class="why" hidden>&#10007; That is GDP &minus; C. Government purchases are missing.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>&minus;$30 billion<span class="why" hidden>&#10007; That is public savings alone.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="A">
+    <p class="stem"><span class="qn">2</span> National savings are $240 billion and investment spending is $300 billion. This country has</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>a net capital inflow of $60 billion.<span class="why" hidden>&#10003; <b>Correct.</b> 300 = 240 + NCI.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>a net capital outflow of $60 billion.<span class="why" hidden>&#10007; Then investment would be only $180 billion.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>a budget deficit of $60 billion.<span class="why" hidden>&#10007; The deficit is already inside national savings.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>a trade surplus of $60 billion.<span class="why" hidden>&#10007; An inflow of funds goes with a trade <b>deficit</b>.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>made an error, because savings must equal investment.<span class="why" hidden>&#10007; Savings include foreign savings.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="D">
+    <p class="stem"><span class="qn">3</span> Market interest rates fall. The price of previously issued bonds will</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>fall, because bonds now pay less.<span class="why" hidden>&#10007; Old bonds still pay the same amounts.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>not change, because their payments are fixed.<span class="why" hidden>&#10007; The payments are fixed; the price is not.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>fall, because people prefer stocks.<span class="why" hidden>&#10007; Not what follows from a lower interest rate.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>rise, because their fixed payments are now worth more to buyers.<span class="why" hidden>&#10003; <b>Correct.</b> Price and interest rate move in opposite directions.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>rise, because the issuer increases the payments.<span class="why" hidden>&#10007; The issuer changes nothing.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="E">
+    <p class="stem"><span class="qn">4</span> Compared with a stock, a bond issued by the same company</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>gives its owner a vote.<span class="why" hidden>&#10007; Shareholders vote.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>pays more when profit rises.<span class="why" hidden>&#10007; Its payments are fixed.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>is a claim on ownership.<span class="why" hidden>&#10007; That is the stock.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>carries more risk.<span class="why" hidden>&#10007; Bondholders are paid first.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>usually has less risk and a lower expected return.<span class="why" hidden>&#10003; <b>Correct.</b> A promise, not a hope.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="B">
+    <p class="stem"><span class="qn">5</span> The interest rate on bonds rises from 2% to 5%. For someone who holds cash,</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>the opportunity cost falls.<span class="why" hidden>&#10007; More interest is given up, not less.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>the opportunity cost rises.<span class="why" hidden>&#10003; <b>Correct.</b> Each $100 of cash now gives up $5 a year, not $2.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>cash becomes less liquid.<span class="why" hidden>&#10007; Cash is as liquid as before.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>cash starts to earn 5%.<span class="why" hidden>&#10007; Cash earns nothing.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>nothing changes, because cash pays no interest.<span class="why" hidden>&#10007; That is exactly why there is a cost.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="C">
+    <p class="stem"><span class="qn">6</span> Which list goes from the most liquid to the least liquid?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>House, bond, demand deposit<span class="why" hidden>&#10007; That is the reverse order.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>Bond, cash, house<span class="why" hidden>&#10007; Nothing is more liquid than cash.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>Demand deposit, bond, house<span class="why" hidden>&#10003; <b>Correct.</b></span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>Demand deposit, house, bond<span class="why" hidden>&#10007; A bond can be sold much faster than a house.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>House, cash, stock<span class="why" hidden>&#10007; A house is among the least liquid assets.</span></span></button>
+    </div>
+  </div>
+
+  <p class="score" id="mcqScore">0 of 6 answered</p>
+</section>
+
+<section class="section" id="frq">
+  <h2>Practice &mdash; free response</h2>
+  <div class="frq">
+    <p><b>Question 1 (6 points).</b> In an open economy GDP is $2,000 billion, consumption is $1,300 billion, net taxes are
+    $350 billion, government purchases are $450 billion, exports are $200 billion and imports are $260 billion.
+    (a) Calculate private savings. (b) Calculate public savings. Is the budget in deficit or in surplus? (c) Calculate
+    national savings. (d) Calculate net capital inflow. (e) Calculate investment spending.</p>
+    <details class="reveal"><summary>Show the answer and the rubric</summary><div class="ans">
+      <ol class="rubric">
+        <li>(a) 2,000 &minus; 350 &minus; 1,300 = $350 billion &mdash; one point</li>
+        <li>(b) 350 &minus; 450 = &minus;$100 billion &mdash; one point</li>
+        <li>(b) a deficit &mdash; one point</li>
+        <li>(c) 350 &minus; 100 = $250 billion &mdash; one point</li>
+        <li>(d) 260 &minus; 200 = $60 billion &mdash; one point</li>
+        <li>(e) 250 + 60 = $310 billion &mdash; one point. Check: 1,300 + 310 + 450 &minus; 60 = 2,000</li>
+      </ol>
+    </div></details>
+  </div>
+  <div class="frq">
+    <p><b>Question 2 (4 points).</b> Dana holds $2,000 in cash and a government bond that was issued last year. The market
+    interest rate rises from 3% to 5%. (a) What happens to the price of Dana&rsquo;s bond? (b) Explain why. (c) Calculate the
+    yearly opportunity cost of holding the $2,000 in cash at the new rate. (d) Give one reason why Dana may still want to
+    hold some cash.</p>
+    <details class="reveal"><summary>Show the answer and the rubric</summary><div class="ans">
+      <ol class="rubric">
+        <li>(a) It falls &mdash; one point</li>
+        <li>(b) Its payments are fixed and new bonds pay more, so buyers will only take the old one at a lower price
+          &mdash; one point</li>
+        <li>(c) 2,000 &times; 0.05 = $100 a year &mdash; one point</li>
+        <li>(d) Cash is the most liquid asset, or it has very little risk &mdash; one point</li>
+      </ol>
+    </div></details>
+  </div>
+</section>
+
+<section class="section closing" id="final">
+  <h2>The six things to get right from Module 22</h2>
+  <ol>
+    <li><b>Investment spending means new physical capital.</b> Buying shares or bonds is saving.</li>
+    <li><b>National savings = private savings + public savings</b> = GDP &minus; C &minus; G. A deficit is negative public
+      savings.</li>
+    <li><b>Investment = national savings + net capital inflow</b>; in a closed economy, NCI is zero.</li>
+    <li><b>NCI = imports &minus; exports.</b> A trade deficit goes with an inflow.</li>
+    <li><b>Compare assets by liquidity, rate of return and risk.</b> Cash and demand deposits are the most liquid, and
+      holding them costs you the interest you give up.</li>
+    <li><b>Interest rates up, prices of old bonds down</b>, and the reverse.</li>
+  </ol>
+  <p>For a quick review, open the <b>Summary</b> tab of this module.</p>
+</section>
+
+<p class="footer">
+  Student guide &middot; Module 22, <i>Krugman&rsquo;s Economics for AP</i>, pages 222&ndash;229 &middot; all figures are
+  drawn for this guide &middot; every number is computed by the script that writes the page.
+</p>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var KEY = "macro-mod22-progress";
+  var boxes = [].slice.call(document.querySelectorAll(".gotbox"));
+  var fill = document.getElementById("pfill"), num = document.getElementById("pnum");
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(s){ try { localStorage.setItem(KEY, JSON.stringify(s)); } catch(e){} }
+  function paint(){
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    fill.style.width = (done / boxes.length * 100) + "%";
+    num.textContent = done + " / " + boxes.length;
+  }
+  var state = load();
+  boxes.forEach(function(b){
+    if (state[b.id]) b.checked = true;
+    b.addEventListener("change", function(){ var s = load(); s[b.id] = b.checked; save(s); paint(); });
+  });
+  paint();
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    boxes.forEach(function(b){ b.checked = false; }); save({}); paint();
+  });
+
+  /* calculator: every state is drawn by build/make_m22_student.py */
+  var CAPS = {
+    "do": "National savings are $100 billion. Part of it pays for investment in other countries, so investment at home is smaller: <b>$60 billion</b>.",
+    "dc": "National savings are $100 billion. No funds cross the border, so investment is the same: <b>$100 billion</b>.",
+    "di": "National savings are $100 billion. Foreign savings are added, so investment is larger: <b>$140 billion</b>.",
+    "zo": "National savings are $150 billion. Part of it pays for investment in other countries, so investment at home is smaller: <b>$110 billion</b>.",
+    "zc": "National savings are $150 billion. No funds cross the border, so investment is the same: <b>$150 billion</b>.",
+    "zi": "National savings are $150 billion. Foreign savings are added, so investment is larger: <b>$190 billion</b>.",
+    "so": "National savings are $200 billion. Part of it pays for investment in other countries, so investment at home is smaller: <b>$160 billion</b>.",
+    "sc": "National savings are $200 billion. No funds cross the border, so investment is the same: <b>$200 billion</b>.",
+    "si": "National savings are $200 billion. Foreign savings are added, so investment is larger: <b>$240 billion</b>."
+  };
+  var budget = "d", flow = "c";
+  var chips = [].slice.call(document.querySelectorAll("#diagram .chip"));
+  function show(){
+    var key = budget + flow;
+    Object.keys(CAPS).forEach(function(k){
+      var g = document.getElementById("calc-" + k);
+      if (g) { if (k === key) g.removeAttribute("hidden"); else g.setAttribute("hidden", ""); }
+    });
+    document.getElementById("calccap").innerHTML = CAPS[key];
+    chips.forEach(function(c){
+      var on = c.getAttribute("data-b") === budget || c.getAttribute("data-f") === flow;
+      c.setAttribute("aria-pressed", String(on));
+    });
+  }
+  chips.forEach(function(c){ c.addEventListener("click", function(){
+    if (c.getAttribute("data-b")) budget = c.getAttribute("data-b"); else flow = c.getAttribute("data-f");
+    show();
+  }); });
+  show();
+
+  var SCEN = [
+    { t: "A bakery buys a new oven.", a: "inv", w: "New physical capital." },
+    { t: "Kerem buys 50 shares in an airline.", a: "not", w: "A financial asset: he is saving." },
+    { t: "A family buys a 40-year-old house.", a: "not", w: "The house already exists. Only its owner changes." },
+    { t: "A builder puts up a block of new apartments.", a: "inv", w: "New housing counts as investment spending." },
+    { t: "A pension fund buys government bonds.", a: "not", w: "A financial asset." },
+    { t: "A factory ends the year with more unsold cars in stock than before.", a: "inv", w: "Additions to inventories count as investment spending." },
+    { t: "Leyla puts $800 into her bank account.", a: "not", w: "A deposit is a financial asset. She is saving." },
+    { t: "A phone company builds 200 new antennas.", a: "inv", w: "New physical capital." },
+    { t: "A company buys back its own shares.", a: "not", w: "Ownership changes; nothing new is produced." },
+    { t: "A farm sells bonds and uses the money for a new tractor.", a: "inv", w: "The tractor is the investment spending; the bonds are how it is paid for." }
+  ];
+  var LABELS = {"inv": "Investment spending", "not": "Not investment spending"};
+  var list = document.getElementById("sorter-list"), scoreEl = document.getElementById("sorter-score");
+  function build(){
+    list.innerHTML = "";
+    var answered = 0, right = 0;
+    SCEN.forEach(function(s, i){
+      var row = document.createElement("div");
+      row.className = "sortrow";
+      var opts = Object.keys(LABELS).map(function(k){
+        return '<button type="button" class="opt" data-a="' + k + '"><span>' + LABELS[k] + '</span></button>';
+      }).join("");
+      row.innerHTML = '<p class="stem"><span class="qn">' + (i + 1) + '</span> ' + s.t + '</p>' +
+        '<div class="opts">' + opts + '</div><p class="why" hidden></p>';
+      var btns = [].slice.call(row.querySelectorAll(".opt")), why = row.querySelector(".why");
+      btns.forEach(function(b){ b.addEventListener("click", function(){
+        if (row.getAttribute("data-done")) return;
+        row.setAttribute("data-done", "1");
+        var ok = b.getAttribute("data-a") === s.a;
+        btns.forEach(function(x){
+          x.disabled = true;
+          if (x.getAttribute("data-a") === s.a) x.setAttribute("data-state", "right");
+          else if (x === b) x.setAttribute("data-state", "wrong");
+        });
+        why.hidden = false;
+        why.innerHTML = (ok ? "\u2713 " : "\u2717 ") + s.w;
+        answered++; if (ok) right++;
+        scoreEl.textContent = right + " correct out of " + answered + " answered";
+      }); });
+      list.appendChild(row);
+    });
+    scoreEl.textContent = "0 of " + SCEN.length + " answered";
+  }
+  build();
+  document.getElementById("sorter-reset").addEventListener("click", build);
+
+  var mcqs = [].slice.call(document.querySelectorAll(".mcq[data-key]"));
+  var mcqScore = document.getElementById("mcqScore"), mDone = 0, mRight = 0;
+  mcqs.forEach(function(m){
+    var key = m.getAttribute("data-key"), opts = [].slice.call(m.querySelectorAll(".opt"));
+    opts.forEach(function(o){ o.addEventListener("click", function(){
+      if (m.getAttribute("data-done")) return;
+      m.setAttribute("data-done", "1");
+      opts.forEach(function(x){
+        x.disabled = true;
+        x.querySelector(".why").hidden = false;
+        if (x.getAttribute("data-l") === key) x.setAttribute("data-state", "right");
+        else if (x === o) x.setAttribute("data-state", "wrong");
+      });
+      mDone++; if (o.getAttribute("data-l") === key) mRight++;
+      mcqScore.textContent = mRight + " correct out of " + mDone + " answered";
+    }); });
+  });
+})();
+</script>
+
+<script id="entry-toggle-js">
+(function(){
+  var OPENKEY = "macro-mod22-progress-open";
+  var arts = [].slice.call(document.querySelectorAll("article.entry"));
+  function load(){ try { return JSON.parse(localStorage.getItem(OPENKEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(o){ try { localStorage.setItem(OPENKEY, JSON.stringify(o)); } catch(e){} }
+  function parts(a){ return { btn: a.querySelector(".entry-toggle"), sum: a.querySelector(".entry-sum"),
+                              body: a.querySelector(".entry-body") }; }
+  function set(a, open){
+    var p = parts(a);
+    if (!p.btn || !p.body) return;
+    if (open){ p.body.removeAttribute("hidden"); p.sum.setAttribute("hidden", "hidden"); a.classList.remove("closed"); }
+    else { p.body.setAttribute("hidden", "hidden"); p.sum.removeAttribute("hidden"); a.classList.add("closed"); }
+    p.btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function count(){
+    var n = arts.filter(function(a){ return !a.classList.contains("closed"); }).length;
+    var c = document.getElementById("entryCount");
+    if (c) c.textContent = n + " of " + arts.length + " open";
+  }
+  function remember(){
+    var o = {};
+    arts.forEach(function(a){ if (a.classList.contains("closed")) o[a.id] = 1; });
+    save(o);
+  }
+  var closed = load();
+  arts.forEach(function(a){
+    if (closed[a.id]) set(a, false);
+    var p = parts(a);
+    if (p.btn) p.btn.addEventListener("click", function(){
+      set(a, a.classList.contains("closed")); remember(); count();
+    });
+  });
+  function all(open){ arts.forEach(function(a){ set(a, open); }); remember(); count(); }
+  var ea = document.getElementById("expandAll"), ca = document.getElementById("collapseAll");
+  if (ea) ea.addEventListener("click", function(){ all(true); });
+  if (ca) ca.addEventListener("click", function(){ all(false); });
+  function openTarget(hash){
+    var m = /^#(e\d+)$/.exec(hash || "");
+    if (!m) return;
+    var a = document.getElementById(m[1]);
+    if (a && a.classList.contains("closed")){ set(a, true); remember(); count(); }
+  }
+  document.addEventListener("click", function(ev){
+    var l = ev.target.closest ? ev.target.closest('a[href^="#e"]') : null;
+    if (l) openTarget(l.getAttribute("href"));
+  }, true);
+  window.addEventListener("hashchange", function(){ openTarget(location.hash); });
+  openTarget(location.hash);
+  var rb = document.getElementById("resetBtn");
+  if (rb) rb.addEventListener("click", function(){ save({}); arts.forEach(function(a){ set(a, true); }); count(); });
+  count();
+})();
+</script>
+</main>
+<script>window.COURSE_NAV={"kicker": "Topics 4.1 · 4.7", "title": "Module 22 · Saving, Investment, and the Financial System", "map": [{"label": "Course", "items": [{"href": "index.html", "label": "Home", "current": false}, {"href": "spec.html", "label": "Course specification", "current": false}]}, {"label": "Unit 1 · Basic Economic Concepts", "items": [{"href": "m01-student.html", "label": "Module 1 · Student guide", "current": false}, {"href": "m01-notes.html", "label": "Module 1 · Teaching notes", "current": false}, {"href": "m01-test.html", "label": "Module 1 · Test", "current": false}, {"href": "m02-student.html", "label": "Module 2 · Student guide", "current": false}, {"href": "m02-notes.html", "label": "Module 2 · Teaching notes", "current": false}, {"href": "m02-test.html", "label": "Module 2 · Test", "current": false}, {"href": "m03-student.html", "label": "Module 3 · Student guide", "current": false}, {"href": "m03-notes.html", "label": "Module 3 · Teaching notes", "current": false}, {"href": "m03-test.html", "label": "Module 3 · Test", "current": false}, {"href": "m04-student.html", "label": "Module 4 · Student guide", "current": false}, {"href": "m04-notes.html", "label": "Module 4 · Teaching notes", "current": false}, {"href": "m04-test.html", "label": "Module 4 · Test", "current": false}, {"href": "m05-student.html", "label": "Module 5 · Student guide", "current": false}, {"href": "m05-notes.html", "label": "Module 5 · Teaching notes", "current": false}, {"href": "m05-test.html", "label": "Module 5 · Test", "current": false}, {"href": "m06-student.html", "label": "Module 6 · Student guide", "current": false}, {"href": "m06-notes.html", "label": "Module 6 · Teaching notes", "current": false}, {"href": "m06-test.html", "label": "Module 6 · Test", "current": false}, {"href": "m07-student.html", "label": "Module 7 · Student guide", "current": false}, {"href": "m07-notes.html", "label": "Module 7 · Teaching notes", "current": false}, {"href": "m07-test.html", "label": "Module 7 · Test", "current": false}]}, {"label": "Unit 2 · Economic Indicators and the Business Cycle", "items": [{"href": "m10-student.html", "label": "Module 10 · Student guide", "current": false}, {"href": "m10-notes.html", "label": "Module 10 · Teaching notes", "current": false}, {"href": "m10-test.html", "label": "Module 10 · Test", "current": false}, {"href": "m11-student.html", "label": "Module 11 · Student guide", "current": false}, {"href": "m11-notes.html", "label": "Module 11 · Teaching notes", "current": false}, {"href": "m11-test.html", "label": "Module 11 · Test", "current": false}, {"href": "m12-student.html", "label": "Module 12 · Student guide", "current": false}, {"href": "m12-notes.html", "label": "Module 12 · Teaching notes", "current": false}, {"href": "m12-test.html", "label": "Module 12 · Test", "current": false}, {"href": "m13-student.html", "label": "Module 13 · Student guide", "current": false}, {"href": "m13-notes.html", "label": "Module 13 · Teaching notes", "current": false}, {"href": "m13-test.html", "label": "Module 13 · Test", "current": false}, {"href": "m14-student.html", "label": "Module 14 · Student guide", "current": false}, {"href": "m14-notes.html", "label": "Module 14 · Teaching notes", "current": false}, {"href": "m14-test.html", "label": "Module 14 · Test", "current": false}, {"href": "m15-student.html", "label": "Module 15 · Student guide", "current": false}, {"href": "m15-notes.html", "label": "Module 15 · Teaching notes", "current": false}, {"href": "m15-test.html", "label": "Module 15 · Test", "current": false}, {"href": "u02-gap.html", "label": "Unit 2 · Gap analysis", "current": false}]}, {"label": "Unit 3 · National Income and Price Determination", "items": [{"href": "m16-student.html", "label": "Module 16 · Student guide", "current": false}, {"href": "m16-notes.html", "label": "Module 16 · Teaching notes", "current": false}, {"href": "m16-lecture.html", "label": "Module 16 · Lecture", "current": false}, {"href": "m16-test.html", "label": "Module 16 · Test", "current": false}, {"href": "m17-student.html", "label": "Module 17 · Student guide", "current": false}, {"href": "m17-notes.html", "label": "Module 17 · Teaching notes", "current": false}, {"href": "m17-test.html", "label": "Module 17 · Test", "current": false}, {"href": "m18-student.html", "label": "Module 18 · Student guide", "current": false}, {"href": "m18-notes.html", "label": "Module 18 · Teaching notes", "current": false}, {"href": "m18-test.html", "label": "Module 18 · Test", "current": false}, {"href": "m19-student.html", "label": "Module 19 · Student guide", "current": false}, {"href": "m19-notes.html", "label": "Module 19 · Teaching notes", "current": false}, {"href": "m19-test.html", "label": "Module 19 · Test", "current": false}, {"href": "m20-student.html", "label": "Module 20 · Student guide", "current": false}, {"href": "m20-notes.html", "label": "Module 20 · Teaching notes", "current": false}, {"href": "m20-test.html", "label": "Module 20 · Test", "current": false}, {"href": "m21-student.html", "label": "Module 21 · Fiscal Policy and the Multiplier", "current": false}, {"href": "m21-summary.html", "label": "Module 21 · Summary", "current": false}, {"href": "m21-notes.html", "label": "Module 21 · Teaching notes", "current": false}, {"href": "m21-test.html", "label": "Module 21 · Test", "current": false}, {"label": "Unit 3 · Gap analysis", "planned": true}]}, {"label": "Unit 4 · Financial Sector", "items": [{"href": "m22-student.html", "label": "Module 22 · Saving, Investment, and the Financial System", "current": true}, {"href": "m22-summary.html", "label": "Module 22 · Summary", "current": false}, {"href": "m22-lab.html", "label": "Module 22 · Lab", "current": false}, {"href": "m22-notes.html", "label": "Module 22 · Teaching notes", "current": false}, {"href": "m22-test.html", "label": "Module 22 · Test", "current": false}, {"label": "Module 23 · Definition and Measurement of Money", "planned": true}, {"label": "Module 24 · The Time Value of Money", "planned": true}, {"label": "Module 25 · Banking and Money Creation", "planned": true}, {"label": "Module 26 · The Federal Reserve System", "planned": true}, {"label": "Module 27 · The Federal Reserve: Monetary Policy", "planned": true}, {"label": "Module 28 · The Money Market", "planned": true}, {"label": "Module 29 · The Market for Loanable Funds", "planned": true}, {"label": "Unit 4 · Gap analysis", "planned": true}]}, {"label": "Unit 5 · Long-Run Consequences of Stabilization Policies", "items": [{"label": "Module 30 · Deficits and the Public Debt", "planned": true}, {"label": "Module 31 · Monetary Policy and the Interest Rate", "planned": true}, {"label": "Module 32 · Money, Output and Prices in the Long Run", "planned": true}, {"label": "Module 33 · Types of Inflation, Disinflation and Deflation", "planned": true}, {"href": "m34-student.html", "label": "Module 34 · Student guide", "current": false}, {"href": "m34-notes.html", "label": "Module 34 · Teaching notes", "current": false}, {"href": "m34-test.html", "label": "Module 34 · Test", "current": false}, {"label": "Modules 35–36 · Macroeconomic Schools of Thought", "planned": true}, {"label": "Modules 37–40 · Economic Growth", "planned": true}, {"label": "Unit 5 · Gap analysis", "planned": true}]}, {"label": "Unit 6 · Open Economy: International Trade and Finance", "items": [{"label": "Module 41 · Capital Flows and the Balance of Payments", "planned": true}, {"label": "Module 42 · The Foreign Exchange Market", "planned": true}, {"label": "Module 43 · Exchange Rate Policy", "planned": true}, {"label": "Modules 44–45 · Exchange Rates and Macroeconomic Policy", "planned": true}, {"label": "Unit 6 · Gap analysis", "planned": true}]}, {"label": "Practice exams", "items": [{"href": "practice-exam-units-1-2.html", "label": "Units 1–2 · Practice exam", "current": false}, {"label": "Units 3–4 · Practice exam", "planned": true}, {"label": "Units 5–6 · Practice exam", "planned": true}, {"label": "Full course · Practice exam", "planned": true}]}, {"label": "Interactive", "items": [{"label": "AD–AS explorer", "planned": true}, {"label": "Labour market rates", "planned": true}, {"label": "Money market and money creation", "planned": true}]}], "prev": {"href": "m21-test.html", "label": "Module 21 · Test"}, "next": {"href": "m22-summary.html", "label": "Module 22 · Summary"}, "variants": [{"href": "m22-student.html", "label": "Student", "current": true}, {"href": "m22-summary.html", "label": "Summary", "current": false}, {"href": "m22-lab.html", "label": "Lab", "current": false}, {"href": "m22-notes.html", "label": "Notes", "current": false}, {"href": "m22-test.html", "label": "Test", "current": false}]};</script>
+<script src="assets/course.js"></script>
+</body>
+</html>

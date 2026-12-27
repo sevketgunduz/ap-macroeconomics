@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 22 · Summary · AP Macroeconomics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/course.css">
+<style>.page .bar{position:static;background:none;backdrop-filter:none}.page .bar-in{max-width:none;padding-inline:0}.page .wrap{max-width:none;padding-inline:0;padding-block:0 24px}.page .masthead{padding-block:10px 24px}</style></head>
+<body>
+<main class="page">
+<style>
+
+
+:root{
+  --paper:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef1f6;
+  --ink:#15181f;
+  --ink-2:#4d5566;
+  --ink-3:#737c8e;
+  --rule:#d6dae2;
+  --rule-strong:#b3bac7;
+  --accent:#1d4e89;
+  --accent-soft:#e6edf7;
+  --down:#a3372a;
+  --down-soft:#fbeeeb;
+  --up:#1a6b55;
+  --up-soft:#e6f2ee;
+  --flag:#7a5310;
+  --flag-soft:#f8f0e0;
+  --shadow:0 1px 2px rgba(21,24,31,.06), 0 8px 24px rgba(21,24,31,.05);
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1218;
+    --surface:#171b23;
+    --surface-2:#1e232d;
+    --ink:#e8ebf1;
+    --ink-2:#a3adc0;
+    --ink-3:#7e8799;
+    --rule:#2c323d;
+    --rule-strong:#3c4351;
+    --accent:#7dabe2;
+    --accent-soft:#1a2634;
+    --down:#e5907f;
+    --down-soft:#2a1d1a;
+    --up:#6cc4a7;
+    --up-soft:#16291f;
+    --flag:#d8b169;
+    --flag-soft:#2a2418;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1218;
+  --surface:#171b23;
+  --surface-2:#1e232d;
+  --ink:#e8ebf1;
+  --ink-2:#a3adc0;
+  --ink-3:#7e8799;
+  --rule:#2c323d;
+  --rule-strong:#3c4351;
+  --accent:#7dabe2;
+  --accent-soft:#1a2634;
+  --down:#e5907f;
+  --down-soft:#2a1d1a;
+  --up:#6cc4a7;
+  --up-soft:#16291f;
+  --flag:#d8b169;
+  --flag-soft:#2a2418;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.65;
+  margin:0;
+}
+.wrap{max-width:820px;margin:0 auto;padding-inline:18px;padding-block:0 72px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:40;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.bar-in{
+  max-width:820px;margin:0 auto;padding-inline:18px;
+  display:flex;align-items:center;gap:14px;min-height:50px;flex-wrap:wrap;
+}
+.bar-title{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.progress{flex:1 1 140px;min-width:120px;display:flex;align-items:center;gap:9px}
+.progress-track{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.progress-num{font-family:var(--mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar button{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:5px 10px;border-radius:4px;cursor:pointer;
+}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- masthead ---------- */
+.masthead{padding-block:40px 28px;border-bottom:2px solid var(--ink)}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 12px;
+}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(30px,6.4vw,44px);
+  line-height:1.1;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em;
+}
+.standfirst{font-size:17.5px;color:var(--ink-2);margin:0;max-width:62ch}
+.source-line{
+  font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:18px;
+  display:flex;gap:6px 18px;flex-wrap:wrap;
+}
+
+h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(21px,3.8vw,26px);
+  line-height:1.25;margin:0 0 10px;text-wrap:balance;
+}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:26px 0 8px;letter-spacing:.01em}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.section{padding-block:34px 4px}
+
+.kicker{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 8px;
+}
+
+/* ---------- entries ---------- */
+.entry{padding-block:34px 10px;border-top:1px solid var(--rule)}
+.entry-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.entry-num{
+  font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.entry h2{margin:0;flex:1 1 auto;min-width:0}
+.mark{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;white-space:nowrap;
+}
+.mark.exam{background:var(--accent-soft);color:var(--accent)}
+.mark.bg{background:var(--surface-2);color:var(--ink-3)}
+.defn{
+  background:var(--surface);border-left:3px solid var(--accent);
+  padding:14px 16px;border-radius:0 5px 5px 0;margin:14px 0 16px;box-shadow:var(--shadow);
+}
+.defn p{margin:0}
+.defn .lbl{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.reading{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:-6px 0 16px}
+
+.watch{
+  background:var(--down-soft);border:1px solid color-mix(in srgb, var(--down) 28%, transparent);
+  border-radius:5px;padding:13px 16px;margin:18px 0;
+}
+.watch p{margin:0;font-size:15.3px}
+.watch b{color:var(--down)}
+
+.notinbook{
+  background:var(--flag-soft);border:1px dashed color-mix(in srgb, var(--flag) 48%, transparent);
+  border-radius:5px;padding:13px 16px;margin:16px 0;
+}
+.notinbook p{margin:0;font-size:15.3px}
+.notinbook b{color:var(--flag)}
+
+.examples{margin:18px 0;display:flex;flex-direction:column;gap:12px}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.ex-n{
+  font-family:var(--mono);font-size:11px;font-weight:600;color:var(--ink-3);
+  border:1px solid var(--rule-strong);border-radius:3px;padding:1px 6px;margin-top:3px;white-space:nowrap;
+}
+.ex p{margin:0;font-size:15.3px}
+.ex .who{font-weight:600;color:var(--ink)}
+
+.connects{font-size:15.3px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:12px;margin-top:6px}
+.connects b{color:var(--ink)}
+
+/* ---------- check yourself ---------- */
+.check{margin:20px 0 6px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.check > .lbl{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);display:block;margin-bottom:10px;
+}
+.q{margin-bottom:12px}
+.q:last-child{margin-bottom:0}
+.q > p{margin:0 0 7px;font-size:15.3px}
+.q .qn{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:13.5px;margin-right:4px}
+details.reveal{border-top:1px dashed var(--rule)}
+details.reveal > summary{
+  list-style:none;cursor:pointer;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:7px 0 0;
+}
+details.reveal > summary::-webkit-details-marker{display:none}
+details.reveal > summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.reveal[open] > summary::before{content:"▾ "}
+details.reveal > summary:hover{text-decoration:underline}
+details.reveal .ans{font-size:15.3px;color:var(--ink-2);padding:6px 0 4px}
+details.reveal .ans p{margin:0 0 8px}
+details.reveal .ans p:last-child{margin:0}
+
+.got{
+  display:flex;align-items:center;gap:8px;margin-top:16px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+  cursor:pointer;user-select:none;
+}
+.got input{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:18px 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);background:var(--surface-2);font-weight:600;
+}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.tight td,.tight th{padding:8px 12px;font-size:14.5px}
+
+/* ---------- widgets ---------- */
+.widget{
+  background:var(--surface);border:1px solid var(--rule-strong);border-radius:8px;
+  padding:18px;margin:26px 0;box-shadow:var(--shadow);
+}
+.widget-title{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 4px;
+}
+.widget h3{margin-top:0}
+.widget-note{font-size:14.5px;color:var(--ink-2);margin:12px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1218}
+
+.cyclefig{width:100%;height:auto;display:block;overflow:visible}
+.figcap{font-size:14.5px;color:var(--ink-2);margin:10px 0 0;min-height:3em}
+.figcap b{color:var(--ink)}
+
+.svg-dim{opacity:.22;transition:opacity .2s}
+.svg-lit{opacity:1;transition:opacity .2s}
+
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:14px 0}
+.field label{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.field input[type=number]{
+  width:100%;font-family:var(--mono);font-size:16px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:5px;background:var(--paper);color:var(--ink);
+}
+.field input[type=range]{width:100%;accent-color:var(--accent)}
+.field input:focus-visible,.chip:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}
+.ro{background:var(--surface-2);padding:12px 14px}
+.ro .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:3px}
+.ro .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ro .v.hl{color:var(--accent)}
+
+/* ---------- quiz ---------- */
+.mcq{border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}
+.mcq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.mcq .stem{font-size:15.6px;margin:0 0 12px}
+.mcq .stem .qn{font-family:var(--mono);font-weight:600;color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  font-family:var(--sans);font-size:15.2px;line-height:1.5;color:var(--ink);
+  background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 13px;cursor:pointer;transition:border-color .15s,background .15s;
+}
+.opt:hover{border-color:var(--accent)}
+.opt .ltr{font-family:var(--mono);font-weight:600;color:var(--ink-3);flex:0 0 auto}
+.opt .why{display:block;font-size:14.3px;color:var(--ink-2);margin-top:6px}
+.opt[data-state="right"]{border-color:var(--up);background:var(--up-soft)}
+.opt[data-state="right"] .ltr{color:var(--up)}
+.opt[data-state="wrong"]{border-color:var(--down);background:var(--down-soft)}
+.opt[data-state="wrong"] .ltr{color:var(--down)}
+.opt[disabled]{cursor:default}
+.score{
+  font-family:var(--mono);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--rule-strong);border-radius:6px;padding:11px 14px;margin-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;
+}
+.score b{color:var(--ink);font-size:15px}
+
+.frq{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:15px 17px;margin:16px 0}
+.frq .stem{margin:0 0 6px;font-size:15.6px}
+.frq .pts{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rubric{margin:8px 0 0;padding:0;list-style:none}
+.rubric li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:7px 0;border-top:1px dotted var(--rule);font-size:15.2px}
+.rubric li .pt{font-family:var(--mono);font-size:11.5px;color:var(--up);white-space:nowrap;padding-top:3px}
+
+.closing{background:var(--accent-soft);border-radius:8px;padding:20px 22px;margin-top:28px}
+.closing h2{margin-top:0}
+.closing ol{margin:0;padding-left:20px}
+.closing li{margin-bottom:10px;font-size:15.5px}
+.closing li:last-child{margin-bottom:0}
+
+.toc{columns:2 220px;column-gap:26px;margin:16px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc .n{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.toc .m{font-size:11px;color:var(--ink-3);margin-left:5px}
+
+.footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media print{
+  .bar,.got,.chips{display:none}
+  body{background:#fff}
+  details.reveal > *{display:block!important}
+  .entry{break-inside:avoid-page}
+}
+@media (max-width:520px){
+  .toc{columns:1}
+  .ro .v{font-size:19px}
+}
+
+/* ---------- Module 3 supplement ---------- */
+.mark.flag{background:var(--flag-soft);color:var(--flag)}
+.ppc-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.ppc-wrap{grid-template-columns:1fr 210px}}
+.ppc-svg{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px;cursor:crosshair;touch-action:none}
+.ppc-side{display:flex;flex-direction:column;gap:10px}
+.status{font-family:var(--mono);font-size:12.5px;padding:9px 11px;border-radius:5px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);line-height:1.45}
+.status[data-s="on"]{border-color:color-mix(in srgb,var(--up) 45%,transparent);background:var(--up-soft);color:var(--up)}
+.status[data-s="in"]{border-color:var(--rule-strong);color:var(--ink-2)}
+.status[data-s="out"]{border-color:color-mix(in srgb,var(--down) 45%,transparent);background:var(--down-soft);color:var(--down)}
+.ppc-legend{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.6}
+.ppc-legend b{color:var(--ink-2);font-weight:600}
+.chips.tight{gap:6px}
+.tbl{overflow-x:auto;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0}
+.sumtable th,.sumtable td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+.sumtable th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.sumtable td.mk{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--accent)}
+.sumtable td.mk.bgm{color:var(--ink-3)}
+.sumtable td.mk.flagm{color:var(--flag)}
+.final{background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.final ol{margin:0;padding-left:20px}
+.final li{margin:0 0 9px}
+.final li:last-child{margin-bottom:0}
+
+/* ---------- PPC explorer svg ---------- */
+.ppc-svg .ax{stroke:var(--ink);stroke-width:1.6}
+.ppc-svg .tick{stroke:var(--ink-3);stroke-width:1.1}
+.ppc-svg .tl{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ppc-svg .al{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.ppc-svg .curve{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.ppc-svg .ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.8;stroke-dasharray:6 5}
+.ppc-svg .cl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.ppc-svg .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.ppc-svg .pt{stroke:var(--surface);stroke-width:2}
+.ppc-svg .pt-on{fill:var(--up)}
+.ppc-svg .pt-in{fill:var(--ink-3)}
+.ppc-svg .pt-out{fill:var(--down)}
+
+
+/* ---------- Module 4 supplement ---------- */
+.two-panel{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (min-width:640px){.ca-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ca-grid .field{display:flex;flex-direction:column;gap:5px}
+.ca-grid .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.ca-grid .field b{color:var(--ink-2);font-weight:600;text-transform:none;letter-spacing:0}
+.ca-grid input{font-family:var(--mono);font-size:15px;padding:7px 9px;width:100%;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.ca-grid input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.catab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px}
+.catab th,.catab td{border-bottom:1px solid var(--rule);padding:7px 9px;text-align:left}
+.catab th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600}
+.catab td.v{font-family:var(--mono);color:var(--ink)}
+.catab td.win{font-family:var(--mono);color:var(--up);font-weight:600}
+.dealrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 12px}
+.dealrow .field{display:flex;flex-direction:column;gap:5px;min-width:190px;flex:1}
+.dealrow .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.dealrow input{font-family:var(--mono);font-size:16px;padding:8px 10px;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.line-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.line-svg g[hidden]{display:none}
+.line-svg .band{fill:var(--up-soft);stroke:none}
+.line-svg .axl{stroke:var(--ink);stroke-width:1.6}
+.line-svg .tk{stroke:var(--ink-3);stroke-width:1.1}
+.line-svg .tlb{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.line-svg .edge{stroke:var(--up);stroke-width:2}
+.line-svg .edgel{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--up)}
+.line-svg .prop{stroke:var(--accent);stroke-width:2.4}
+.line-svg .propbad{stroke:var(--down);stroke-width:2.4}
+.line-svg .propl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.line-svg .propl.bad{fill:var(--down)}
+.two-panel .ax{stroke:var(--ink);stroke-width:1.6}
+.two-panel .tick{stroke:var(--ink-3);stroke-width:1.1}
+.two-panel .tl{font-family:var(--mono);font-size:10.5px;fill:var(--ink-3)}
+.two-panel .al{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink-2)}
+.two-panel .ph{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.two-panel .curve{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}
+.two-panel .slope{font-family:var(--mono);font-size:11px;fill:var(--accent)}
+.two-panel .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.two-panel .pt{stroke:var(--surface);stroke-width:2}
+.two-panel .pt-on{fill:var(--ink-2)}
+.two-panel .pt-out{fill:var(--up)}
+.two-panel .ptl{font-family:var(--mono);font-size:11px;fill:var(--ink-2)}
+.two-panel .ptl.good{fill:var(--up);font-weight:600}
+
+</style>
+<style>
+/* Module 21 figures */
+.figbox{margin:14px 0 6px;padding:12px 12px 8px;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+.figbox .figt{display:block;font:700 13px var(--sans);color:var(--ink);margin:0 0 6px}
+.figbox .figcap{margin:6px 0 0}
+.m21{width:100%;height:auto;display:block}
+.m21 g[hidden]{display:none}
+.m21 .ax{stroke:var(--ink);stroke-width:1.5;fill:none}
+.m21 .gl{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.m21 .ln{stroke:var(--accent);stroke-width:3;fill:none}
+.m21 .ln2{stroke:var(--down);stroke-width:3;stroke-dasharray:8 5;fill:none}
+.m21 .ln3{stroke:var(--ink-2);stroke-width:3;fill:none}
+.m21 .ln4{stroke:var(--up);stroke-width:3;fill:none}
+.m21 .bar1{fill:var(--accent);stroke:none}
+.m21 .bar2{fill:var(--down);stroke:none}
+.m21 .bar3{fill:var(--up);stroke:none}
+.m21 .bar4{fill:var(--rule-strong);stroke:none}
+.m21 .box{fill:var(--surface-2);stroke:var(--rule-strong);stroke-width:1.5}
+.m21 .boxa{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5}
+.m21 .boxd{fill:var(--down-soft);stroke:var(--down);stroke-width:1.5}
+.m21 .boxu{fill:var(--up-soft);stroke:var(--up);stroke-width:1.5}
+.m21 .arr{stroke:var(--flag);stroke-width:2;fill:none}
+.m21 .ahd{fill:var(--flag);stroke:none}
+.m21 .pt{fill:var(--flag);stroke:var(--paper);stroke-width:2}
+.m21 .tk{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.m21 .rl{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink)}
+.m21 .cl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink)}
+.m21 .vl{font-family:var(--mono);font-size:11px;font-weight:600;fill:var(--ink)}
+.m21 .sm{font-family:var(--sans);font-size:11.5px;fill:var(--ink-2)}
+
+.toc{margin:10px 0 4px;padding-left:20px}
+.sec details.reveal summary{text-transform:none;letter-spacing:0;font:600 14px var(--sans);padding:8px 12px}
+.toc li{margin:2px 0}
+.sec h2 .secn{font-family:var(--mono);color:var(--accent);margin-right:10px}
+.key{margin:12px 0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 6px 6px 0}
+.key b.k{display:block;font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.key p{margin:0}
+.formula{margin:12px 0;text-align:center;font:600 16px var(--mono);padding:10px;border:1px dashed var(--rule-strong);border-radius:6px}
+.trap{margin:12px 0;padding:10px 14px;border-left:4px solid var(--flag);background:var(--flag-soft);border-radius:0 6px 6px 0}
+</style>
+
+<div class="wrap">
+<p class="eyebrow">AP Macroeconomics &middot; Unit 4 &middot; Module 22 summary</p>
+  <h1>Saving, Investment, and the Financial System</h1>
+  <p class="standfirst">The whole module on one page, for quick revision: six short sections, 17 figures, and a
+  quick check at the end of each idea.</p>
+<section class="section">
+  <h2>In this summary</h2>
+  <ol class="toc"><li><a href="#s1">Savings pay for investment</a></li><li><a href="#s2">Private, public and national savings</a></li><li><a href="#s3">The open economy</a></li><li><a href="#s4">The financial system</a></li><li><a href="#s5">Bonds, stocks and money compared</a></li><li><a href="#s6">When interest rates change</a></li><li><a href="#sheet">Everything on one table</a></li></ol>
+</section>
+
+<section class="section sec" id="s1">
+<h2><span class="secn">22.1</span>Savings pay for investment</h2>
+<p><b>Investment spending</b> is spending on new physical capital. Somebody must have saved to pay for it. For the whole economy, savings and investment spending are <b>always equal</b>: this is an accounting identity, not a theory.</p>
+<figure class="figbox"><span class="figt">Figure 22.1 &middot; Is it investment spending?</span><svg class="m21" viewBox="0 0 720 200" role="img" aria-label="Buying a new machine is investment spending; buying shares is not"><defs><marker id="m22r1-buyinganewmachineisinves" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxu" x="16.0" y="26.0" width="214.0" height="62.0" rx="8"></rect><text class="cl" x="123.0" y="53.0" text-anchor="middle">Investment spending</text><text class="sm" x="123.0" y="69.0" text-anchor="middle">a firm buys new capital</text><rect class="boxa" x="16.0" y="122.0" width="214.0" height="62.0" rx="8"></rect><text class="cl" x="123.0" y="149.0" text-anchor="middle">Buying a financial asset</text><text class="sm" x="123.0" y="165.0" text-anchor="middle">a household buys shares</text><path class="arr" d="M230.0 57.0 L296.0 57.0" marker-end="url(#m22r1-buyinganewmachineisinves)"></path><path class="arr" d="M230.0 153.0 L296.0 153.0" marker-end="url(#m22r1-buyinganewmachineisinves)"></path><rect class="box" x="302.0" y="26.0" width="190.0" height="62.0" rx="8"></rect><text class="cl" x="397.0" y="53.0" text-anchor="middle">New machine</text><text class="sm" x="397.0" y="69.0" text-anchor="middle">new factory, new house</text><rect class="box" x="302.0" y="122.0" width="190.0" height="62.0" rx="8"></rect><text class="cl" x="397.0" y="149.0" text-anchor="middle">A paper claim</text><text class="sm" x="397.0" y="165.0" text-anchor="middle">ownership changes hands</text><path class="arr" d="M492.0 57.0 L548.0 57.0" marker-end="url(#m22r1-buyinganewmachineisinves)"></path><path class="arr" d="M492.0 153.0 L548.0 153.0" marker-end="url(#m22r1-buyinganewmachineisinves)"></path><rect class="boxu" x="554.0" y="26.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="629.0" y="53.0" text-anchor="middle">Counted in I</text><text class="sm" x="629.0" y="69.0" text-anchor="middle">physical capital rises</text><rect class="boxd" x="554.0" y="122.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="629.0" y="149.0" text-anchor="middle">Not in I</text><text class="sm" x="629.0" y="165.0" text-anchor="middle">it is saving</text></svg><p class="figcap">Look for a new machine or building.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.2 &middot; Income and spending</span><svg class="m21" viewBox="0 0 720 186" role="img" aria-label="Income and spending are equal and both contain consumer spending, so savings equal investment"><defs><marker id="m22r2-incomeandspendingareequa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">One economy, no government, no trade ($ billions)</text><text class="cl" x="20.0" y="66.0" text-anchor="start">Total income</text><rect class="box" x="170.0" y="40.0" width="350.0" height="42.0" rx="0"></rect><rect class="bar1" x="520.0" y="40.0" width="150.0" height="42.0" rx="0"></rect><text class="rl" x="345.0" y="66.0" text-anchor="middle">Consumer spending 700</text><text class="vl" x="678.0" y="66.0" text-anchor="start">300</text><text class="cl" x="20.0" y="130.0" text-anchor="start">Total spending</text><rect class="box" x="170.0" y="104.0" width="350.0" height="42.0" rx="0"></rect><rect class="bar3" x="520.0" y="104.0" width="150.0" height="42.0" rx="0"></rect><text class="rl" x="345.0" y="130.0" text-anchor="middle">Consumer spending 700</text><text class="vl" x="678.0" y="130.0" text-anchor="start">300</text><path class="gl" d="M520.0 34.0 L520.0 156.0"></path><text class="cl" x="595.0" y="172.0" text-anchor="middle">savings = investment spending</text></svg><p class="figcap">Consumer spending is in both bars.</p></figure>
+<div class="trap"><p><b>Exam trap.</b> Buying shares, bonds or an old house is <b>not</b> investment spending. It is saving.</p></div>
+<details class="reveal"><summary>Quick check: A firm sells $5 million of bonds and builds a $5 million plant. Investment spending?</summary><div class="ans"><p><b>$5 million</b>: the plant. The bonds only pay for it.</p></div></details>
+</section>
+
+<section class="section sec" id="s2">
+<h2><span class="secn">22.2</span>Private, public and national savings</h2>
+<p>Households and firms save what is left after net taxes and consumption. The government saves when it has a budget surplus, and dissaves when it has a deficit.</p>
+<div class="formula">private savings = GDP &minus; T &minus; C<br>public savings = T &minus; G<br>national savings = GDP &minus; C &minus; G</div>
+<figure class="figbox"><span class="figt">Figure 22.3 &middot; Private savings</span><svg class="m21" viewBox="0 0 720 150" role="img" aria-label="Private savings are what is left of income after net taxes and consumption"><defs><marker id="m22r3-privatesavingsarewhatisl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">GDP (income) = $1,000 billion</text><rect class="bar4" x="20.0" y="38.0" width="136.0" height="40.0" rx="0"></rect><text class="sm" x="88.0" y="96.0" text-anchor="middle">Net taxes 200</text><rect class="box" x="156.0" y="38.0" width="442.0" height="40.0" rx="0"></rect><text class="sm" x="377.0" y="96.0" text-anchor="middle">Consumption 650</text><rect class="bar1" x="598.0" y="38.0" width="102.0" height="40.0" rx="0"></rect><text class="sm" x="649.0" y="96.0" text-anchor="middle">Private savings 150</text><path class="ax" d="M156.0 118.0 L700.0 118.0"></path><text class="cl" x="428.0" y="136.0" text-anchor="middle">Disposable income 800</text></svg><p class="figcap">What is left of income.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.4 &middot; The government&rsquo;s budget</span><svg class="m21" viewBox="0 0 720 246" role="img" aria-label="Public savings are negative in a budget deficit, zero when balanced and positive in a surplus"><defs><marker id="m22r4-publicsavingsarenegative" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M30.0 200.0 L700.0 200.0"></path><rect class="bar1" x="60.0" y="100.0" width="54.0" height="100.0" rx="3"></rect><text class="vl" x="87.0" y="94.0" text-anchor="middle">T 200</text><rect class="bar4" x="120.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="147.0" y="69.0" text-anchor="middle">G 250</text><text class="cl" x="117.0" y="218.0" text-anchor="middle">Deficit</text><text class="sm" x="117.0" y="235.0" text-anchor="middle">public savings = &#8722;50</text><rect class="bar1" x="280.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="307.0" y="69.0" text-anchor="middle">T 250</text><rect class="bar4" x="340.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="367.0" y="69.0" text-anchor="middle">G 250</text><text class="cl" x="337.0" y="218.0" text-anchor="middle">Balanced</text><text class="sm" x="337.0" y="235.0" text-anchor="middle">public savings = 0</text><rect class="bar1" x="500.0" y="60.0" width="54.0" height="140.0" rx="3"></rect><text class="vl" x="527.0" y="54.0" text-anchor="middle">T 280</text><rect class="bar4" x="560.0" y="75.0" width="54.0" height="125.0" rx="3"></rect><text class="vl" x="587.0" y="69.0" text-anchor="middle">G 250</text><text class="cl" x="557.0" y="218.0" text-anchor="middle">Surplus</text><text class="sm" x="557.0" y="235.0" text-anchor="middle">public savings = +30</text><text class="sm" x="30.0" y="22.0" text-anchor="start">T = net taxes, G = government purchases ($ billions)</text></svg><p class="figcap">Deficit, balance, surplus.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.5 &middot; Closed economy</span><svg class="m21" viewBox="0 0 720 264" role="img" aria-label="Private savings of 150 less a budget deficit of 50 leave national savings of 100, equal to investment"><defs><marker id="m22r5-privatesavingsof150lessa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">Closed economy: national savings = investment ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="92.7" width="193.3" height="143.3" rx="2"></rect><text class="vl" x="136.7" y="85.7" text-anchor="middle">150</text><text class="tk" x="136.7" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M233.3 92.7 L273.3 92.7"></path><rect class="bar2" x="273.3" y="92.7" width="193.3" height="47.8" rx="2"></rect><text class="vl" x="370.0" y="85.7" text-anchor="middle">&#8722;50</text><text class="tk" x="370.0" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M466.7 140.4 L506.7 140.4"></path><rect class="bar4" x="506.7" y="140.4" width="193.3" height="95.6" rx="2"></rect><text class="vl" x="603.3" y="133.4" text-anchor="middle">100</text><text class="tk" x="603.3" y="253.0" text-anchor="middle">Investment</text></svg><p class="figcap">The deficit uses up a third of private savings.</p></figure>
+<div class="key"><b class="k">Key idea</b><p>In a closed economy <b>investment = national savings</b>.</p></div>
+<details class="reveal"><summary>Quick check: Private savings $90bn, budget deficit $25bn, closed economy. Investment?</summary><div class="ans"><p>90 &minus; 25 = <b>$65 billion</b>.</p></div></details>
+</section>
+
+<section class="section sec" id="s3">
+<h2><span class="secn">22.3</span>The open economy</h2>
+<p>Savings cross borders. <b>Net capital inflow (NCI)</b> is the funds that flow in minus the funds that flow out. It equals imports minus exports.</p>
+<div class="formula">investment = national savings + NCI<br>NCI = imports &minus; exports</div>
+<figure class="figbox"><span class="figt">Figure 22.6 &middot; Why imports minus exports</span><svg class="m21" viewBox="0 0 720 204" role="img" aria-label="Imports of 140 and exports of 100 mean a net capital inflow of 40"><defs><marker id="m22r6-importsof140andexportsof" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxd" x="20.0" y="46.0" width="200.0" height="62.0" rx="8"></rect><text class="cl" x="120.0" y="73.0" text-anchor="middle">Our imports: $140 bn</text><text class="sm" x="120.0" y="89.0" text-anchor="middle">we pay foreigners</text><rect class="boxu" x="20.0" y="128.0" width="200.0" height="62.0" rx="8"></rect><text class="cl" x="120.0" y="155.0" text-anchor="middle">Our exports: $100 bn</text><text class="sm" x="120.0" y="171.0" text-anchor="middle">foreigners pay us</text><path class="arr" d="M220.0 77.0 L288.0 104.0" marker-end="url(#m22r6-importsof140andexportsof)"></path><path class="arr" d="M220.0 159.0 L288.0 132.0" marker-end="url(#m22r6-importsof140andexportsof)"></path><rect class="box" x="294.0" y="84.0" width="180.0" height="68.0" rx="8"></rect><text class="cl" x="384.0" y="114.0" text-anchor="middle">Shortfall: $40 bn</text><text class="sm" x="384.0" y="130.0" text-anchor="middle">imports &#8722; exports</text><path class="arr" d="M474.0 118.0 L530.0 118.0" marker-end="url(#m22r6-importsof140andexportsof)"></path><rect class="boxa" x="536.0" y="76.0" width="168.0" height="84.0" rx="8"></rect><text class="cl" x="620.0" y="106.0" text-anchor="middle">Net capital inflow</text><text class="sm" x="620.0" y="122.0" text-anchor="middle">$40 bn</text><text class="sm" x="620.0" y="138.0" text-anchor="middle">foreign savings lent to us</text><text class="cl" x="20.0" y="24.0" text-anchor="start">A country that buys more than it sells must borrow the difference</text></svg><p class="figcap">We borrow what we do not pay for with exports.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.7 &middot; Two sources of funds</span><svg class="m21" viewBox="0 0 720 264" role="img" aria-label="National savings of 100 plus a net capital inflow of 40 pay for investment of 140"><defs><marker id="m22r7-nationalsavingsof100plus" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">Open economy: investment = national savings + NCI ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="92.7" width="135.0" height="143.3" rx="2"></rect><text class="vl" x="107.5" y="85.7" text-anchor="middle">150</text><text class="tk" x="107.5" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M175.0 92.7 L215.0 92.7"></path><rect class="bar2" x="215.0" y="92.7" width="135.0" height="47.8" rx="2"></rect><text class="vl" x="282.5" y="85.7" text-anchor="middle">&#8722;50</text><text class="tk" x="282.5" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M350.0 140.4 L390.0 140.4"></path><rect class="bar3" x="390.0" y="102.2" width="135.0" height="38.2" rx="2"></rect><text class="vl" x="457.5" y="95.2" text-anchor="middle">+40</text><text class="tk" x="457.5" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M525.0 102.2 L565.0 102.2"></path><rect class="bar4" x="565.0" y="102.2" width="135.0" height="133.8" rx="2"></rect><text class="vl" x="632.5" y="95.2" text-anchor="middle">140</text><text class="tk" x="632.5" y="253.0" text-anchor="middle">Investment</text></svg><p class="figcap">Foreign savings are added.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.8 &middot; United States, 2008</span><svg class="m21" viewBox="0 0 720 264" role="img" aria-label="United States 2008: the sources add up to 2,530.9 and investment was 2,632, a discrepancy of 101.1"><defs><marker id="m22r8-unitedstates2008thesourc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="22.0" text-anchor="start">United States, 2008 ($ billions)</text><path class="ax" d="M20.0 236.0 L700.0 236.0"></path><rect class="bar1" x="40.0" y="92.3" width="100.0" height="143.7" rx="2"></rect><text class="vl" x="90.0" y="85.3" text-anchor="middle">2,506.9</text><text class="tk" x="90.0" y="253.0" text-anchor="middle">Private savings</text><path class="gl" d="M140.0 92.3 L180.0 92.3"></path><rect class="bar2" x="180.0" y="92.3" width="100.0" height="39.2" rx="2"></rect><text class="vl" x="230.0" y="85.3" text-anchor="middle">&#8722;683</text><text class="tk" x="230.0" y="253.0" text-anchor="middle">Public savings</text><path class="gl" d="M280.0 131.4 L320.0 131.4"></path><rect class="bar3" x="320.0" y="90.9" width="100.0" height="40.5" rx="2"></rect><text class="vl" x="370.0" y="83.9" text-anchor="middle">+707</text><text class="tk" x="370.0" y="253.0" text-anchor="middle">Net capital inflow</text><path class="gl" d="M420.0 90.9 L460.0 90.9"></path><rect class="bar3" x="460.0" y="85.1" width="100.0" height="5.8" rx="2"></rect><text class="vl" x="510.0" y="78.1" text-anchor="middle">+101.1</text><text class="tk" x="510.0" y="253.0" text-anchor="middle">Discrepancy</text><path class="gl" d="M560.0 85.1 L600.0 85.1"></path><rect class="bar4" x="600.0" y="85.1" width="100.0" height="150.9" rx="2"></rect><text class="vl" x="650.0" y="78.1" text-anchor="middle">2,632</text><text class="tk" x="650.0" y="253.0" text-anchor="middle">Investment</text></svg><p class="figcap">The discrepancy is an error in the data.</p></figure>
+<div class="trap"><p><b>Exam trap.</b> NCI has the <b>opposite sign</b> to net exports. A trade deficit means a positive NCI.</p></div>
+<details class="reveal"><summary>Quick check: National savings $180bn, exports $70bn, imports $50bn. Investment?</summary><div class="ans"><p>NCI = 50 &minus; 70 = &minus;20, so investment = <b>$160 billion</b>.</p></div></details>
+</section>
+
+<section class="section sec" id="s4">
+<h2><span class="secn">22.4</span>The financial system</h2>
+<p>Banks and markets bring savers and borrowers together. They reduce <b>transaction costs</b>, reduce <b>risk</b> and provide <b>liquidity</b>. The names of the intermediaries are background.</p>
+<figure class="figbox"><span class="figt">Figure 22.9 &middot; Transaction costs</span><svg class="m21" viewBox="0 0 720 168" role="img" aria-label="Ten thousand separate loans cost 20 million dollars to arrange; one bond issue costs 1 million"><defs><marker id="m22r9-tenthousandseparateloans" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Cost of borrowing $1 billion (illustrative)</text><text class="rl" x="20.0" y="60.0" text-anchor="start">10,000 separate loans</text><text class="sm" x="20.0" y="78.0" text-anchor="start">$2,000 of paperwork each</text><rect class="bar2" x="210.0" y="48.0" width="420.0" height="28.0" rx="3"></rect><text class="vl" x="638.0" y="67.0" text-anchor="start">$20 million</text><text class="rl" x="20.0" y="122.0" text-anchor="start">One bond issue</text><text class="sm" x="20.0" y="140.0" text-anchor="start">one contract, many buyers</text><rect class="bar3" x="210.0" y="110.0" width="21.0" height="28.0" rx="3"></rect><text class="vl" x="239.0" y="129.0" text-anchor="start">$1 million</text></svg><p class="figcap">One deal instead of thousands.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.10 &middot; Diversification</span><svg class="m21" viewBox="0 0 720 166" role="img" aria-label="Spreading 1,000 dollars over ten companies turns a total loss into a loss of 100 dollars"><defs><marker id="m22r10-spreading1000dollarsover" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">All $1,000 in one company</text><text class="cl" x="380.0" y="24.0" text-anchor="start">$100 in each of ten companies</text><rect class="boxd" x="20.0" y="40.0" width="300.0" height="92.0" rx="6"></rect><text class="rl" x="170.0" y="82.0" text-anchor="middle">that company fails</text><text class="vl" x="170.0" y="102.0" text-anchor="middle">you lose $1,000</text><rect class="boxu" x="380.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="408.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="444.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="472.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="508.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="536.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="572.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="600.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="636.0" y="40.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="664.0" y="66.0" text-anchor="middle">$100</text><rect class="boxu" x="380.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="408.0" y="114.0" text-anchor="middle">$100</text><rect class="boxu" x="444.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="472.0" y="114.0" text-anchor="middle">$100</text><rect class="boxd" x="508.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="536.0" y="114.0" text-anchor="middle">&#8722;$100</text><rect class="boxu" x="572.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="600.0" y="114.0" text-anchor="middle">$100</text><rect class="boxu" x="636.0" y="88.0" width="56.0" height="42.0" rx="5"></rect><text class="vl" x="664.0" y="114.0" text-anchor="middle">$100</text><text class="sm" x="380.0" y="154.0" text-anchor="start">one fails: you lose $100 and keep $900</text><text class="sm" x="20.0" y="154.0" text-anchor="start">nothing is left</text></svg><p class="figcap">Unrelated risks seldom go wrong together.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.11 &middot; Intermediaries</span><svg class="m21" viewBox="0 0 720 238" role="img" aria-label="Four kinds of financial intermediary stand between savers and borrowers"><defs><marker id="m22r11-fourkindsoffinancialinte" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="16.0" y="82.0" width="130.0" height="66.0" rx="8"></rect><text class="cl" x="81.0" y="111.0" text-anchor="middle">Savers</text><text class="sm" x="81.0" y="127.0" text-anchor="middle">many households</text><rect class="boxu" x="574.0" y="82.0" width="130.0" height="66.0" rx="8"></rect><text class="cl" x="639.0" y="111.0" text-anchor="middle">Borrowers</text><text class="sm" x="639.0" y="127.0" text-anchor="middle">firms, home buyers</text><rect class="box" x="240.0" y="6.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="26.0" text-anchor="middle">Mutual fund</text><text class="sm" x="360.0" y="42.0" text-anchor="middle">sells shares in a portfolio</text><path class="arr" d="M146.0 115.0 L234.0 30.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 30.0 L568.0 115.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path><rect class="box" x="240.0" y="63.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="83.0" text-anchor="middle">Pension fund</text><text class="sm" x="360.0" y="99.0" text-anchor="middle">pays income in retirement</text><path class="arr" d="M146.0 115.0 L234.0 87.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 87.0 L568.0 115.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path><rect class="box" x="240.0" y="120.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="140.0" text-anchor="middle">Life insurance company</text><text class="sm" x="360.0" y="156.0" text-anchor="middle">pays a family after a death</text><path class="arr" d="M146.0 115.0 L234.0 144.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 144.0 L568.0 115.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path><rect class="box" x="240.0" y="177.0" width="240.0" height="48.0" rx="8"></rect><text class="cl" x="360.0" y="197.0" text-anchor="middle">Bank</text><text class="sm" x="360.0" y="213.0" text-anchor="middle">takes deposits, makes loans</text><path class="arr" d="M146.0 115.0 L234.0 201.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path><path class="arr" d="M480.0 201.0 L568.0 115.0" marker-end="url(#m22r11-fourkindsoffinancialinte)"></path></svg><p class="figcap">They stand between savers and borrowers.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.12 &middot; What a bank does</span><svg class="m21" viewBox="0 0 720 196" role="img" aria-label="A bank keeps a small part of deposits as cash and lends the rest for long periods"><defs><marker id="m22r12-abankkeepsasmallpartofde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="16.0" y="60.0" width="160.0" height="66.0" rx="8"></rect><text class="cl" x="96.0" y="89.0" text-anchor="middle">Depositors</text><text class="sm" x="96.0" y="105.0" text-anchor="middle">put in $1,000</text><path class="arr" d="M176.0 93.0 L244.0 93.0" marker-end="url(#m22r12-abankkeepsasmallpartofde)"></path><rect class="box" x="250.0" y="60.0" width="180.0" height="66.0" rx="8"></rect><text class="cl" x="340.0" y="89.0" text-anchor="middle">Bank</text><text class="sm" x="340.0" y="105.0" text-anchor="middle">one pool of deposits</text><path class="arr" d="M430.0 80.0 L506.0 44.0" marker-end="url(#m22r12-abankkeepsasmallpartofde)"></path><path class="arr" d="M430.0 106.0 L506.0 146.0" marker-end="url(#m22r12-abankkeepsasmallpartofde)"></path><rect class="boxa" x="512.0" y="14.0" width="192.0" height="60.0" rx="8"></rect><text class="cl" x="608.0" y="40.0" text-anchor="middle">Cash on hand: $100</text><text class="sm" x="608.0" y="56.0" text-anchor="middle">for daily withdrawals</text><rect class="boxu" x="512.0" y="116.0" width="192.0" height="60.0" rx="8"></rect><text class="cl" x="608.0" y="142.0" text-anchor="middle">Loans: $900</text><text class="sm" x="608.0" y="158.0" text-anchor="middle">long term, illiquid</text><text class="cl" x="16.0" y="24.0" text-anchor="start">Liquid for the saver, long term for the borrower</text><text class="sm" x="16.0" y="168.0" text-anchor="start">Illustrative numbers. It works because few depositors</text><text class="sm" x="16.0" y="185.0" text-anchor="start">want their cash on the same day.</text></svg><p class="figcap">Liquid deposits pay for illiquid loans.</p></figure>
+<div class="key"><b class="k">Key idea</b><p>A <b>liquid</b> asset turns into cash quickly, without much loss of value.</p></div>
+<details class="reveal"><summary>Quick check: Is your bank deposit an asset or a liability of the bank?</summary><div class="ans"><p>A <b>liability</b>. It is your asset.</p></div></details>
+</section>
+
+<section class="section sec" id="s5">
+<h2><span class="secn">22.5</span>Bonds, stocks and money compared</h2>
+<p>A <b>bond</b> is a loan to the issuer with fixed payments. A <b>stock</b> (equity) is a share of ownership. Compare assets by <b>liquidity, rate of return and risk</b>.</p>
+<figure class="figbox"><span class="figt">Figure 22.13 &middot; Four assets, three qualities</span><svg class="m21" viewBox="0 0 720 210" role="img" aria-label="Money is the most liquid and least risky asset but earns the least; stocks are the riskiest"><defs><marker id="m22r13-moneyisthemostliquidandl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">The trade-off (a ranking, not a measurement)</text><text class="rl" x="250.0" y="52.0" text-anchor="middle">Liquidity</text><text class="rl" x="435.0" y="52.0" text-anchor="middle">Risk</text><text class="rl" x="620.0" y="52.0" text-anchor="middle">Expected rate of return</text><text class="cl" x="20.0" y="81.0" text-anchor="start">Cash</text><rect class="bar3" x="185.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="293.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="397.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="424.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="451.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="478.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="582.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="609.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="636.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="663.0" y="66.0" width="22.0" height="20.0" rx="3"></rect><text class="cl" x="20.0" y="115.0" text-anchor="start">Demand deposit</text><rect class="bar3" x="185.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="293.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="397.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="424.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="451.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="478.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="582.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="609.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="636.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="663.0" y="100.0" width="22.0" height="20.0" rx="3"></rect><text class="cl" x="20.0" y="149.0" text-anchor="start">Bonds</text><rect class="bar3" x="185.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="293.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="397.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="424.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="451.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="478.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="582.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="609.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="636.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="663.0" y="134.0" width="22.0" height="20.0" rx="3"></rect><text class="cl" x="20.0" y="183.0" text-anchor="start">Stocks</text><rect class="bar3" x="185.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="212.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="239.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar3" x="266.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="box" x="293.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="370.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="397.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="424.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="451.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar2" x="478.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="555.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="582.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="609.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="636.0" y="168.0" width="22.0" height="20.0" rx="3"></rect><rect class="bar1" x="663.0" y="168.0" width="22.0" height="20.0" rx="3"></rect></svg><p class="figcap">No asset is best at everything.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.14 &middot; Rate of return</span><svg class="m21" viewBox="0 0 720 150" role="img" aria-label="A share bought at 50, sold at 54 with a 2 dollar dividend, returns 12 percent"><defs><marker id="m22r14-ashareboughtat50soldat54" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxa" x="16.0" y="40.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="91.0" y="67.0" text-anchor="middle">Buy a share</text><text class="sm" x="91.0" y="83.0" text-anchor="middle">$50</text><path class="arr" d="M166.0 71.0 L214.0 71.0" marker-end="url(#m22r14-ashareboughtat50soldat54)"></path><rect class="box" x="220.0" y="40.0" width="180.0" height="62.0" rx="8"></rect><text class="cl" x="310.0" y="67.0" text-anchor="middle">Hold it one year</text><text class="sm" x="310.0" y="83.0" text-anchor="middle">dividend +$2</text><path class="arr" d="M400.0 71.0 L448.0 71.0" marker-end="url(#m22r14-ashareboughtat50soldat54)"></path><rect class="boxu" x="454.0" y="40.0" width="150.0" height="62.0" rx="8"></rect><text class="cl" x="529.0" y="67.0" text-anchor="middle">Sell it</text><text class="sm" x="529.0" y="83.0" text-anchor="middle">$54 (gain +$4)</text><text class="cl" x="16.0" y="24.0" text-anchor="start">Rate of return on one share</text><text class="cl" x="16.0" y="134.0" text-anchor="start">($2 dividend + $4 gain) &#247; $50 paid = 12%</text></svg><p class="figcap">Income plus price change, divided by the price paid.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.15 &middot; The past century</span><svg class="m21" viewBox="0 0 720 146" role="img" aria-label="Stocks have returned about 7 percent a year and bonds about 2 percent after inflation"><defs><marker id="m22r15-stockshavereturnedabout7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Average yearly return over the past century, after inflation</text><text class="cl" x="20.0" y="57.0" text-anchor="start">Stocks</text><text class="sm" x="20.0" y="73.0" text-anchor="start">paid last, so riskier</text><rect class="bar1" x="180.0" y="44.0" width="420.0" height="28.0" rx="3"></rect><text class="vl" x="608.0" y="63.0" text-anchor="start">about 7%</text><text class="cl" x="20.0" y="105.0" text-anchor="start">Bonds</text><text class="sm" x="20.0" y="121.0" text-anchor="start">paid first, by law</text><rect class="bar4" x="180.0" y="92.0" width="120.0" height="28.0" rx="3"></rect><text class="vl" x="308.0" y="111.0" text-anchor="start">about 2%</text></svg><p class="figcap">Bondholders are paid first; shareholders earn more on average.</p></figure>
+<div class="key"><b class="k">Key idea</b><p>The most liquid forms of money are <b>cash and demand deposits</b>.</p></div>
+<details class="reveal"><summary>Quick check: A share bought at $80 pays a $2 dividend and is sold at $86. Rate of return?</summary><div class="ans"><p>(2 + 6) &divide; 80 = <b>10%</b>.</p></div></details>
+</section>
+
+<section class="section sec" id="s6">
+<h2><span class="secn">22.6</span>When interest rates change</h2>
+<p>Two results follow from one change in the interest rate. Both are asked on the exam, and the textbook module gives neither.</p>
+<figure class="figbox"><span class="figt">Figure 22.16 &middot; The price of an old bond</span><svg class="m21" viewBox="0 0 720 300" role="img" aria-label="The price of a previously issued bond falls as the market interest rate rises"><defs><marker id="m22r16-thepriceofapreviouslyiss" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><path class="ax" d="M90 30 V250 H680"></path><text class="rl" x="20.0" y="20.0" text-anchor="start">Price of the old bond</text><text class="rl" x="680.0" y="290.0" text-anchor="end">Market interest rate on new bonds</text><text class="tk" x="82.0" y="222.0" text-anchor="end">$950</text><text class="tk" x="82.0" y="142.0" text-anchor="end">$1,000</text><text class="tk" x="82.0" y="62.0" text-anchor="end">$1,050</text><path class="ln" d="M114.0 66.4 L126.0 70.5 L138.0 74.6 L150.0 78.7 L162.0 82.8 L174.0 86.9 L186.0 90.9 L198.0 95.0 L210.0 99.0 L222.0 103.0 L234.0 106.9 L246.0 110.9 L258.0 114.8 L270.0 118.7 L282.0 122.6 L294.0 126.5 L306.0 130.3 L318.0 134.2 L330.0 138.0 L342.0 141.8 L354.0 145.6 L366.0 149.3 L378.0 153.1 L390.0 156.8 L402.0 160.5 L414.0 164.2 L426.0 167.9 L438.0 171.6 L450.0 175.2 L462.0 178.8 L474.0 182.4 L486.0 186.0 L498.0 189.6 L510.0 193.2 L522.0 196.7 L534.0 200.2 L546.0 203.8 L558.0 207.2 L570.0 210.7 L582.0 214.2 L594.0 217.6 L606.0 221.1 L618.0 224.5 L630.0 227.9 L642.0 231.3 L654.0 234.6 L666.0 238.0"></path><path class="gl" d="M186.0 90.9 L186.0 250.0"></path><path class="gl" d="M90.0 90.9 L186.0 90.9"></path><circle class="pt" cx="186.0" cy="90.9" r="5.5"></circle><text class="vl" x="196.0" y="82.9" text-anchor="start">$1,029.41</text><text class="tk" x="186.0" y="266.0" text-anchor="middle">2%</text><path class="gl" d="M330.0 138.0 L330.0 250.0"></path><path class="gl" d="M90.0 138.0 L330.0 138.0"></path><circle class="pt" cx="330.0" cy="138.0" r="5.5"></circle><text class="vl" x="340.0" y="130.0" text-anchor="start">$1,000</text><text class="tk" x="330.0" y="266.0" text-anchor="middle">5%</text><path class="gl" d="M474.0 182.4 L474.0 250.0"></path><path class="gl" d="M90.0 182.4 L474.0 182.4"></path><circle class="pt" cx="474.0" cy="182.4" r="5.5"></circle><text class="vl" x="484.0" y="174.4" text-anchor="start">$972.22</text><text class="tk" x="474.0" y="266.0" text-anchor="middle">8%</text><text class="sm" x="400.0" y="54.0" text-anchor="start">It pays $1,050 in one year, whatever happens</text><text class="cl" x="400.0" y="74.0" text-anchor="start">Rates up, price down</text></svg><p class="figcap">It pays $1,050 in a year: worth $1,029.41 at 2%, $1,000 at 5% and $972.22 at 8%.</p></figure>
+<figure class="figbox"><span class="figt">Figure 22.17 &middot; The cost of holding cash</span><svg class="m21" viewBox="0 0 720 140" role="img" aria-label="Holding 1,000 dollars in cash cost 53 dollars a year in June 2007 and 25 dollars in June 2008"><defs><marker id="m22r17-holding1000dollarsincash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Interest given up in a year by holding $1,000 as cash instead of a CD</text><text class="cl" x="20.0" y="56.0" text-anchor="start">June 2007</text><text class="sm" x="20.0" y="72.0" text-anchor="start">CD rate 5.30%</text><rect class="bar2" x="170.0" y="42.0" width="424.0" height="28.0" rx="3"></rect><text class="vl" x="602.0" y="61.0" text-anchor="start">$53</text><text class="cl" x="20.0" y="102.0" text-anchor="start">June 2008</text><text class="sm" x="20.0" y="118.0" text-anchor="start">CD rate 2.50%</text><rect class="bar4" x="170.0" y="88.0" width="200.0" height="28.0" rx="3"></rect><text class="vl" x="378.0" y="107.0" text-anchor="start">$25</text></svg><p class="figcap">The interest you give up.</p></figure>
+<div class="tablewrap"><table class="sumtable"><thead><tr><th>Interest rate</th><th>Price of previously issued bonds</th><th>Opportunity cost of holding money</th></tr></thead><tbody><tr><td><b>rises</b></td><td>falls</td><td>rises</td></tr><tr><td><b>falls</b></td><td>rises</td><td>falls</td></tr></tbody></table></div>
+<div class="trap"><p><b>Exam trap.</b> The <b>payments</b> on an old bond are fixed. Only its <b>price</b> moves.</p></div>
+<details class="reveal"><summary>Quick check: The central bank lowers interest rates. Price of previously issued bonds?</summary><div class="ans"><p>It <b>rises</b>.</p></div></details>
+</section>
+
+<section class="section closing" id="sheet">
+  <h2>Everything on one table</h2>
+  <div class="tablewrap"><table class="sumtable">
+    <thead><tr><th>Quantity</th><th>Formula</th><th>Example, $ billions</th></tr></thead>
+    <tbody><tr><td><b>Private savings</b></td><td>GDP &minus; T &minus; C</td><td>150</td></tr><tr><td><b>Public savings (budget balance)</b></td><td>T &minus; G</td><td>&minus;50</td></tr><tr><td><b>National savings</b></td><td>GDP &minus; C &minus; G</td><td>100</td></tr><tr><td><b>Net capital inflow</b></td><td>imports &minus; exports</td><td>40</td></tr><tr><td><b>Investment, closed economy</b></td><td>national savings</td><td>100</td></tr><tr><td><b>Investment, open economy</b></td><td>national savings + NCI</td><td>140</td></tr></tbody>
+  </table></div>
+  <p class="figcap">The example: GDP 1000, C 650, T 200, G 250, exports 100, imports 140. The closed-economy line leaves out trade.</p>
+  <ol>
+    <li>Investment spending = new physical capital; buying financial assets is saving.</li>
+    <li>A budget deficit is negative public savings.</li>
+    <li>A trade deficit goes with a net capital inflow.</li>
+    <li>Compare assets by liquidity, rate of return and risk.</li>
+    <li>Interest rate up: price of old bonds down, cost of holding money up.</li>
+  </ol>
+</section>
+</div>
+</main>
+<script>window.COURSE_NAV={"kicker": "Quick revision", "title": "Module 22 · Summary", "map": [{"label": "Course", "items": [{"href": "index.html", "label": "Home", "current": false}, {"href": "spec.html", "label": "Course specification", "current": false}]}, {"label": "Unit 1 · Basic Economic Concepts", "items": [{"href": "m01-student.html", "label": "Module 1 · Student guide", "current": false}, {"href": "m01-notes.html", "label": "Module 1 · Teaching notes", "current": false}, {"href": "m01-test.html", "label": "Module 1 · Test", "current": false}, {"href": "m02-student.html", "label": "Module 2 · Student guide", "current": false}, {"href": "m02-notes.html", "label": "Module 2 · Teaching notes", "current": false}, {"href": "m02-test.html", "label": "Module 2 · Test", "current": false}, {"href": "m03-student.html", "label": "Module 3 · Student guide", "current": false}, {"href": "m03-notes.html", "label": "Module 3 · Teaching notes", "current": false}, {"href": "m03-test.html", "label": "Module 3 · Test", "current": false}, {"href": "m04-student.html", "label": "Module 4 · Student guide", "current": false}, {"href": "m04-notes.html", "label": "Module 4 · Teaching notes", "current": false}, {"href": "m04-test.html", "label": "Module 4 · Test", "current": false}, {"href": "m05-student.html", "label": "Module 5 · Student guide", "current": false}, {"href": "m05-notes.html", "label": "Module 5 · Teaching notes", "current": false}, {"href": "m05-test.html", "label": "Module 5 · Test", "current": false}, {"href": "m06-student.html", "label": "Module 6 · Student guide", "current": false}, {"href": "m06-notes.html", "label": "Module 6 · Teaching notes", "current": false}, {"href": "m06-test.html", "label": "Module 6 · Test", "current": false}, {"href": "m07-student.html", "label": "Module 7 · Student guide", "current": false}, {"href": "m07-notes.html", "label": "Module 7 · Teaching notes", "current": false}, {"href": "m07-test.html", "label": "Module 7 · Test", "current": false}]}, {"label": "Unit 2 · Economic Indicators and the Business Cycle", "items": [{"href": "m10-student.html", "label": "Module 10 · Student guide", "current": false}, {"href": "m10-notes.html", "label": "Module 10 · Teaching notes", "current": false}, {"href": "m10-test.html", "label": "Module 10 · Test", "current": false}, {"href": "m11-student.html", "label": "Module 11 · Student guide", "current": false}, {"href": "m11-notes.html", "label": "Module 11 · Teaching notes", "current": false}, {"href": "m11-test.html", "label": "Module 11 · Test", "current": false}, {"href": "m12-student.html", "label": "Module 12 · Student guide", "current": false}, {"href": "m12-notes.html", "label": "Module 12 · Teaching notes", "current": false}, {"href": "m12-test.html", "label": "Module 12 · Test", "current": false}, {"href": "m13-student.html", "label": "Module 13 · Student guide", "current": false}, {"href": "m13-notes.html", "label": "Module 13 · Teaching notes", "current": false}, {"href": "m13-test.html", "label": "Module 13 · Test", "current": false}, {"href": "m14-student.html", "label": "Module 14 · Student guide", "current": false}, {"href": "m14-notes.html", "label": "Module 14 · Teaching notes", "current": false}, {"href": "m14-test.html", "label": "Module 14 · Test", "current": false}, {"href": "m15-student.html", "label": "Module 15 · Student guide", "current": false}, {"href": "m15-notes.html", "label": "Module 15 · Teaching notes", "current": false}, {"href": "m15-test.html", "label": "Module 15 · Test", "current": false}, {"href": "u02-gap.html", "label": "Unit 2 · Gap analysis", "current": false}]}, {"label": "Unit 3 · National Income and Price Determination", "items": [{"href": "m16-student.html", "label": "Module 16 · Student guide", "current": false}, {"href": "m16-notes.html", "label": "Module 16 · Teaching notes", "current": false}, {"href": "m16-lecture.html", "label": "Module 16 · Lecture", "current": false}, {"href": "m16-test.html", "label": "Module 16 · Test", "current": false}, {"href": "m17-student.html", "label": "Module 17 · Student guide", "current": false}, {"href": "m17-notes.html", "label": "Module 17 · Teaching notes", "current": false}, {"href": "m17-test.html", "label": "Module 17 · Test", "current": false}, {"href": "m18-student.html", "label": "Module 18 · Student guide", "current": false}, {"href": "m18-notes.html", "label": "Module 18 · Teaching notes", "current": false}, {"href": "m18-test.html", "label": "Module 18 · Test", "current": false}, {"href": "m19-student.html", "label": "Module 19 · Student guide", "current": false}, {"href": "m19-notes.html", "label": "Module 19 · Teaching notes", "current": false}, {"href": "m19-test.html", "label": "Module 19 · Test", "current": false}, {"href": "m20-student.html", "label": "Module 20 · Student guide", "current": false}, {"href": "m20-notes.html", "label": "Module 20 · Teaching notes", "current": false}, {"href": "m20-test.html", "label": "Module 20 · Test", "current": false}, {"href": "m21-student.html", "label": "Module 21 · Fiscal Policy and the Multiplier", "current": false}, {"href": "m21-summary.html", "label": "Module 21 · Summary", "current": false}, {"href": "m21-notes.html", "label": "Module 21 · Teaching notes", "current": false}, {"href": "m21-test.html", "label": "Module 21 · Test", "current": false}, {"label": "Unit 3 · Gap analysis", "planned": true}]}, {"label": "Unit 4 · Financial Sector", "items": [{"href": "m22-student.html", "label": "Module 22 · Saving, Investment, and the Financial System", "current": false}, {"href": "m22-summary.html", "label": "Module 22 · Summary", "current": true}, {"href": "m22-lab.html", "label": "Module 22 · Lab", "current": false}, {"href": "m22-notes.html", "label": "Module 22 · Teaching notes", "current": false}, {"href": "m22-test.html", "label": "Module 22 · Test", "current": false}, {"label": "Module 23 · Definition and Measurement of Money", "planned": true}, {"label": "Module 24 · The Time Value of Money", "planned": true}, {"label": "Module 25 · Banking and Money Creation", "planned": true}, {"label": "Module 26 · The Federal Reserve System", "planned": true}, {"label": "Module 27 · The Federal Reserve: Monetary Policy", "planned": true}, {"label": "Module 28 · The Money Market", "planned": true}, {"label": "Module 29 · The Market for Loanable Funds", "planned": true}, {"label": "Unit 4 · Gap analysis", "planned": true}]}, {"label": "Unit 5 · Long-Run Consequences of Stabilization Policies", "items": [{"label": "Module 30 · Deficits and the Public Debt", "planned": true}, {"label": "Module 31 · Monetary Policy and the Interest Rate", "planned": true}, {"label": "Module 32 · Money, Output and Prices in the Long Run", "planned": true}, {"label": "Module 33 · Types of Inflation, Disinflation and Deflation", "planned": true}, {"href": "m34-student.html", "label": "Module 34 · Student guide", "current": false}, {"href": "m34-notes.html", "label": "Module 34 · Teaching notes", "current": false}, {"href": "m34-test.html", "label": "Module 34 · Test", "current": false}, {"label": "Modules 35–36 · Macroeconomic Schools of Thought", "planned": true}, {"label": "Modules 37–40 · Economic Growth", "planned": true}, {"label": "Unit 5 · Gap analysis", "planned": true}]}, {"label": "Unit 6 · Open Economy: International Trade and Finance", "items": [{"label": "Module 41 · Capital Flows and the Balance of Payments", "planned": true}, {"label": "Module 42 · The Foreign Exchange Market", "planned": true}, {"label": "Module 43 · Exchange Rate Policy", "planned": true}, {"label": "Modules 44–45 · Exchange Rates and Macroeconomic Policy", "planned": true}, {"label": "Unit 6 · Gap analysis", "planned": true}]}, {"label": "Practice exams", "items": [{"href": "practice-exam-units-1-2.html", "label": "Units 1–2 · Practice exam", "current": false}, {"label": "Units 3–4 · Practice exam", "planned": true}, {"label": "Units 5–6 · Practice exam", "planned": true}, {"label": "Full course · Practice exam", "planned": true}]}, {"label": "Interactive", "items": [{"label": "AD–AS explorer", "planned": true}, {"label": "Labour market rates", "planned": true}, {"label": "Money market and money creation", "planned": true}]}], "prev": {"href": "m22-student.html", "label": "Module 22 · Saving, Investment, and the Financial System"}, "next": {"href": "m22-lab.html", "label": "Module 22 · Lab"}, "variants": [{"href": "m22-student.html", "label": "Student", "current": false}, {"href": "m22-summary.html", "label": "Summary", "current": true}, {"href": "m22-lab.html", "label": "Lab", "current": false}, {"href": "m22-notes.html", "label": "Notes", "current": false}, {"href": "m22-test.html", "label": "Test", "current": false}]};</script>
+<script src="assets/course.js"></script>
+</body>
+</html>
