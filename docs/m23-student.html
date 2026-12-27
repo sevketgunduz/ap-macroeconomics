@@ -1,0 +1,1577 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 23 · The Definition and Measurement of Money · AP Macroeconomics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/course.css">
+<style>.page .bar{position:static;background:none;backdrop-filter:none}.page .bar-in{max-width:none;padding-inline:0}.page .wrap{max-width:none;padding-inline:0;padding-block:0 24px}.page .masthead{padding-block:10px 24px}</style></head>
+<body>
+<main class="page">
+<style>
+
+
+:root{
+  --paper:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef1f6;
+  --ink:#15181f;
+  --ink-2:#4d5566;
+  --ink-3:#737c8e;
+  --rule:#d6dae2;
+  --rule-strong:#b3bac7;
+  --accent:#1d4e89;
+  --accent-soft:#e6edf7;
+  --down:#a3372a;
+  --down-soft:#fbeeeb;
+  --up:#1a6b55;
+  --up-soft:#e6f2ee;
+  --flag:#7a5310;
+  --flag-soft:#f8f0e0;
+  --shadow:0 1px 2px rgba(21,24,31,.06), 0 8px 24px rgba(21,24,31,.05);
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1218;
+    --surface:#171b23;
+    --surface-2:#1e232d;
+    --ink:#e8ebf1;
+    --ink-2:#a3adc0;
+    --ink-3:#7e8799;
+    --rule:#2c323d;
+    --rule-strong:#3c4351;
+    --accent:#7dabe2;
+    --accent-soft:#1a2634;
+    --down:#e5907f;
+    --down-soft:#2a1d1a;
+    --up:#6cc4a7;
+    --up-soft:#16291f;
+    --flag:#d8b169;
+    --flag-soft:#2a2418;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1218;
+  --surface:#171b23;
+  --surface-2:#1e232d;
+  --ink:#e8ebf1;
+  --ink-2:#a3adc0;
+  --ink-3:#7e8799;
+  --rule:#2c323d;
+  --rule-strong:#3c4351;
+  --accent:#7dabe2;
+  --accent-soft:#1a2634;
+  --down:#e5907f;
+  --down-soft:#2a1d1a;
+  --up:#6cc4a7;
+  --up-soft:#16291f;
+  --flag:#d8b169;
+  --flag-soft:#2a2418;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.65;
+  margin:0;
+}
+.wrap{max-width:820px;margin:0 auto;padding-inline:18px;padding-block:0 72px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:40;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.bar-in{
+  max-width:820px;margin:0 auto;padding-inline:18px;
+  display:flex;align-items:center;gap:14px;min-height:50px;flex-wrap:wrap;
+}
+.bar-title{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.progress{flex:1 1 140px;min-width:120px;display:flex;align-items:center;gap:9px}
+.progress-track{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.progress-num{font-family:var(--mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar button{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:5px 10px;border-radius:4px;cursor:pointer;
+}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- masthead ---------- */
+.masthead{padding-block:40px 28px;border-bottom:2px solid var(--ink)}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 12px;
+}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(30px,6.4vw,44px);
+  line-height:1.1;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em;
+}
+.standfirst{font-size:17.5px;color:var(--ink-2);margin:0;max-width:62ch}
+.source-line{
+  font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:18px;
+  display:flex;gap:6px 18px;flex-wrap:wrap;
+}
+
+h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(21px,3.8vw,26px);
+  line-height:1.25;margin:0 0 10px;text-wrap:balance;
+}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:26px 0 8px;letter-spacing:.01em}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.section{padding-block:34px 4px}
+
+.kicker{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 8px;
+}
+
+/* ---------- entries ---------- */
+.entry{padding-block:34px 10px;border-top:1px solid var(--rule)}
+.entry-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.entry-num{
+  font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.entry h2{margin:0;flex:1 1 auto;min-width:0}
+.mark{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:3px;white-space:nowrap;
+}
+.mark.exam{background:var(--accent-soft);color:var(--accent)}
+.mark.bg{background:var(--surface-2);color:var(--ink-3)}
+.defn{
+  background:var(--surface);border-left:3px solid var(--accent);
+  padding:14px 16px;border-radius:0 5px 5px 0;margin:14px 0 16px;box-shadow:var(--shadow);
+}
+.defn p{margin:0}
+.defn .lbl{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.reading{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin:-6px 0 16px}
+
+.watch{
+  background:var(--down-soft);border:1px solid color-mix(in srgb, var(--down) 28%, transparent);
+  border-radius:5px;padding:13px 16px;margin:18px 0;
+}
+.watch p{margin:0;font-size:15.3px}
+.watch b{color:var(--down)}
+
+.notinbook{
+  background:var(--flag-soft);border:1px dashed color-mix(in srgb, var(--flag) 48%, transparent);
+  border-radius:5px;padding:13px 16px;margin:16px 0;
+}
+.notinbook p{margin:0;font-size:15.3px}
+.notinbook b{color:var(--flag)}
+
+.examples{margin:18px 0;display:flex;flex-direction:column;gap:12px}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.ex-n{
+  font-family:var(--mono);font-size:11px;font-weight:600;color:var(--ink-3);
+  border:1px solid var(--rule-strong);border-radius:3px;padding:1px 6px;margin-top:3px;white-space:nowrap;
+}
+.ex p{margin:0;font-size:15.3px}
+.ex .who{font-weight:600;color:var(--ink)}
+
+.connects{font-size:15.3px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:12px;margin-top:6px}
+.connects b{color:var(--ink)}
+
+/* ---------- check yourself ---------- */
+.check{margin:20px 0 6px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.check > .lbl{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);display:block;margin-bottom:10px;
+}
+.q{margin-bottom:12px}
+.q:last-child{margin-bottom:0}
+.q > p{margin:0 0 7px;font-size:15.3px}
+.q .qn{font-family:var(--mono);font-weight:600;color:var(--accent);font-size:13.5px;margin-right:4px}
+details.reveal{border-top:1px dashed var(--rule)}
+details.reveal > summary{
+  list-style:none;cursor:pointer;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:7px 0 0;
+}
+details.reveal > summary::-webkit-details-marker{display:none}
+details.reveal > summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.reveal[open] > summary::before{content:"▾ "}
+details.reveal > summary:hover{text-decoration:underline}
+details.reveal .ans{font-size:15.3px;color:var(--ink-2);padding:6px 0 4px}
+details.reveal .ans p{margin:0 0 8px}
+details.reveal .ans p:last-child{margin:0}
+
+.got{
+  display:flex;align-items:center;gap:8px;margin-top:16px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+  cursor:pointer;user-select:none;
+}
+.got input{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:18px 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);background:var(--surface-2);font-weight:600;
+}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.tight td,.tight th{padding:8px 12px;font-size:14.5px}
+
+/* ---------- widgets ---------- */
+.widget{
+  background:var(--surface);border:1px solid var(--rule-strong);border-radius:8px;
+  padding:18px;margin:26px 0;box-shadow:var(--shadow);
+}
+.widget-title{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 4px;
+}
+.widget h3{margin-top:0}
+.widget-note{font-size:14.5px;color:var(--ink-2);margin:12px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1218}
+
+.cyclefig{width:100%;height:auto;display:block;overflow:visible}
+.figcap{font-size:14.5px;color:var(--ink-2);margin:10px 0 0;min-height:3em}
+.figcap b{color:var(--ink)}
+
+.svg-dim{opacity:.22;transition:opacity .2s}
+.svg-lit{opacity:1;transition:opacity .2s}
+
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:14px 0}
+.field label{
+  display:block;font-family:var(--mono);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;
+}
+.field input[type=number]{
+  width:100%;font-family:var(--mono);font-size:16px;padding:8px 10px;
+  border:1px solid var(--rule-strong);border-radius:5px;background:var(--paper);color:var(--ink);
+}
+.field input[type=range]{width:100%;accent-color:var(--accent)}
+.field input:focus-visible,.chip:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:6px}
+.ro{background:var(--surface-2);padding:12px 14px}
+.ro .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:3px}
+.ro .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ro .v.hl{color:var(--accent)}
+
+/* ---------- quiz ---------- */
+.mcq{border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}
+.mcq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.mcq .stem{font-size:15.6px;margin:0 0 12px}
+.mcq .stem .qn{font-family:var(--mono);font-weight:600;color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;
+  font-family:var(--sans);font-size:15.2px;line-height:1.5;color:var(--ink);
+  background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 13px;cursor:pointer;transition:border-color .15s,background .15s;
+}
+.opt:hover{border-color:var(--accent)}
+.opt .ltr{font-family:var(--mono);font-weight:600;color:var(--ink-3);flex:0 0 auto}
+.opt .why{display:block;font-size:14.3px;color:var(--ink-2);margin-top:6px}
+.opt[data-state="right"]{border-color:var(--up);background:var(--up-soft)}
+.opt[data-state="right"] .ltr{color:var(--up)}
+.opt[data-state="wrong"]{border-color:var(--down);background:var(--down-soft)}
+.opt[data-state="wrong"] .ltr{color:var(--down)}
+.opt[disabled]{cursor:default}
+.score{
+  font-family:var(--mono);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--rule-strong);border-radius:6px;padding:11px 14px;margin-top:20px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;
+}
+.score b{color:var(--ink);font-size:15px}
+
+.frq{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:15px 17px;margin:16px 0}
+.frq .stem{margin:0 0 6px;font-size:15.6px}
+.frq .pts{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rubric{margin:8px 0 0;padding:0;list-style:none}
+.rubric li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:7px 0;border-top:1px dotted var(--rule);font-size:15.2px}
+.rubric li .pt{font-family:var(--mono);font-size:11.5px;color:var(--up);white-space:nowrap;padding-top:3px}
+
+.closing{background:var(--accent-soft);border-radius:8px;padding:20px 22px;margin-top:28px}
+.closing h2{margin-top:0}
+.closing ol{margin:0;padding-left:20px}
+.closing li{margin-bottom:10px;font-size:15.5px}
+.closing li:last-child{margin-bottom:0}
+
+.toc{columns:2 220px;column-gap:26px;margin:16px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc .n{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.toc .m{font-size:11px;color:var(--ink-3);margin-left:5px}
+
+.footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media print{
+  .bar,.got,.chips{display:none}
+  body{background:#fff}
+  details.reveal > *{display:block!important}
+  .entry{break-inside:avoid-page}
+}
+@media (max-width:520px){
+  .toc{columns:1}
+  .ro .v{font-size:19px}
+}
+
+/* ---------- Module 3 supplement ---------- */
+.mark.flag{background:var(--flag-soft);color:var(--flag)}
+.ppc-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.ppc-wrap{grid-template-columns:1fr 210px}}
+.ppc-svg{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px;cursor:crosshair;touch-action:none}
+.ppc-side{display:flex;flex-direction:column;gap:10px}
+.status{font-family:var(--mono);font-size:12.5px;padding:9px 11px;border-radius:5px;
+  border:1px solid var(--rule-strong);background:var(--surface-2);line-height:1.45}
+.status[data-s="on"]{border-color:color-mix(in srgb,var(--up) 45%,transparent);background:var(--up-soft);color:var(--up)}
+.status[data-s="in"]{border-color:var(--rule-strong);color:var(--ink-2)}
+.status[data-s="out"]{border-color:color-mix(in srgb,var(--down) 45%,transparent);background:var(--down-soft);color:var(--down)}
+.ppc-legend{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.6}
+.ppc-legend b{color:var(--ink-2);font-weight:600}
+.chips.tight{gap:6px}
+.tbl{overflow-x:auto;max-width:100%}
+.sumtable{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0}
+.sumtable th,.sumtable td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+.sumtable th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.sumtable td.mk{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--accent)}
+.sumtable td.mk.bgm{color:var(--ink-3)}
+.sumtable td.mk.flagm{color:var(--flag)}
+.final{background:var(--surface);border:1px solid var(--rule);border-radius:6px;
+  padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.final ol{margin:0;padding-left:20px}
+.final li{margin:0 0 9px}
+.final li:last-child{margin-bottom:0}
+
+/* ---------- PPC explorer svg ---------- */
+.ppc-svg .ax{stroke:var(--ink);stroke-width:1.6}
+.ppc-svg .tick{stroke:var(--ink-3);stroke-width:1.1}
+.ppc-svg .tl{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.ppc-svg .al{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.ppc-svg .curve{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.ppc-svg .ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.8;stroke-dasharray:6 5}
+.ppc-svg .cl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.ppc-svg .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.ppc-svg .pt{stroke:var(--surface);stroke-width:2}
+.ppc-svg .pt-on{fill:var(--up)}
+.ppc-svg .pt-in{fill:var(--ink-3)}
+.ppc-svg .pt-out{fill:var(--down)}
+
+
+/* ---------- Module 4 supplement ---------- */
+.two-panel{width:100%;height:auto;display:block;background:var(--surface);
+  border:1px solid var(--rule);border-radius:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (min-width:640px){.ca-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ca-grid .field{display:flex;flex-direction:column;gap:5px}
+.ca-grid .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.ca-grid .field b{color:var(--ink-2);font-weight:600;text-transform:none;letter-spacing:0}
+.ca-grid input{font-family:var(--mono);font-size:15px;padding:7px 9px;width:100%;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.ca-grid input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.catab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px}
+.catab th,.catab td{border-bottom:1px solid var(--rule);padding:7px 9px;text-align:left}
+.catab th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600}
+.catab td.v{font-family:var(--mono);color:var(--ink)}
+.catab td.win{font-family:var(--mono);color:var(--up);font-weight:600}
+.dealrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 12px}
+.dealrow .field{display:flex;flex-direction:column;gap:5px;min-width:190px;flex:1}
+.dealrow .field span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink-3)}
+.dealrow input{font-family:var(--mono);font-size:16px;padding:8px 10px;
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:5px}
+.line-svg{width:100%;height:auto;display:block;margin:6px 0 2px}
+.line-svg g[hidden]{display:none}
+.line-svg .band{fill:var(--up-soft);stroke:none}
+.line-svg .axl{stroke:var(--ink);stroke-width:1.6}
+.line-svg .tk{stroke:var(--ink-3);stroke-width:1.1}
+.line-svg .tlb{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.line-svg .edge{stroke:var(--up);stroke-width:2}
+.line-svg .edgel{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--up)}
+.line-svg .prop{stroke:var(--accent);stroke-width:2.4}
+.line-svg .propbad{stroke:var(--down);stroke-width:2.4}
+.line-svg .propl{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)}
+.line-svg .propl.bad{fill:var(--down)}
+.two-panel .ax{stroke:var(--ink);stroke-width:1.6}
+.two-panel .tick{stroke:var(--ink-3);stroke-width:1.1}
+.two-panel .tl{font-family:var(--mono);font-size:10.5px;fill:var(--ink-3)}
+.two-panel .al{font-family:var(--sans);font-size:11.5px;font-weight:600;fill:var(--ink-2)}
+.two-panel .ph{font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--ink-2)}
+.two-panel .curve{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}
+.two-panel .slope{font-family:var(--mono);font-size:11px;fill:var(--accent)}
+.two-panel .drop{stroke:var(--rule-strong);stroke-width:1;stroke-dasharray:3 3}
+.two-panel .pt{stroke:var(--surface);stroke-width:2}
+.two-panel .pt-on{fill:var(--ink-2)}
+.two-panel .pt-out{fill:var(--up)}
+.two-panel .ptl{font-family:var(--mono);font-size:11px;fill:var(--ink-2)}
+.two-panel .ptl.good{fill:var(--up);font-weight:600}
+
+</style>
+<style>
+/* Module 5 additions: the movement-or-shift sorter */
+.sortrow{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;margin:0 0 10px;
+  background:var(--surface)}
+.sortrow .stem{margin:0 0 10px}
+.sortrow .opts{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.sortrow .opt{flex:1 1 220px;justify-content:center;text-align:center}
+.sortrow .why{display:block;margin:10px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.sortrow[data-done] .opt{cursor:default}
+#sorter-reset{font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);
+  border-radius:16px;padding:5px 13px;cursor:pointer}
+#sorter-reset:hover{border-color:var(--accent);color:var(--accent)}
+</style>
+<style>
+/* Module 21 figures */
+.figbox{margin:14px 0 6px;padding:12px 12px 8px;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+.figbox .figt{display:block;font:700 13px var(--sans);color:var(--ink);margin:0 0 6px}
+.figbox .figcap{margin:6px 0 0}
+.m21{width:100%;height:auto;display:block}
+.m21 g[hidden]{display:none}
+.m21 .ax{stroke:var(--ink);stroke-width:1.5;fill:none}
+.m21 .gl{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.m21 .ln{stroke:var(--accent);stroke-width:3;fill:none}
+.m21 .ln2{stroke:var(--down);stroke-width:3;stroke-dasharray:8 5;fill:none}
+.m21 .ln3{stroke:var(--ink-2);stroke-width:3;fill:none}
+.m21 .ln4{stroke:var(--up);stroke-width:3;fill:none}
+.m21 .bar1{fill:var(--accent);stroke:none}
+.m21 .bar2{fill:var(--down);stroke:none}
+.m21 .bar3{fill:var(--up);stroke:none}
+.m21 .bar4{fill:var(--rule-strong);stroke:none}
+.m21 .box{fill:var(--surface-2);stroke:var(--rule-strong);stroke-width:1.5}
+.m21 .boxa{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5}
+.m21 .boxd{fill:var(--down-soft);stroke:var(--down);stroke-width:1.5}
+.m21 .boxu{fill:var(--up-soft);stroke:var(--up);stroke-width:1.5}
+.m21 .arr{stroke:var(--flag);stroke-width:2;fill:none}
+.m21 .ahd{fill:var(--flag);stroke:none}
+.m21 .pt{fill:var(--flag);stroke:var(--paper);stroke-width:2}
+.m21 .tk{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.m21 .rl{font-family:var(--sans);font-size:12px;font-weight:600;fill:var(--ink)}
+.m21 .cl{font-family:var(--sans);font-size:13px;font-weight:700;fill:var(--ink)}
+.m21 .vl{font-family:var(--mono);font-size:11px;font-weight:600;fill:var(--ink)}
+.m21 .sm{font-family:var(--sans);font-size:11.5px;fill:var(--ink-2)}
+
+.sortrow .opts .opt{flex:1 1 150px}
+.chipsrow{margin:4px 0}
+.simrow{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:12px 0;font:600 14.5px var(--sans)}
+.simrow input[type=range]{flex:1 1 200px;accent-color:var(--accent)}
+.simrow output{font-family:var(--mono);min-width:2em}
+.simrow button{font:600 14px var(--sans);padding:8px 14px;border:1px solid var(--accent);border-radius:7px;background:var(--surface);color:var(--accent);cursor:pointer}
+.simrow button:hover{background:var(--accent-soft)}
+.chip[aria-pressed="true"],:root:not([data-theme="dark"]) .chip[aria-pressed="true"]{color:var(--surface)}
+.meet{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:12px 0}
+.meet i{display:block;aspect-ratio:1;border-radius:4px;background:var(--surface-2);border:1px solid var(--rule-strong)}
+.meet i.both{background:var(--up);border-color:var(--up)}
+.meet i.one{background:var(--accent);border-color:var(--accent)}
+.keyrow{display:flex;flex-wrap:wrap;gap:6px 18px;font:13.5px var(--sans);color:var(--ink-2)}
+.keyrow i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;border:1px solid var(--rule-strong)}
+.keyrow i.both{background:var(--up)}
+.keyrow i.one{background:var(--accent)}
+.hbar{display:grid;grid-template-columns:130px 1fr 76px;gap:10px;align-items:center;margin:8px 0;font:600 14px var(--sans)}
+.hbar .track{display:flex;height:28px;background:var(--surface-2);border-radius:5px;overflow:hidden}
+.hbar .track span{display:block;height:100%;transition:width .35s}
+.hbar .v{font-family:var(--mono);text-align:right}
+.c1{background:var(--up)} .c2{background:var(--accent)} .c3{background:var(--rule-strong)} .c4{background:var(--down)}
+.c5{background:var(--flag)}
+.simsay{margin:12px 0 0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 6px 6px 0}
+.simsay p{margin:0}
+@media (max-width:560px){.meet{grid-template-columns:repeat(10,1fr)}.hbar{grid-template-columns:84px 1fr 62px}}
+@media (prefers-reduced-motion:reduce){.hbar .track span{transition:none}}
+</style>
+<style id="entry-toggle-css">
+/* collapsible term entries: build/collapsible.py */
+:where(button.entry-toggle){padding:0;margin:0}
+button.entry-toggle{font:inherit;color:inherit;background:none;border:0;width:100%;text-align:left;cursor:pointer}
+button.entry-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+button.entry-toggle::after{content:"\25BE";margin-left:auto;align-self:center;font-family:var(--mono);font-size:15px;color:var(--ink-3);padding-left:8px}
+.entry.closed button.entry-toggle::after{content:"\25B8"}
+.entry-sum{margin:2px 0 0;color:var(--ink-2);font-size:.97em}
+.entry-sum .entry-sum-l{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-right:8px}
+.entry-body[hidden],.entry-sum[hidden]{display:none!important}
+.entry.closed{padding-bottom:14px}
+.entry-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 18px}
+.entry-tools button{font:600 13px var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--rule-strong);border-radius:999px;padding:6px 14px;cursor:pointer}
+.entry-tools button:hover{border-color:var(--accent);color:var(--accent)}
+.entry-tools .entry-count{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-left:4px}
+@media print{.entry-body[hidden]{display:block!important}.entry-sum,.entry-tools{display:none!important}button.entry-toggle::after{content:none}}
+</style>
+
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="bar-title">Macro &middot; Module 23</span>
+    <span class="progress">
+      <span class="progress-track"><span class="progress-fill" id="pfill"></span></span>
+      <span class="progress-num" id="pnum">0 / 18</span>
+    </span>
+    <button type="button" id="resetBtn">Reset progress</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+<p class="eyebrow">AP Macroeconomics &middot; Unit 4 &middot; Student guide</p>
+  <h1>The Definition and Measurement of Money</h1>
+  <p class="standfirst">18 terms, each with its own figure, and three simulations: what money is, the three jobs it
+  does, why paper has value, and how to measure money with M0, M1 and M2. You can study this page on its own, without the
+  textbook.</p>
+  <div class="source-line">
+    <span>Textbook pages 231&ndash;235</span><span>&middot;</span><span>18 terms</span><span>&middot;</span>
+    <span>Topic 4.3</span>
+  </div>
+<section class="section" id="howto">
+  <h2>How to use this guide</h2>
+  <ul>
+    <li>Read an entry, then study its figure until you can redraw it.</li>
+    <li>Answer the two <b>Check yourself</b> questions before opening the answers, then tick <b>Got it</b>.</li>
+    <li>Play the simulations: <b>Market day</b> (after entry 4), <b>Price lists</b> (after entry 6) and <b>Move the money</b>
+      (after entry 17). Guess first, then press the button.</li>
+    <li>For a fast review, use the <b>Summary</b> tab.</li>
+  </ul>
+  <div class="tablewrap">
+    <table class="sumtable">
+      <tbody>
+        <tr><td><span class="mark exam">&#9733; Exam</span></td><td><b>Exam term.</b> Define it, explain it, use it. 13 of these.</td></tr>
+        <tr><td><span class="mark bg">&#9675; Background</span></td><td><b>Background.</b> Worth knowing, not tested. 5 of these.</td></tr>
+        <tr><td><span class="mark flag">&#9873; Not in the textbook</span></td><td><b>Learn it from here.</b> 4 entries carry this flag.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2>The 18 terms</h2>
+</section>
+<div class="entry-tools" id="entryTools"><button type="button" id="expandAll">Expand all</button><button type="button" id="collapseAll">Collapse all</button><span class="entry-count" id="entryCount"></span></div>
+
+<article class="entry" id="e1">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e1-body"><span class="entry-num">01</span><h2>Money</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Money is any asset that is accepted as a means of payment: you can easily use it to buy goods and services.</p>
+  <div class="entry-body" id="e1-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Money</b> is any asset that is accepted as a <b>means of payment</b>: you can easily use it to buy goods and services.</p></div>
+
+  <p>Economists define money by what it <b>does</b>, not by what it looks like. Ask one question: will the cashier take it now, for anything in the shop?</p>
+
+  <p>Banknotes pass the test. So does the balance in your checking account, because a debit card or a transfer moves it to the shop at once. The plastic card is not the money. The <b>deposit</b> behind it is.</p>
+
+  <figure class="figbox"><span class="figt">The till test</span><svg class="m21" viewBox="0 0 720 142" role="img" aria-label="Banknotes and bank deposits are accepted at a till; shares and gold rings are not"><defs><marker id="m23e1-0-banknotesandbankdeposits" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">At the supermarket till: does the cashier say yes?</text><rect class="boxu" x="16.0" y="40.0" width="160.0" height="62.0" rx="8"></rect><text class="cl" x="96.0" y="67.0" text-anchor="middle">Banknotes</text><text class="sm" x="96.0" y="83.0" text-anchor="middle">accepted at once</text><text class="cl" x="96.0" y="126.0" text-anchor="middle">&#10003; money</text><rect class="boxu" x="192.0" y="40.0" width="160.0" height="62.0" rx="8"></rect><text class="cl" x="272.0" y="67.0" text-anchor="middle">Debit card</text><text class="sm" x="272.0" y="83.0" text-anchor="middle">moves your bank deposit</text><text class="cl" x="272.0" y="126.0" text-anchor="middle">&#10003; money</text><rect class="boxd" x="368.0" y="40.0" width="160.0" height="62.0" rx="8"></rect><text class="cl" x="448.0" y="67.0" text-anchor="middle">A share of stock</text><text class="sm" x="448.0" y="83.0" text-anchor="middle">sell it first</text><text class="cl" x="448.0" y="126.0" text-anchor="middle">&#10007; not money</text><rect class="boxd" x="544.0" y="40.0" width="160.0" height="62.0" rx="8"></rect><text class="cl" x="624.0" y="67.0" text-anchor="middle">A gold ring</text><text class="sm" x="624.0" y="83.0" text-anchor="middle">sell it first</text><text class="cl" x="624.0" y="126.0" text-anchor="middle">&#10007; not money</text></svg><p class="figcap">If you must sell it first, it is not money.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> &lsquo;Valuable&rsquo; does not mean &lsquo;money&rsquo;. A gold ring is valuable, but you must sell it before you can pay.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 231.</span> The cashier takes dollar bills for milk and frozen pizza, but not stock certificates or old baseball cards.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Emre at the till.</span> He has $40 in notes, $160 in his checking account and a $90 share. He can pay with <b>$200</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A gift card.</span> It works in one shop only, so it is not accepted as payment in general. It is not money.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is only a part of <a href="#e2">wealth</a> (entry 2). Its main job is to be <a href="#e4">a medium of exchange</a> (entry 4). How much of it there is, is <a href="#e10">the money supply</a> (entry 10).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">1.1</span> Is a $50 gift card for one bookshop money?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> You cannot easily buy all goods and services with it.</p></div></details></div>
+    <div class="q"><p><span class="qn">1.2</span> You pay by debit card. What is the money: the card or the deposit?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The <b>deposit</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got1"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e2">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e2-body"><span class="entry-num">02</span><h2>Money, wealth and income</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Wealth is the value of everything a person owns, less debts.</p>
+  <div class="entry-body" id="e2-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Wealth</b> is the value of everything a person owns, less debts. <b>Income</b> is what a person earns in a period of time. <b>Money</b> is only the part of wealth that can be spent at once.</p></div>
+
+  <p>In daily life we say &lsquo;she has a lot of money&rsquo; about a person with big houses. An economist says she has a lot of <b>wealth</b>.</p>
+
+  <p>Money and wealth are amounts at one <b>moment</b>. Income is a flow: so much <b>per month</b> or <b>per year</b>.</p>
+
+  <figure class="figbox"><span class="figt">Money is a slice of wealth</span><svg class="m21" viewBox="0 0 720 138" role="img" aria-label="Of 10,000 dollars of wealth only 1,000 dollars is money"><defs><marker id="m23e2-0-of10000dollarsofwealthon" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Zeynep&#8217;s wealth: $10,000</text><rect class="bar3" x="20.0" y="40.0" width="66.0" height="46.0" rx="0"></rect><rect class="box" x="86.0" y="40.0" width="198.0" height="46.0" rx="0"></rect><text class="rl" x="185.0" y="68.0" text-anchor="middle">Shares $3,000</text><rect class="box" x="284.0" y="40.0" width="396.0" height="46.0" rx="0"></rect><text class="rl" x="482.0" y="68.0" text-anchor="middle">Car $6,000</text><text class="vl" x="20.0" y="106.0" text-anchor="start">Money: $1,000</text><text class="sm" x="20.0" y="124.0" text-anchor="start">cash $200 + checking account $800</text></svg><p class="figcap">Shares and a car are wealth, but not money.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> A rich person can hold very little money, and a person with $500 in cash may have no other wealth.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 231.</span> &lsquo;How much money does Bill Gates have?&rsquo; The usual answer adds his stocks, bonds and real estate. That is his wealth.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> Zeynep owns $10,000, but her money is $200 + $800 = <b>$1,000</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A farmer.</span> He owns land worth $400,000 and has $300 in his pocket. Great wealth, little money.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It shows how narrow the word <a href="#e1">money</a> (entry 1) is. Assets are ranked by how close they are to money in <a href="#e10">the money supply</a> (entry 10).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">2.1</span> Deniz earns $2,000 a month, has $700 in checking and a bicycle worth $300. How much money does Deniz have?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>$700</b>. The $2,000 is income and the bicycle is other wealth.</p></div></details></div>
+    <div class="q"><p><span class="qn">2.2</span> Which is a flow: money, wealth or income?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Income.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got2"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e3">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e3-body"><span class="entry-num">03</span><h2>Barter and the double coincidence of wants</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Barter is trading goods and services directly, without money.</p>
+  <div class="entry-body" id="e3-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Barter</b> is trading goods and services directly, without money. It needs a <b>double coincidence of wants</b>: each person must want exactly what the other one offers.</p></div>
+
+  <p>Think of a school where nobody has money. You have an apple and want a pen. You must find a person who has a pen <b>and</b> wants an apple. A person with a pen who wants a sandwich is no help.</p>
+
+  <p>The more kinds of goods there are, the harder the search. Many good trades never happen.</p>
+
+  <figure class="figbox"><span class="figt">Two wants must fit</span><svg class="m21" viewBox="0 0 720 144" role="img" aria-label="A surgeon and a shop owner can barter only if each wants what the other offers"><defs><marker id="m23e3-0-asurgeonandashopownercan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Barter: both must want what the other has</text><rect class="boxa" x="20.0" y="40.0" width="200.0" height="62.0" rx="8"></rect><text class="cl" x="120.0" y="67.0" text-anchor="middle">Surgeon</text><text class="sm" x="120.0" y="83.0" text-anchor="middle">has: operations</text><rect class="boxa" x="500.0" y="40.0" width="200.0" height="62.0" rx="8"></rect><text class="cl" x="600.0" y="67.0" text-anchor="middle">Shop owner</text><text class="sm" x="600.0" y="83.0" text-anchor="middle">has: refrigerators</text><path class="arr" d="M220.0 60.0 L494.0 60.0" marker-end="url(#m23e3-0-asurgeonandashopownercan)"></path><path class="arr" d="M500.0 84.0 L226.0 84.0" marker-end="url(#m23e3-0-asurgeonandashopownercan)"></path><text class="sm" x="360.0" y="52.0" text-anchor="middle">wants a refrigerator</text><text class="sm" x="360.0" y="102.0" text-anchor="middle">wants an operation?</text><text class="rl" x="360.0" y="130.0" text-anchor="middle">If not, there is no deal, although a trade would help</text></svg><p class="figcap">One arrow is not enough.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The problem is not that goods have no value. Both have value, but to the wrong people.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 232.</span> A heart surgeon wants a refrigerator. The shop owner must happen to want a heart operation.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Five goods.</span> Your partner brings your good with chance 1 in 5, and then wants yours with chance 1 in 4: 1/5 &times; 1/4 = 1/20, or <b>5%</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Trading cards.</span> You need card 7 and have card 12 twice. You must find someone with the opposite problem.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Money solves the problem as <a href="#e4">a medium of exchange</a> (entry 4).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">3.1</span> Ali has bread and wants fish. Banu has fish and wants shoes. Can they barter?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> Banu does not want bread. There is no double coincidence.</p></div></details></div>
+    <div class="q"><p><span class="qn">3.2</span> Does barter get easier or harder when an economy makes more kinds of goods?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Harder.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got3"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e4">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e4-body"><span class="entry-num">04</span><h2>Medium of exchange</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A medium of exchange is an asset that people accept in order to trade it for goods and services, not to consume it.</p>
+  <div class="entry-body" id="e4-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>medium of exchange</b> is an asset that people accept in order to <b>trade</b> it for goods and services, not to consume it.</p></div>
+
+  <p>This is the first of money&rsquo;s <b>three functions</b>. You sell what you have for money, and then buy what you want with it, from anybody. One difficult swap becomes two easy trades.</p>
+
+  <p>In a crisis people may choose something else. They have used foreign money, cigarettes, even eggs.</p>
+
+  <figure class="figbox"><span class="figt">One swap, two trades</span><svg class="m21" viewBox="0 0 720 150" role="img" aria-label="The surgeon sells operations for money and uses the money to buy a refrigerator"><defs><marker id="m23e4-0-thesurgeonsellsoperation" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">With money, one swap becomes two easy trades</text><rect class="boxu" x="16.0" y="46.0" width="164.0" height="62.0" rx="8"></rect><text class="cl" x="98.0" y="73.0" text-anchor="middle">Patient</text><text class="sm" x="98.0" y="89.0" text-anchor="middle">wants an operation</text><rect class="boxa" x="278.0" y="46.0" width="164.0" height="62.0" rx="8"></rect><text class="cl" x="360.0" y="73.0" text-anchor="middle">Surgeon</text><text class="sm" x="360.0" y="89.0" text-anchor="middle">wants a refrigerator</text><rect class="boxu" x="540.0" y="46.0" width="164.0" height="62.0" rx="8"></rect><text class="cl" x="622.0" y="73.0" text-anchor="middle">Shop owner</text><text class="sm" x="622.0" y="89.0" text-anchor="middle">wants anything at all</text><path class="arr" d="M184.0 66.0 L274.0 66.0" marker-end="url(#m23e4-0-thesurgeonsellsoperation)"></path><text class="cl" x="228.0" y="58.0" text-anchor="middle">$</text><path class="arr" d="M274.0 92.0 L184.0 92.0" marker-end="url(#m23e4-0-thesurgeonsellsoperation)"></path><text class="sm" x="228.0" y="110.0" text-anchor="middle">operation</text><path class="arr" d="M446.0 66.0 L536.0 66.0" marker-end="url(#m23e4-0-thesurgeonsellsoperation)"></path><text class="cl" x="490.0" y="58.0" text-anchor="middle">$</text><path class="arr" d="M536.0 92.0 L446.0 92.0" marker-end="url(#m23e4-0-thesurgeonsellsoperation)"></path><text class="sm" x="490.0" y="110.0" text-anchor="middle">refrigerator</text><text class="rl" x="360.0" y="138.0" text-anchor="middle">The surgeon sells to one person and buys from another</text></svg><p class="figcap">Nobody needs a double coincidence now.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Look for the act of <b>paying</b>. If something is handed over in return for a good, money is a medium of exchange.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 232.</span> In World War II prison camps cigarettes were used to pay. People who did not smoke took them too, because everybody else would accept them.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Market day, five goods.</span> Out of 100 meetings about 5 end in a barter deal. With money about <b>35</b> end in a sale.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Lunch.</span> You give the cashier $8 and get a sandwich.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the job in the definition of <a href="#e1">money</a> (entry 1) and it ends the search in <a href="#e3">barter</a> (entry 3). To do this job, money must also be <a href="#e5">a store of value</a> (entry 5); its third job is <a href="#e6">unit of account</a> (entry 6). Many things have done it: see <a href="#e7">commodity money</a> (entry 7).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">4.1</span> Which function is this: Selin pays $15 for a cinema ticket?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Medium of exchange.</b></p></div></details></div>
+    <div class="q"><p><span class="qn">4.2</span> Why did non-smokers accept cigarettes?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>They could <b>trade</b> them for other goods.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got4"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="market">
+  <h2>Simulation: market day</h2>
+  <p>One hundred pairs of strangers meet. Everybody brings one good and wants one other good. <b>Guess first:</b> how many
+  pairs can barter? How many can make a sale if there is money?</p>
+  <div class="widget">
+    <div class="widget-title">100 meetings</div>
+    <div class="simrow"><label for="mk-n">Kinds of goods in the market</label><input type="range" id="mk-n" min="2" max="12"
+      value="5"><output id="mk-no">5</output><button type="button" id="mk-go">Open the market</button></div>
+    <div class="meet" id="mk-grid" aria-hidden="true"></div>
+    <div class="keyrow"><span><i class="both"></i>can barter</span><span><i class="one"></i>a sale, but only with
+      money</span><span><i></i>no trade</span></div>
+    <div class="simsay" aria-live="polite"><p id="mk-say"></p></div>
+  </div>
+</section>
+<article class="entry" id="e5">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e5-body"><span class="entry-num">05</span><h2>Store of value</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A store of value is a way to keep purchasing power over time: to earn now and spend later.</p>
+  <div class="entry-body" id="e5-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>store of value</b> is a way to keep <b>purchasing power</b> over time: to earn now and spend later.</p></div>
+
+  <p>You work in July and buy a bicycle in October. Money must still buy things in October. If it could melt, nobody would accept it.</p>
+
+  <p>Money is not the only store of value. Houses, gold and shares are too, and they may do it better. <b>Inflation</b> damages this function: when prices rise, the same note buys less.</p>
+
+  <figure class="figbox"><span class="figt">Does your $100 keep its power?</span><svg class="m21" viewBox="0 0 720 182" role="img" aria-label="Cash keeps its value without inflation, loses some at 2 percent and most at 10 percent"><defs><marker id="m23e5-0-cashkeepsitsvaluewithout" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">What $100 in a drawer can still buy after 10 years</text><text class="rl" x="190.0" y="58.0" text-anchor="end">No inflation</text><rect class="bar3" x="202.0" y="40.0" width="420.0" height="25.0" rx="2"></rect><text class="vl" x="630.0" y="58.0" text-anchor="start">$100</text><text class="rl" x="190.0" y="92.0" text-anchor="end">Prices rise 2% a year</text><rect class="bar1" x="202.0" y="74.0" width="344.5" height="25.0" rx="2"></rect><text class="vl" x="554.5" y="92.0" text-anchor="start">$82</text><text class="rl" x="190.0" y="126.0" text-anchor="end">Prices rise 10% a year</text><rect class="bar2" x="202.0" y="108.0" width="161.9" height="25.0" rx="2"></rect><text class="vl" x="371.9" y="126.0" text-anchor="start">$39</text><text class="rl" x="190.0" y="160.0" text-anchor="end">Ice cream, after one hour</text><rect class="bar4" x="202.0" y="142.0" width="2.5" height="25.0" rx="2"></rect><text class="vl" x="210.0" y="160.0" text-anchor="start">$0</text></svg><p class="figcap">Prices that rise faster empty the drawer faster.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Look for <b>waiting</b>. Being a store of value does not make something money: a house is one, but you cannot pay with it.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 232.</span> Imagine ice-cream cones as money. They would melt before you could spend them.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">$100 kept for ten years.</span> If prices rise 2% a year, it still buys what $82 buys today. At 10% a year it buys only what <b>$39</b> buys today.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A piggy bank.</span> Mert saves coins until summer. The coins are a store of value.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Without it nobody would accept <a href="#e4">a medium of exchange</a> (entry 4). The other function is <a href="#e6">unit of account</a> (entry 6). Too much printing hurts it: that is the danger of <a href="#e9">fiat money</a> (entry 9).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">5.1</span> A babysitter puts $60 in a drawer to buy shoes next month. Which function?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Store of value.</b></p></div></details></div>
+    <div class="q"><p><span class="qn">5.2</span> Prices double. What happens to the purchasing power of a $20 note?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It is <b>cut in half</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got5"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e6">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e6-body"><span class="entry-num">06</span><h2>Unit of account</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>A unit of account is a common measure that people use to set prices and make economic calculations.</p>
+  <div class="entry-body" id="e6-body">
+  <div class="defn"><span class="lbl">Definition</span><p>A <b>unit of account</b> is a common measure that people use to <b>set prices</b> and make economic calculations.</p></div>
+
+  <p>Kilometers measure distance. Dollars measure value. Because every price is in the same unit, you can compare a bus ticket with a pizza in a second.</p>
+
+  <p>Without it, every good needs a price in terms of every other good: 2 apples for 1 pen, 3 pens for 1 book, and so on.</p>
+
+  <figure class="figbox"><span class="figt">Comparing two rents</span><svg class="m21" viewBox="0 0 720 198" role="img" aria-label="Rents in goods are hard to compare; rents in dollars are easy"><defs><marker id="m23e6-0-rentsingoodsarehardtocom" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Which flat is cheaper?</text><text class="rl" x="190.0" y="48.0" text-anchor="middle">Priced in things</text><text class="rl" x="540.0" y="48.0" text-anchor="middle">Priced in money</text><rect class="box" x="20.0" y="58.0" width="340.0" height="46.0" rx="8"></rect><text class="cl" x="190.0" y="77.0" text-anchor="middle">Mr. Smith</text><text class="sm" x="190.0" y="93.0" text-anchor="middle">2 cleanings a week + 1 lb of steak a day</text><rect class="boxu" x="420.0" y="58.0" width="240.0" height="46.0" rx="8"></rect><text class="cl" x="540.0" y="77.0" text-anchor="middle">Mr. Smith</text><text class="sm" x="540.0" y="93.0" text-anchor="middle">$600 a month</text><rect class="box" x="20.0" y="114.0" width="340.0" height="46.0" rx="8"></rect><text class="cl" x="190.0" y="133.0" text-anchor="middle">Ms. Jones</text><text class="sm" x="190.0" y="149.0" text-anchor="middle">1 cleaning a week + 4 lb of chicken a day</text><rect class="box" x="420.0" y="114.0" width="240.0" height="46.0" rx="8"></rect><text class="cl" x="540.0" y="133.0" text-anchor="middle">Ms. Jones</text><text class="sm" x="540.0" y="149.0" text-anchor="middle">$700 a month</text><text class="sm" x="190.0" y="186.0" text-anchor="middle">Hard to compare</text><text class="sm" x="540.0" y="186.0" text-anchor="middle">Easy: Smith is $100 cheaper</text></svg><p class="figcap">One unit makes the answer obvious.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Look for <b>measuring or comparing</b>. No money has to change hands. A price tag is enough.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 233.</span> Is &lsquo;two cleanings and a steak a day&rsquo; a better rent than &lsquo;one cleaning and four pounds of chicken&rsquo;? With $600 against $700, you know at once.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Ten goods.</span> Barter needs 10 &times; 9 &divide; 2 = <b>45</b> prices. With money you need <b>10</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A firm&rsquo;s accounts.</span> Trucks, wages and paper are added up in dollars.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the third function, beside <a href="#e4">medium of exchange</a> (entry 4) and <a href="#e5">store of value</a> (entry 5).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">6.1</span> A shop window shows &lsquo;Jacket $80&rsquo;. Nobody buys it. Which function is at work?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Unit of account.</b></p></div></details></div>
+    <div class="q"><p><span class="qn">6.2</span> How many prices do six goods need under barter?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>6 &times; 5 &divide; 2 = <b>15</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got6"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="pricelist">
+  <h2>Simulation: how many prices?</h2>
+  <p>You run a shop. Without money, each pair of goods needs its own price. Add goods and watch the price list.</p>
+  <div class="widget">
+    <div class="widget-title">Prices you must know</div>
+    <div class="simrow"><label for="pl-n">Goods in the shop</label><input type="range" id="pl-n" min="2" max="40" value="10">
+      <output id="pl-no">10</output></div>
+    <div class="hbar"><span>Barter</span><span class="track"><span class="c4" id="pl-b"></span></span><span class="v" id="pl-bv"></span></div>
+    <div class="hbar"><span>With money</span><span class="track"><span class="c1" id="pl-m"></span></span><span class="v" id="pl-mv"></span></div>
+    <div class="simsay" aria-live="polite"><p id="pl-say"></p></div>
+  </div>
+</section>
+<article class="entry" id="e7">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e7-body"><span class="entry-num">07</span><h2>Commodity money</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Commodity money is a good used as a medium of exchange that also has intrinsic value: it is useful for something else.</p>
+  <div class="entry-body" id="e7-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Commodity money</b> is a good used as a medium of exchange that also has <b>intrinsic value</b>: it is useful for something else.</p></div>
+
+  <p>For most of history money was gold or silver. Even if nobody took it as payment, you could still make jewelry.</p>
+
+  <p>The weakness is the cost. Gold in coins cannot be used for anything else, and somebody must dig it out.</p>
+
+  <figure class="figbox"><span class="figt">Useful twice</span><svg class="m21" viewBox="0 0 720 124" role="img" aria-label="A gold coin has intrinsic value because gold has other uses"><defs><marker id="m23e7-0-agoldcoinhasintrinsicval" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Why people accept a gold coin</text><rect class="boxa" x="16.0" y="40.0" width="200.0" height="64.0" rx="8"></rect><text class="cl" x="116.0" y="68.0" text-anchor="middle">Gold coin</text><text class="sm" x="116.0" y="84.0" text-anchor="middle">also a useful good</text><path class="arr" d="M216.0 72.0 L254.0 72.0" marker-end="url(#m23e7-0-agoldcoinhasintrinsicval)"></path><rect class="box" x="260.0" y="40.0" width="200.0" height="64.0" rx="8"></rect><text class="cl" x="360.0" y="68.0" text-anchor="middle">Other uses</text><text class="sm" x="360.0" y="84.0" text-anchor="middle">jewelry, ornaments</text><path class="arr" d="M460.0 72.0 L498.0 72.0" marker-end="url(#m23e7-0-agoldcoinhasintrinsicval)"></path><rect class="boxu" x="504.0" y="40.0" width="200.0" height="64.0" rx="8"></rect><text class="cl" x="604.0" y="68.0" text-anchor="middle">It has value</text><text class="sm" x="604.0" y="84.0" text-anchor="middle">even if it is not money</text></svg><p class="figcap">The coin has a second life as jewelry.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Intrinsic value means value in <b>other uses</b>, not just &lsquo;value&rsquo;.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 233&ndash;234.</span> Early settlers in Virginia paid with tobacco.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">$1,000 of gold coins.</span> They use up <b>$1,000</b> of gold that could have other uses.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Salt and cocoa.</span> Both have been used as money, and you can eat both.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It was an early <a href="#e4">medium of exchange</a> (entry 4). Paper that can be changed into it is <a href="#e8">commodity-backed money</a> (entry 8).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">7.1</span> Are cigarettes in a prison camp commodity money?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Yes.</b> They are used to pay, and they can be smoked.</p></div></details></div>
+    <div class="q"><p><span class="qn">7.2</span> What is the main disadvantage?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It <b>ties up</b> valuable goods.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got7"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e8">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e8-body"><span class="entry-num">08</span><h2>Commodity-backed money</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Commodity-backed money has no intrinsic value, but it comes with a promise: it can be changed into a valuable good on demand.</p>
+  <div class="entry-body" id="e8-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Commodity-backed money</b> has no intrinsic value, but it comes with a <b>promise</b>: it can be changed into a valuable good on demand.</p></div>
+
+  <p>Private banks once issued notes that could be exchanged for gold or silver. On a normal day only a few people came to exchange them, so the bank kept some gold and lent out the rest.</p>
+
+  <p>That sets most of the gold free for other uses. But the promise must be believed. If too many people come at once, the vault is empty.</p>
+
+  <figure class="figbox"><span class="figt">Gold behind the paper</span><svg class="m21" viewBox="0 0 720 142" role="img" aria-label="A bank with 1,000 dollars of notes keeps only 200 dollars of gold in its vault"><defs><marker id="m23e8-0-abankwith1000dollarsofno" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">A bank&#8217;s promise: notes can be changed into gold (illustrative)</text><text class="rl" x="172.0" y="60.0" text-anchor="end">Notes in circulation</text><rect class="bar1" x="184.0" y="40.0" width="440.0" height="30.0" rx="3"></rect><text class="vl" x="632.0" y="60.0" text-anchor="start">$1000</text><text class="rl" x="172.0" y="102.0" text-anchor="end">Gold in the vault</text><rect class="bar4" x="184.0" y="82.0" width="88.0" height="30.0" rx="3"></rect><text class="vl" x="280.0" y="102.0" text-anchor="start">$200</text><text class="sm" x="184.0" y="132.0" text-anchor="start">enough as long as no more than 1 in 5 ask on one day</text></svg><p class="figcap">The vault holds only a part.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The paper itself is worth nothing. The <b>promise</b> gives it value.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 234.</span> Before the Civil War, notes of a bank that was in trouble were worth less than other notes.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> $1,000 of notes, $200 of gold in the vault: <b>$800</b> of gold is free for other uses.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A cloakroom ticket.</span> The ticket is only paper. You value it because it brings back your coat.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It stands between <a href="#e7">commodity money</a> (entry 7) and <a href="#e9">fiat money</a> (entry 9).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">8.1</span> Why does it use fewer resources than gold coins?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The bank keeps only <b>part</b> of the gold.</p></div></details></div>
+    <div class="q"><p><span class="qn">8.2</span> What is the risk for a person who holds the notes?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>The bank may not be able to <b>keep its promise</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got8"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e9">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e9-body"><span class="entry-num">09</span><h2>Fiat money</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Fiat money has no intrinsic value and no promise of gold.</p>
+  <div class="entry-body" id="e9-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Fiat money</b> has no intrinsic value and no promise of gold. Its value comes from its <b>official status</b> as a means of payment and from the fact that people accept it.</p></div>
+
+  <p>Dollars, euros and lira are fiat money today. You accept a note because you know that the next person will accept it from you.</p>
+
+  <p>It uses almost no resources, and the amount can be fitted to what the economy needs. The dangers are fakes and, much larger, a government that prints too much. That causes <b>inflation</b>.</p>
+
+  <figure class="figbox"><span class="figt">Paper with a rule behind it</span><svg class="m21" viewBox="0 0 720 124" role="img" aria-label="A dollar bill has value because it is official and generally accepted"><defs><marker id="m23e9-0-adollarbillhasvaluebecau" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Why people accept a dollar bill</text><rect class="boxa" x="16.0" y="40.0" width="200.0" height="64.0" rx="8"></rect><text class="cl" x="116.0" y="68.0" text-anchor="middle">Dollar bill</text><text class="sm" x="116.0" y="84.0" text-anchor="middle">only paper</text><path class="arr" d="M216.0 72.0 L254.0 72.0" marker-end="url(#m23e9-0-adollarbillhasvaluebecau)"></path><rect class="box" x="260.0" y="40.0" width="200.0" height="64.0" rx="8"></rect><text class="cl" x="360.0" y="68.0" text-anchor="middle">Government</text><text class="sm" x="360.0" y="84.0" text-anchor="middle">says it is official money</text><path class="arr" d="M460.0 72.0 L498.0 72.0" marker-end="url(#m23e9-0-adollarbillhasvaluebecau)"></path><rect class="boxu" x="504.0" y="40.0" width="200.0" height="64.0" rx="8"></rect><text class="cl" x="604.0" y="68.0" text-anchor="middle">Everyone accepts it</text><text class="sm" x="604.0" y="84.0" text-anchor="middle">because everyone else does</text></svg><p class="figcap">Trust does the work that gold once did.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The U.S. dollar is <b>not</b> backed by gold. That link ended in August 1971.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 234.</span> A 1933 official said that leaving gold would be &lsquo;the end of Western civilization&rsquo;. It was not.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Two notes.</span> A $100 note and a $1 note are nearly the same paper. Only the official number differs.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A game.</span> In a board game the paper money works as long as all the players accept the rules.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is the last step after <a href="#e8">commodity-backed money</a> (entry 8). Printing too much of it destroys its work as <a href="#e5">a store of value</a> (entry 5). Notes are counted in <a href="#e11">currency in circulation</a> (entry 11).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">9.1</span> What backs the U.S. dollar?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>No commodity. Its <b>official status</b> and general acceptance.</p></div></details></div>
+    <div class="q"><p><span class="qn">9.2</span> Name one advantage over commodity-backed money.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>It ties up no gold, or the money supply can be managed.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got9"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e10">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e10-body"><span class="entry-num">10</span><h2>The money supply and liquidity</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The money supply is the total value of the financial assets in the economy that are considered money.</p>
+  <div class="entry-body" id="e10-body">
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>money supply</b> is the total value of the financial assets in the economy that are considered money. They are chosen by their <b>liquidity</b>: how easily they can be used to pay.</p></div>
+
+  <p>There is no sharp line between money and other assets. Cash pays at once. A savings account needs one click first. A house needs months. So economists draw more than one line.</p>
+
+  <p>Each line gives a <b>monetary aggregate</b>, an overall measure of the money supply. The two that count are called <b>M1</b> (narrow) and <b>M2</b> (broad).</p>
+
+  <figure class="figbox"><span class="figt">From cash to a house</span><svg class="m21" viewBox="0 0 720 212" role="img" aria-label="Assets ranked by liquidity from currency to a house"><defs><marker id="m23e10-0-assetsrankedbyliquidityf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Where does money stop? (a ranking, not a measurement)</text><text class="rl" x="172.0" y="53.0" text-anchor="end">Currency</text><rect class="bar3" x="184.0" y="38.0" width="400.0" height="20.0" rx="3"></rect><text class="rl" x="172.0" y="81.0" text-anchor="end">Checking account</text><rect class="bar3" x="184.0" y="66.0" width="334.0" height="20.0" rx="3"></rect><text class="rl" x="172.0" y="109.0" text-anchor="end">Savings account</text><rect class="bar1" x="184.0" y="94.0" width="268.0" height="20.0" rx="3"></rect><text class="rl" x="172.0" y="137.0" text-anchor="end">Certificate of deposit</text><rect class="bar1" x="184.0" y="122.0" width="202.0" height="20.0" rx="3"></rect><text class="rl" x="172.0" y="165.0" text-anchor="end">Shares</text><rect class="bar4" x="184.0" y="150.0" width="136.0" height="20.0" rx="3"></rect><text class="rl" x="172.0" y="193.0" text-anchor="end">House</text><rect class="bar4" x="184.0" y="178.0" width="70.0" height="20.0" rx="3"></rect><text class="sm" x="592.0" y="53.0" text-anchor="start">pay with it now</text><text class="sm" x="398.0" y="137.0" text-anchor="start">turn it into money first</text><path class="gl" d="M20.0 149.0 L700.0 149.0"></path><text class="sm" x="700.0" y="166.0" text-anchor="end">below this line nobody calls it money</text></svg><p class="figcap">Green pays now; blue needs one step.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The money supply is counted at one <b>moment</b>. It is not income and not GDP.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 231&ndash;232.</span> The narrow definition counts only the most liquid assets. The broad one adds assets that are &lsquo;almost&rsquo; checkable.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The example town.</span> Narrow (textbook rule): <b>$800 million</b>. Broad: <b>$1,900 million</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Who is &lsquo;family&rsquo;?</span> Parents and children, or cousins too? Both answers are useful, but say which one you mean.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It adds up the <a href="#e1">money</a> (entry 1) of everybody, not their <a href="#e2">wealth</a> (entry 2). It starts with <a href="#e11">currency and demand deposits</a> (entry 11), which make <a href="#e12">M1</a> (entry 12), and goes on to <a href="#e14">M2</a> (entry 14).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">10.1</span> What is a monetary aggregate?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>An overall measure of the <b>money supply</b>, such as M1 or M2.</p></div></details></div>
+    <div class="q"><p><span class="qn">10.2</span> Are shares in the money supply?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> You must sell them before you can pay.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got10"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e11">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e11-body"><span class="entry-num">11</span><h2>Currency in circulation and demand deposits</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Currency in circulation is cash held by the public.</p>
+  <div class="entry-body" id="e11-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> The textbook says <b>checkable bank deposits</b>. Your exam usually says <b>demand deposits</b>. For our purposes they are the same: accounts you can pay from at any time.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p><b>Currency in circulation</b> is cash held by the <b>public</b>. <b>Demand deposits</b> are bank accounts that can be spent or withdrawn at any time, on demand.</p></div>
+
+  <p>Both can be used to pay directly, so both are money. In a modern economy most payments move a deposit, not paper.</p>
+
+  <p>Cash inside a bank is not &lsquo;in circulation&rsquo;. It belongs to the bank&rsquo;s reserves. If it were counted too, the same money would be counted twice: once as your deposit and once as the bank&rsquo;s cash.</p>
+
+  <figure class="figbox"><span class="figt">What you can pay with</span><svg class="m21" viewBox="0 0 720 146" role="img" aria-label="Money you can pay with is currency held by the public plus demand deposits"><defs><marker id="m23e11-0-moneyyoucanpaywithiscurr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><rect class="boxu" x="20.0" y="40.0" width="300.0" height="70.0" rx="8"></rect><text class="cl" x="170.0" y="71.0" text-anchor="middle">Currency in circulation</text><text class="sm" x="170.0" y="87.0" text-anchor="middle">notes and coins held by the public</text><rect class="boxu" x="400.0" y="40.0" width="300.0" height="70.0" rx="8"></rect><text class="cl" x="550.0" y="71.0" text-anchor="middle">Demand deposits</text><text class="sm" x="550.0" y="87.0" text-anchor="middle">checking accounts: card, transfer, check</text><text class="cl" x="360.0" y="80.0" text-anchor="middle">+</text><text class="cl" x="20.0" y="24.0" text-anchor="start">Two things you can pay with today</text><text class="sm" x="170.0" y="132.0" text-anchor="middle">Not counted: cash inside a bank</text><text class="sm" x="550.0" y="132.0" text-anchor="middle">Not counted: a credit card (a loan)</text></svg><p class="figcap">Public cash plus spendable deposits.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> A <b>credit card</b> is not money. When you use it you take a <b>loan</b>, and you pay later with money.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 235.</span> January 2010: currency was $861.1 billion, about 51% of M1.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The example town.</span> Currency 300 + demand deposits 500 = <b>$800 million</b> you can pay with directly.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Your phone.</span> When you pay by phone, your bank deposit goes down and the shop&rsquo;s goes up.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> They are the most liquid part of <a href="#e10">the money supply</a> (entry 10) and the heart of <a href="#e12">M1</a> (entry 12). The notes are <a href="#e9">fiat money</a> (entry 9). Currency is also a part of <a href="#e16">the monetary base</a> (entry 16), and much of it is <a href="#e18">abroad</a> (entry 18).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">11.1</span> A bank has $2 million of notes in its vault. Are they currency in circulation?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> They are part of its <b>reserves</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">11.2</span> Is the $5,000 limit on your credit card money?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> It is what you may borrow.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got11"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e12">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e12-body"><span class="entry-num">12</span><h2>M1</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>M1 is the narrow measure of the money supply: the most liquid assets.</p>
+  <div class="entry-body" id="e12-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>M1</b> is the <b>narrow</b> measure of the money supply: the most liquid assets. It always contains <b>currency in circulation</b> and <b>demand (checkable) deposits</b>.</p></div>
+
+  <p>The textbook&rsquo;s rule is: M1 = currency in circulation + traveler&rsquo;s checks + checkable bank deposits. Traveler&rsquo;s checks are so rare today that they are no longer counted separately.</p>
+
+  <p>Since 2020 the official U.S. rule adds one more kind of deposit. Entry 15 tells that story.</p>
+
+  <figure class="figbox"><span class="figt">Two blocks</span><svg class="m21" viewBox="0 0 720 112" role="img" aria-label="M1 under the textbook rule is currency of 300 plus checkable deposits of 500, or 800"><defs><marker id="m23e12-0-m1underthetextbookruleis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">The example town, textbook rule ($ millions)</text><text class="cl" x="88.0" y="66.0" text-anchor="end">M1</text><rect class="bar3" x="100.0" y="42.0" width="166.7" height="36.0" rx="0"></rect><text class="sm" x="183.3" y="94.0" text-anchor="middle">Currency 300</text><rect class="bar1" x="266.7" y="42.0" width="277.8" height="36.0" rx="0"></rect><text class="sm" x="405.6" y="94.0" text-anchor="middle">Checking 500</text><text class="vl" x="552.4" y="65.0" text-anchor="start">= 800</text></svg><p class="figcap">Bank reserves are not here.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> M1 counts the <b>public&rsquo;s</b> cash. Bank reserves are never in M1.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 235.</span> In January 2010 M1 was $1,676.4 billion, about 20% of M2.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> 300 + 500 = <b>$800 million</b> (textbook rule).</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">&lsquo;Ready to spend&rsquo;.</span> Think of M1 as the money that could leave the house in the next five minutes.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It adds <a href="#e11">currency and demand deposits</a> (entry 11), so it is the first line drawn in <a href="#e10">the money supply</a> (entry 10). <a href="#e14">M2</a> (entry 14) contains all of it. <a href="#e15">The 2020 change</a> (entry 15) made it bigger, and <a href="#e17">moving money</a> (entry 17) can change it.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">12.1</span> Currency $90bn, demand deposits $210bn, bank reserves $30bn. M1?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>90 + 210 = <b>$300 billion</b>. Leave out the reserves.</p></div></details></div>
+    <div class="q"><p><span class="qn">12.2</span> Which is more liquid, M1 or M2?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>M1.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got12"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e13">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e13-body"><span class="entry-num">13</span><h2>Near-moneys: savings, time deposits and money market funds</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Near-moneys are financial assets that you cannot pay with directly, but can quickly change into cash or a demand deposit.</p>
+  <div class="entry-body" id="e13-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>Near-moneys</b> are financial assets that you cannot pay with directly, but can quickly change into cash or a demand deposit.</p></div>
+
+  <p>Three kinds matter. <b>Savings deposits</b> pay some interest. <b>Small time deposits</b>, also called certificates of deposit (<b>CDs</b>), are locked until a date, and leaving early costs a penalty. <b>Money market funds</b> collect small savings and buy safe, short-term assets.</p>
+
+  <p>They usually pay more interest than cash or a checking account. The price of that interest is a little less liquidity.</p>
+
+  <figure class="figbox"><span class="figt">One step away</span><svg class="m21" viewBox="0 0 720 186" role="img" aria-label="Near-moneys become cash or a checking deposit after one extra step"><defs><marker id="m23e13-0-nearmoneysbecomecashorac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">One extra step before you can pay</text><rect class="boxa" x="20.0" y="38.0" width="210.0" height="40.0" rx="8"></rect><text class="cl" x="125.0" y="62.0" text-anchor="middle">Savings deposit</text><path class="arr" d="M230.0 58.0 L494.0 58.0" marker-end="url(#m23e13-0-nearmoneysbecomecashorac)"></path><text class="sm" x="362.0" y="51.0" text-anchor="middle">move it to checking</text><rect class="boxu" x="500.0" y="38.0" width="200.0" height="40.0" rx="8"></rect><text class="cl" x="600.0" y="62.0" text-anchor="middle">Cash or checking</text><rect class="boxa" x="20.0" y="84.0" width="210.0" height="40.0" rx="8"></rect><text class="cl" x="125.0" y="108.0" text-anchor="middle">Small time deposit (CD)</text><path class="arr" d="M230.0 104.0 L494.0 104.0" marker-end="url(#m23e13-0-nearmoneysbecomecashorac)"></path><text class="sm" x="362.0" y="97.0" text-anchor="middle">wait, or pay a penalty</text><rect class="boxu" x="500.0" y="84.0" width="200.0" height="40.0" rx="8"></rect><text class="cl" x="600.0" y="108.0" text-anchor="middle">Cash or checking</text><rect class="boxa" x="20.0" y="130.0" width="210.0" height="40.0" rx="8"></rect><text class="cl" x="125.0" y="154.0" text-anchor="middle">Money market fund</text><path class="arr" d="M230.0 150.0 L494.0 150.0" marker-end="url(#m23e13-0-nearmoneysbecomecashorac)"></path><text class="sm" x="362.0" y="143.0" text-anchor="middle">sell your share</text><rect class="boxu" x="500.0" y="130.0" width="200.0" height="40.0" rx="8"></rect><text class="cl" x="600.0" y="154.0" text-anchor="middle">Cash or checking</text></svg><p class="figcap">The step is small, but it is there.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Shares and long-term bonds are <b>not</b> near-moneys. Their price can fall before you sell.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 235.</span> Near-moneys pay interest, while cash does not.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The example town.</span> Savings 700 + CDs 250 + funds 150 = <b>$1,100 million</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">A frozen pizza.</span> It is food, but not yet lunch. One more step is needed.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Add them to M1 and you get <a href="#e14">M2</a> (entry 14). One of them, savings, changed sides in <a href="#e15">the 2020 rule</a> (entry 15).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">13.1</span> Why is a two-year CD not in M1?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>You cannot pay with it, and taking the money out early costs a <b>penalty</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">13.2</span> Why do people hold CDs, then?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>They earn more <b>interest</b>.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got13"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e14">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e14-body"><span class="entry-num">14</span><h2>M2</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>M2 is the broad measure of the money supply: all of M1 plus the near-moneys (savings deposits, small time deposits and money market funds).</p>
+  <div class="entry-body" id="e14-body">
+  <div class="defn"><span class="lbl">Definition</span><p><b>M2</b> is the <b>broad</b> measure of the money supply: all of <b>M1</b> plus the <b>near-moneys</b> (savings deposits, small time deposits and money market funds).</p></div>
+
+  <p>M2 can never be smaller than M1, because M1 is inside it. The assets that are only in M2 are less liquid.</p>
+
+  <p>Count each asset <b>once</b>. If savings deposits are already in your M1, do not add them again.</p>
+
+  <figure class="figbox"><span class="figt">Five blocks</span><svg class="m21" viewBox="0 0 720 112" role="img" aria-label="M2 is currency, checking, savings, small time deposits and money market funds, 1,900 in all"><defs><marker id="m23e14-0-m2iscurrencycheckingsavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">The example town ($ millions)</text><text class="cl" x="88.0" y="66.0" text-anchor="end">M2</text><rect class="bar3" x="100.0" y="42.0" width="78.9" height="36.0" rx="0"></rect><text class="sm" x="139.5" y="94.0" text-anchor="middle">Currency 300</text><rect class="bar1" x="178.9" y="42.0" width="131.6" height="36.0" rx="0"></rect><text class="sm" x="244.7" y="94.0" text-anchor="middle">Checking 500</text><rect class="bar4" x="310.5" y="42.0" width="184.2" height="36.0" rx="0"></rect><text class="sm" x="402.6" y="94.0" text-anchor="middle">Savings 700</text><rect class="bar2" x="494.7" y="42.0" width="65.8" height="36.0" rx="0"></rect><text class="sm" x="527.6" y="94.0" text-anchor="middle">CDs 250</text><rect class="box" x="560.5" y="42.0" width="39.5" height="36.0" rx="0"></rect><text class="sm" x="580.3" y="94.0" text-anchor="middle">Funds 150</text><text class="vl" x="608.0" y="65.0" text-anchor="start">= 1,900</text></svg><p class="figcap">The first two are M1 under the textbook rule.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Do not add M1 and M2 together. That would count M1 twice.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 235.</span> January 2010: M1 $1,676.4 billion, M2 $8,462.9 billion.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> 300 + 500 + 700 + 250 + 150 = <b>$1,900 million</b>.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Two bags.</span> M1 is a small bag. M2 is a big bag with the small bag inside it.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It is <a href="#e12">M1</a> (entry 12) plus <a href="#e13">near-moneys</a> (entry 13), the wide line in <a href="#e10">the money supply</a> (entry 10). It was not changed by <a href="#e15">the 2020 rule</a> (entry 15), and it does not change when you <a href="#e17">move money inside it</a> (entry 17).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">14.1</span> M1 is $400bn (savings not included). Savings $500bn, CDs $80bn, money market funds $70bn. M2?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>400 + 500 + 80 + 70 = <b>$1,050 billion</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">14.2</span> Can M1 be larger than M2?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> M2 contains all of M1.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got14"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="sorter">
+  <h2>Drill: where does it count?</h2>
+  <div class="widget">
+    <div id="sorter-list"></div>
+    <p class="score" id="sorter-score">0 of 10 answered</p>
+    <button type="button" id="sorter-reset">Start again</button>
+  </div>
+</section>
+<article class="entry" id="e15">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e15-body"><span class="entry-num">15</span><h2>What changed in 2020: savings deposits move into M1</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Since May 2020 the Federal Reserve counts savings deposits in M1.</p>
+  <div class="entry-body" id="e15-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> The book is older than this change, and many websites still use the old rule.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>Since <b>May 2020</b> the Federal Reserve counts <b>savings deposits in M1</b>. M2 did not change, because savings were already in it.</p></div>
+
+  <p>Until 2020 savings accounts had a limit of six easy transfers a month. In April 2020 the limit was removed. A savings account became almost as easy to spend from as a checking account, so it moved into the liquid group. The Federal Reserve reports it under &lsquo;other liquid deposits&rsquo;.</p>
+
+  <p><b>On the exam:</b> read which assets the question lists and any rule it gives, and follow it. Currency and demand deposits are in M1 under both rules. CDs and money market funds are only in M2 under both rules.</p>
+
+  <figure class="figbox"><span class="figt">Same money, new rule</span><svg class="m21" viewBox="0 0 720 196" role="img" aria-label="Moving savings deposits into M1 raises M1 from 800 to 1,500 and leaves M2 at 1,900"><defs><marker id="m23e15-0-movingsavingsdepositsint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">The same money, two rules for M1 ($ millions)</text><text class="cl" x="88.0" y="66.0" text-anchor="end">Textbook</text><rect class="bar3" x="100.0" y="42.0" width="88.2" height="36.0" rx="0"></rect><text class="sm" x="144.1" y="94.0" text-anchor="middle">Currency 300</text><rect class="bar1" x="188.2" y="42.0" width="147.1" height="36.0" rx="0"></rect><text class="sm" x="261.8" y="94.0" text-anchor="middle">Checking 500</text><text class="vl" x="343.3" y="65.0" text-anchor="start">M1 = 800</text><text class="cl" x="88.0" y="132.0" text-anchor="end">Since 2020</text><rect class="bar3" x="100.0" y="108.0" width="88.2" height="36.0" rx="0"></rect><text class="sm" x="144.1" y="160.0" text-anchor="middle">Currency 300</text><rect class="bar1" x="188.2" y="108.0" width="147.1" height="36.0" rx="0"></rect><text class="sm" x="261.8" y="160.0" text-anchor="middle">Checking 500</text><rect class="bar4" x="335.3" y="108.0" width="205.9" height="36.0" rx="0"></rect><text class="sm" x="438.2" y="160.0" text-anchor="middle">Savings 700</text><text class="vl" x="549.2" y="131.0" text-anchor="start">M1 = 1,500</text><text class="sm" x="20.0" y="184.0" text-anchor="start">M2 is 1,900 under both rules: savings only moved inside it.</text></svg><p class="figcap">The grey block is counted earlier now.</p></figure>
+
+  <figure class="figbox"><span class="figt">The real numbers</span><svg class="m21" viewBox="0 0 720 172" role="img" aria-label="In November 2026 United States M1 was 20,244 billion dollars and M2 was 23,623 billion dollars"><defs><marker id="m23e15-1-innovember2026unitedstat" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">United States, November 2026</text><text class="cl" x="88.0" y="66.0" text-anchor="end">M1</text><rect class="bar3" x="100.0" y="42.0" width="49.3" height="36.0" rx="0"></rect><text class="sm" x="124.6" y="94.0" text-anchor="middle">Currency</text><rect class="bar1" x="149.3" y="42.0" width="151.1" height="36.0" rx="0"></rect><text class="sm" x="224.9" y="94.0" text-anchor="middle">Demand deposits</text><rect class="bar4" x="300.4" y="42.0" width="212.7" height="36.0" rx="0"></rect><text class="sm" x="406.8" y="94.0" text-anchor="middle">Other liquid deposits</text><text class="vl" x="521.1" y="65.0" text-anchor="start">$20,244 bn</text><text class="cl" x="88.0" y="132.0" text-anchor="end">M2</text><rect class="box" x="100.0" y="108.0" width="413.1" height="36.0" rx="0"></rect><text class="sm" x="306.6" y="160.0" text-anchor="middle">all of M1</text><rect class="bar2" x="513.1" y="108.0" width="69.0" height="36.0" rx="0"></rect><text class="sm" x="547.6" y="160.0" text-anchor="middle">Time dep. + funds</text><text class="vl" x="590.1" y="131.0" text-anchor="start">$23,623 bn</text></svg><p class="figcap">Federal Reserve data, seasonally adjusted. Time deposits and funds are shown without retirement accounts.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> The big jump in U.S. M1 in 2020 on a graph is mostly this new <b>rule</b>, not new money.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 234&ndash;235.</span> The old rule: savings deposits are only in M2.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The example town.</span> M1 jumps from 800 to 800 + 700 = <b>$1,500 million</b>. M2 stays 1,900.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">United States, November 2026.</span> M1 was $20,244 billion and M2 $23,623 billion. M1 is now most of M2.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It changes the content of <a href="#e12">M1</a> (entry 12) but not of <a href="#e14">M2</a> (entry 14), because savings were one of the <a href="#e13">near-moneys</a> (entry 13). It also changes one answer in <a href="#e17">moving money</a> (entry 17).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">15.1</span> The rule changed in 2020. Did people have more M2 because of it?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>No.</b> Savings only moved from one part of M2 to another.</p></div></details></div>
+    <div class="q"><p><span class="qn">15.2</span> Which of these is in M1 only under the new rule: demand deposits, savings deposits or CDs?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Savings deposits.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got15"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e16">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e16-body"><span class="entry-num">16</span><h2>The monetary base (M0)</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>The monetary base (written M0 or MB) = currency in circulation + bank reserves.</p>
+  <div class="entry-body" id="e16-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> The textbook leaves this until Module 25, but your exam lists it here.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>The <b>monetary base</b> (written <b>M0</b> or <b>MB</b>) = <b>currency in circulation + bank reserves</b>.</p></div>
+
+  <p><b>Bank reserves</b> are the cash in bank vaults and the deposits that banks keep at the central bank. You cannot spend them, so they are not in M1.</p>
+
+  <p>The base is the part of the money system that the <b>central bank</b> controls directly. In the next modules you will see how banks build a larger money supply on top of it.</p>
+
+  <figure class="figbox"><span class="figt">Two measures, one shared part</span><svg class="m21" viewBox="0 0 720 176" role="img" aria-label="The monetary base is currency 300 plus reserves 100; M1 is currency 300 plus checking 500"><defs><marker id="m23e16-0-themonetarybaseiscurrenc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">The monetary base and the money supply share only one part ($ millions)</text><text class="cl" x="88.0" y="66.0" text-anchor="end">M0</text><text class="cl" x="88.0" y="132.0" text-anchor="end">M1</text><rect class="bar4" x="100.0" y="44.0" width="55.0" height="36.0" rx="0"></rect><rect class="bar3" x="155.0" y="44.0" width="165.0" height="36.0" rx="0"></rect><text class="sm" x="127.5" y="96.0" text-anchor="middle">Reserves 100</text><text class="sm" x="237.5" y="96.0" text-anchor="middle">Currency 300</text><text class="vl" x="328.0" y="67.0" text-anchor="start">= 400</text><rect class="bar3" x="155.0" y="110.0" width="165.0" height="36.0" rx="0"></rect><rect class="bar1" x="320.0" y="110.0" width="275.0" height="36.0" rx="0"></rect><text class="sm" x="237.5" y="162.0" text-anchor="middle">Currency 300</text><text class="sm" x="457.5" y="162.0" text-anchor="middle">Checking 500</text><text class="vl" x="603.0" y="133.0" text-anchor="start">= 800</text></svg><p class="figcap">Only the green block is in both.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> M0 is not &lsquo;a smaller M1&rsquo;. It has reserves, which M1 does not. It leaves out deposits, which M1 has.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Pages 249&ndash;250.</span> Module 25 introduces the monetary base with a picture of two overlapping circles.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">The figure below.</span> 300 + 100 = <b>$400 million</b>, but M1 is 300 + 500 = 800.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">United States, November 2026.</span> The base was $5,457 billion. Bank reserves at the Federal Reserve were $2,958 billion of it.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It shares only <a href="#e11">currency in circulation</a> (entry 11) with M1. Taking out cash changes its two parts but not its total: see <a href="#e17">moving money</a> (entry 17).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">16.1</span> Currency $90bn, demand deposits $210bn, reserves $30bn. Monetary base?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>90 + 30 = <b>$120 billion</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">16.2</span> Which part is in both M0 and M1?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>Currency in circulation.</b></p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got16"> Got it</label>
+  </div>
+</div>
+</article>
+<article class="entry" id="e17">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e17-body"><span class="entry-num">17</span><h2>Moving money between the measures</h2><span class="mark exam">&#9733; Exam</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>When people change the form of their money, the parts change.</p>
+  <div class="entry-body" id="e17-body">
+  <div class="notinbook"><p><b>&#9873; Not in the textbook module &mdash; learn it from here.</b> Exam questions like to ask what a deposit or a withdrawal does to M1 and M2.</p></div>
+  <div class="defn"><span class="lbl">Definition</span><p>When people <b>change the form</b> of their money, the parts change. A total changes only if the money moves <b>across the line</b> of that measure.</p></div>
+
+  <p>Take $50 of cash from your checking account. Currency rises by 50 and demand deposits fall by 50. Both are in M1, so <b>M1 is unchanged</b>. M0 is unchanged too: currency +50, reserves &minus;50.</p>
+
+  <p>Now lock $50 of your checking money in a CD. Demand deposits leave M1 and the CD is only in M2. So <b>M1 falls by 50</b> and M2 is unchanged.</p>
+
+  <figure class="figbox"><span class="figt">Three moves, three measures</span><svg class="m21" viewBox="0 0 720 208" role="img" aria-label="Three moves between forms of money and what they do to M0, M1 and M2"><defs><marker id="m23e17-0-threemovesbetweenformsof" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Moving money is not making money ($)</text><text class="cl" x="400.0" y="48.0" text-anchor="middle">M0</text><text class="cl" x="520.0" y="48.0" text-anchor="middle">M1</text><text class="cl" x="640.0" y="48.0" text-anchor="middle">M2</text><text class="rl" x="20.0" y="78.0" text-anchor="start">Take $50 out of checking as cash</text><rect class="box" x="346.0" y="58.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="400.0" y="79.0" text-anchor="middle">0</text><rect class="box" x="466.0" y="58.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="520.0" y="79.0" text-anchor="middle">0</text><rect class="box" x="586.0" y="58.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="640.0" y="79.0" text-anchor="middle">0</text><text class="rl" x="20.0" y="118.0" text-anchor="start">Move $50 from savings to checking</text><rect class="box" x="346.0" y="98.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="400.0" y="119.0" text-anchor="middle">0</text><rect class="boxu" x="466.0" y="98.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="520.0" y="119.0" text-anchor="middle">+50 or 0</text><rect class="box" x="586.0" y="98.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="640.0" y="119.0" text-anchor="middle">0</text><text class="rl" x="20.0" y="158.0" text-anchor="start">Put $50 from checking into a CD</text><rect class="box" x="346.0" y="138.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="400.0" y="159.0" text-anchor="middle">0</text><rect class="boxd" x="466.0" y="138.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="520.0" y="159.0" text-anchor="middle">&#8722;50</text><rect class="box" x="586.0" y="138.0" width="108.0" height="32.0" rx="5"></rect><text class="vl" x="640.0" y="159.0" text-anchor="middle">0</text><text class="sm" x="20.0" y="196.0" text-anchor="start">+50 with the textbook rule; 0 with the rule since 2020, because both accounts are in M1</text></svg><p class="figcap">Zeros are the usual answer. Look for the exception.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> This is the <b>first</b> effect only. Later, banks may lend more or less, and then the money supply changes. That is Module 25.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 235.</span> CDs are in M2 but not in M1, so a transfer from checking crosses the M1 line.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">Move $50 from savings to checking.</span> Textbook rule: M1 rises by <b>$50</b>. Rule since 2020: M1 does <b>not</b> change.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Two rooms.</span> Walking from the kitchen to the bedroom does not change how many people are in the house.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> Check each side of the move: is it in <a href="#e12">M1</a> (entry 12), in <a href="#e14">M2</a> (entry 14), in <a href="#e16">the base</a> (entry 16)? For savings, first ask which rule is used in <a href="#e15">2020 and after</a> (entry 15).</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">17.1</span> Ada deposits $300 of cash in her checking account. First effect on M1?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p><b>None.</b> Currency &minus;300, demand deposits +300.</p></div></details></div>
+    <div class="q"><p><span class="qn">17.2</span> Can puts $1,000 from checking into a money market fund. M1 and M2?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>M1 <b>falls by $1,000</b>. M2 does not change.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got17"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="mover">
+  <h2>Simulation: move the money</h2>
+  <p>You are everybody in the example town. Each button moves $50 million. <b>Before you press</b>, say what happens to M0, M1
+  and M2.</p>
+  <div class="widget">
+    <div class="widget-title">The town&rsquo;s money ($ millions)</div>
+    <div class="chips chipsrow"><button type="button" class="chip" data-rule="0" aria-pressed="true">Textbook rule for M1</button><button
+      type="button" class="chip" data-rule="1" aria-pressed="false">Rule since 2020</button></div>
+    <div class="hbar"><span>M0</span><span class="track" id="mv-0"></span><span class="v" id="mv-0v"></span></div>
+    <div class="hbar"><span>M1</span><span class="track" id="mv-1"></span><span class="v" id="mv-1v"></span></div>
+    <div class="hbar"><span>M2</span><span class="track" id="mv-2"></span><span class="v" id="mv-2v"></span></div>
+    <div class="keyrow"><span><i class="c1"></i>currency</span><span><i class="c2"></i>checking</span><span><i class="c3"></i>savings</span><span><i
+      class="c4"></i>CDs and funds</span><span><i class="c5"></i>bank reserves</span></div>
+    <div class="simrow"><button type="button" data-mv="out">Checking &rarr; cash</button><button type="button"
+      data-mv="in">Cash &rarr; checking</button><button type="button" data-mv="s2c">Savings &rarr; checking</button><button
+      type="button" data-mv="cd">Checking &rarr; CD</button><button type="button" id="mv-reset">Start again</button></div>
+    <div class="simsay" aria-live="polite"><p id="mv-say"></p></div>
+  </div>
+</section>
+<article class="entry" id="e18">
+  <button type="button" class="entry-head entry-toggle" aria-expanded="true" aria-controls="e18-body"><span class="entry-num">18</span><h2>Where is all the cash?</h2><span class="mark bg">&#9675; Background</span></button>
+  <p class="entry-sum" hidden><span class="entry-sum-l">In short</span>Most U.S.</p>
+  <div class="entry-body" id="e18-body">
+  <div class="defn"><span class="lbl">Definition</span><p>Most U.S. currency is not in Americans&rsquo; wallets. It is in shops, in hidden dealings and, above all, <b>outside the country</b>.</p></div>
+
+  <p>In January 2010 there was $2,789 of currency for each person in the United States. Few people carry so much. Shops need cash in their tills. Some people use it to hide income from the tax office or to hide a crime.</p>
+
+  <p>The largest reason is foreign use. Where people do not trust their own money, the dollar becomes a store of value and even a means of payment.</p>
+
+  <figure class="figbox"><span class="figt">Home and away</span><svg class="m21" viewBox="0 0 720 118" role="img" aria-label="About 60 percent of United States currency is held outside the country"><defs><marker id="m23e18-0-about60percentofunitedst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ahd" d="M0 0 L10 5 L0 10 z"></path></marker></defs><text class="cl" x="20.0" y="24.0" text-anchor="start">Where is U.S. currency? (Federal Reserve estimate in the textbook)</text><rect class="bar1" x="20.0" y="40.0" width="408.0" height="44.0" rx="0"></rect><rect class="bar4" x="428.0" y="40.0" width="272.0" height="44.0" rx="0"></rect><text class="rl" x="224.0" y="104.0" text-anchor="middle">60% outside the United States</text><text class="rl" x="564.0" y="104.0" text-anchor="middle">40% inside</text></svg><p class="figcap">More than half has left home.</p></figure>
+
+  <div class="watch"><p><b>Watch out.</b> Dollars used abroad are still counted in the U.S. money supply.</p></div>
+
+  <div class="examples">
+    <div class="ex"><span class="ex-n">Textbook</span><p><span class="who">Page 235.</span> The Federal Reserve estimated that 60% of U.S. currency is outside the United States.</p></div>
+    <div class="ex"><span class="ex-n">Numeric</span><p><span class="who">60% of $861.1 billion.</span> 0.6 &times; 861.1 = about <b>$517 billion</b> outside the country.</p></div>
+    <div class="ex"><span class="ex-n">Illustrative</span><p><span class="who">Prices in dollars.</span> In some countries people quote rents in dollars. The dollar is their unit of account.</p></div>
+  </div>
+
+  <p class="connects"><b>How it connects.</b> It explains why <a href="#e11">currency in circulation</a> (entry 11) is so large.</p>
+
+  <div class="check">
+    <span class="lbl">Check yourself</span>
+    <div class="q"><p><span class="qn">18.1</span> Give two reasons why there is more cash than people carry.</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>For example: tills in shops, hidden dealings, use <b>abroad</b>.</p></div></details></div>
+    <div class="q"><p><span class="qn">18.2</span> Why do people in some countries hold dollars?</p>
+      <details class="reveal"><summary>Show answer</summary><div class="ans"><p>They do not <b>trust</b> their own currency to keep its value.</p></div></details></div>
+    <label class="got"><input type="checkbox" class="gotbox" id="got18"> Got it</label>
+  </div>
+</div>
+</article>
+
+<section class="section" id="mcq">
+  <h2>Practice &mdash; multiple choice</h2>
+  <p>Every option is explained after you answer.</p>
+  <div class="mcq" data-key="B">
+    <p class="stem"><span class="qn">1</span> Murat compares two phones, one for $300 and one for $420, but buys neither. Money is serving as</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>a medium of exchange.<span class="why" hidden>&#10007; Nothing was bought.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>a unit of account.<span class="why" hidden>&#10003; <b>Correct.</b> Money measures and compares the values.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>a store of value.<span class="why" hidden>&#10007; He is not saving purchasing power for later here.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>commodity money.<span class="why" hidden>&#10007; That is a type of money, not a function.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>a near-money.<span class="why" hidden>&#10007; Near-moneys are assets such as savings deposits.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="E">
+    <p class="stem"><span class="qn">2</span> Currency in circulation is $200 billion, demand deposits are $350 billion, bank reserves are $60 billion and small time deposits are $90 billion. M1 is</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>$260 billion<span class="why" hidden>&#10007; That is the monetary base: 200 + 60.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>$610 billion<span class="why" hidden>&#10007; Bank reserves are not in M1.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>$640 billion<span class="why" hidden>&#10007; Time deposits are only in M2.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>$700 billion<span class="why" hidden>&#10007; You added everything.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>$550 billion<span class="why" hidden>&#10003; <b>Correct.</b> 200 + 350.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="A">
+    <p class="stem"><span class="qn">3</span> With the same numbers as in question 2, the monetary base is</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>$260 billion<span class="why" hidden>&#10003; <b>Correct.</b> Currency 200 + reserves 60.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>$550 billion<span class="why" hidden>&#10007; That is M1.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>$60 billion<span class="why" hidden>&#10007; Add currency in circulation.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>$410 billion<span class="why" hidden>&#10007; Deposits of the public are not in the base.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>$200 billion<span class="why" hidden>&#10007; Add the bank reserves.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="D">
+    <p class="stem"><span class="qn">4</span> Lale moves $400 from her checking account into a two-year certificate of deposit. The first effect is that</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>M1 and M2 both fall by $400.<span class="why" hidden>&#10007; The CD is still in M2.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>M1 and M2 both stay the same.<span class="why" hidden>&#10007; A CD is not in M1.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>M1 stays the same and M2 rises by $400.<span class="why" hidden>&#10007; Checking was already in M2.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>M1 falls by $400 and M2 stays the same.<span class="why" hidden>&#10003; <b>Correct.</b> The money crosses the M1 line but stays inside M2.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>M1 rises by $400 and M2 falls by $400.<span class="why" hidden>&#10007; The wrong way round for M1, and M2 does not move.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="C">
+    <p class="stem"><span class="qn">5</span> A country&rsquo;s prices start to rise by 60% a year. Which function of money is damaged first and most directly?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>Medium of exchange, because notes are illegal<span class="why" hidden>&#10007; They are still legal.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>Unit of account, because prices disappear<span class="why" hidden>&#10007; Prices are still shown, though they change often.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>Store of value, because money loses purchasing power<span class="why" hidden>&#10003; <b>Correct.</b> Waiting becomes expensive.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>None, because fiat money has no value<span class="why" hidden>&#10007; It has value as long as people accept it.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>None, because the numbers on the notes are the same<span class="why" hidden>&#10007; The number is the same but it buys less.</span></span></button>
+    </div>
+  </div>
+
+  <div class="mcq" data-key="B">
+    <p class="stem"><span class="qn">6</span> Why is a house not part of M2?</p>
+    <div class="opts">
+      <button type="button" class="opt" data-l="A"><span class="ltr">A</span><span>It has no value.<span class="why" hidden>&#10007; It has great value.</span></span></button>
+      <button type="button" class="opt" data-l="B"><span class="ltr">B</span><span>It cannot be changed into money quickly and at little cost.<span class="why" hidden>&#10003; <b>Correct.</b> It is illiquid.</span></span></button>
+      <button type="button" class="opt" data-l="C"><span class="ltr">C</span><span>It is a store of value.<span class="why" hidden>&#10007; True, but savings deposits are one too and they are in M2.</span></span></button>
+      <button type="button" class="opt" data-l="D"><span class="ltr">D</span><span>It is a physical asset owned by the central bank.<span class="why" hidden>&#10007; Families own houses.</span></span></button>
+      <button type="button" class="opt" data-l="E"><span class="ltr">E</span><span>It pays no interest.<span class="why" hidden>&#10007; Cash pays none and is in M2.</span></span></button>
+    </div>
+  </div>
+
+  <p class="score" id="mcqScore">0 of 6 answered</p>
+</section>
+
+<section class="section" id="frq">
+  <h2>Practice &mdash; free response</h2>
+  <div class="frq">
+    <p><b>Question 1 (6 points).</b> A country has currency in circulation of $400 billion, demand deposits of $900 billion,
+    bank reserves of $120 billion, savings deposits of $1,500 billion, small time deposits of $300 billion and money market
+    funds of $200 billion. <i>In this country savings deposits are counted in M2 but not in M1.</i> (a) Calculate the monetary
+    base. (b) Calculate M1. (c) Calculate M2. (d) People take $50 billion of cash out of their demand deposits. What is the
+    first effect on M1? Explain. (e) The country now decides to count savings deposits in M1. Calculate the new M1, using the
+    first set of numbers.</p>
+    <details class="reveal"><summary>Show the answer and the rubric</summary><div class="ans">
+      <ol class="rubric">
+        <li>(a) 400 + 120 = $520 billion &mdash; one point</li>
+        <li>(b) 400 + 900 = $1,300 billion &mdash; one point</li>
+        <li>(c) 1,300 + 1,500 + 300 + 200 = $3,300 billion &mdash; one point</li>
+        <li>(d) M1 does not change &mdash; one point</li>
+        <li>(d) Currency rises by 50 and demand deposits fall by 50, and both are in M1 &mdash; one point</li>
+        <li>(e) 1,300 + 1,500 = $2,800 billion &mdash; one point. M2 is still 3,300</li>
+      </ol>
+    </div></details>
+  </div>
+  <div class="frq">
+    <p><b>Question 2 (4 points).</b> On an island people use sea shells to pay. One summer a storm brings thousands of new
+    shells to the beach. (a) Name the function of money at work when a shell buys a fish. (b) Name the function at work when a
+    boat is said to be &lsquo;worth 300 shells&rsquo;. (c) After the storm, which function is damaged for people who saved
+    shells? (d) Explain your answer to (c).</p>
+    <details class="reveal"><summary>Show the answer and the rubric</summary><div class="ans">
+      <ol class="rubric">
+        <li>(a) Medium of exchange &mdash; one point</li>
+        <li>(b) Unit of account &mdash; one point</li>
+        <li>(c) Store of value &mdash; one point</li>
+        <li>(d) With many more shells and the same goods, prices in shells rise, so each saved shell buys less &mdash; one
+          point</li>
+      </ol>
+    </div></details>
+  </div>
+</section>
+
+<section class="section closing" id="final">
+  <h2>The six things to get right from Module 23</h2>
+  <ol>
+    <li><b>Money is any asset accepted as a means of payment.</b> It is not the same as wealth or income.</li>
+    <li><b>Three functions:</b> paying (medium of exchange), waiting (store of value), measuring (unit of account).</li>
+    <li><b>M1</b> = currency in circulation + demand deposits. Since 2020 the official U.S. measure also counts savings
+      deposits.</li>
+    <li><b>M2</b> = M1 + near-moneys. Count savings deposits once.</li>
+    <li><b>M0, the monetary base</b> = currency in circulation + bank reserves.</li>
+    <li><b>Moving money</b> changes a measure only if the money crosses its line.</li>
+  </ol>
+  <p>For a quick review, open the <b>Summary</b> tab of this module. For more simulations, open the <b>Lab</b>.</p>
+</section>
+
+<p class="footer">
+  Student guide &middot; Module 23, <i>Krugman&rsquo;s Economics for AP</i>, pages 231&ndash;235 &middot; all figures are
+  drawn for this guide &middot; every number is computed by the script that writes the page.
+</p>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var KEY = "macro-mod23-progress";
+  var boxes = [].slice.call(document.querySelectorAll(".gotbox"));
+  var fill = document.getElementById("pfill"), num = document.getElementById("pnum");
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(s){ try { localStorage.setItem(KEY, JSON.stringify(s)); } catch(e){} }
+  function paint(){
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    fill.style.width = (done / boxes.length * 100) + "%";
+    num.textContent = done + " / " + boxes.length;
+  }
+  var state = load();
+  boxes.forEach(function(b){
+    if (state[b.id]) b.checked = true;
+    b.addEventListener("change", function(){ var s = load(); s[b.id] = b.checked; save(s); paint(); });
+  });
+  paint();
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    boxes.forEach(function(b){ b.checked = false; }); save({}); paint();
+  });
+
+  /* simulation 1: a market day */
+  function el(id){ return document.getElementById(id); }
+  function market(run){
+    var k = +el("mk-n").value, both = 0, one = 0, cells = "";
+    el("mk-no").textContent = k;
+    var eb = 100 / (k * (k - 1)), em = 100 * (2 / k - 1 / (k * (k - 1)));
+    function r(m){ return Math.floor(Math.random() * m); }
+    function other(a){ var b = r(k - 1); return b >= a ? b + 1 : b; }
+    for (var i = 0; i < 100; i++){
+      var h1 = r(k), w1 = other(h1), h2 = r(k), w2 = other(h2), c = "";
+      if (run && h2 === w1 && h1 === w2){ both++; c = "both"; }
+      else if (run && (h2 === w1 || h1 === w2)){ one++; c = "one"; }
+      cells += '<i class="' + c + '"></i>';
+    }
+    el("mk-grid").innerHTML = cells;
+    el("mk-say").innerHTML = run
+      ? "Barter: <b>" + both + "</b> deals. With money: <b>" + (both + one) + "</b>. On an average day with " + k +
+        " goods, expect about " + (eb < 10 ? Math.round(eb * 10) / 10 : Math.round(eb)) + " and " + Math.round(em) +
+        (k === 2 ? ". With two goods, barter is easy. Add more kinds." : ". Now add more kinds of goods.")
+      : "Choose the number of goods, make your guess, and open the market.";
+  }
+  el("mk-n").addEventListener("input", function(){ market(false); });
+  el("mk-go").addEventListener("click", function(){ market(true); });
+  market(false);
+
+  /* simulation 2: price lists */
+  function priceList(){
+    var k = +el("pl-n").value, b = k * (k - 1) / 2, top = Math.max(b, k);
+    el("pl-no").textContent = k; el("pl-bv").textContent = b; el("pl-mv").textContent = k;
+    el("pl-b").style.width = (b / top * 100) + "%"; el("pl-m").style.width = (k / top * 100) + "%";
+    el("pl-say").innerHTML = "Barter: " + k + " &times; " + (k - 1) + " &divide; 2 = <b>" + b + "</b> price" + (b === 1 ? "" : "s") + ". With money: <b>" +
+      k + "</b>, one for each good." + (b > k ? " One unit of account does the work of " + b + " price signs." :
+      " With so few goods, money saves nothing yet.");
+  }
+  el("pl-n").addEventListener("input", priceList); priceList();
+
+  /* simulation 3: moving money */
+  var START = {cur: 300, chk: 500, sav: 700, cd: 400, res: 100}, T = null, rule = 0;
+  var ruleChips = [].slice.call(document.querySelectorAll("[data-rule]"));
+  var MOVE = {
+    out: ["chk", "cur", "cash taken from checking"], "in": ["cur", "chk", "cash paid into checking"],
+    s2c: ["sav", "chk", "savings moved to checking"], cd: ["chk", "cd", "checking money locked in a CD"]
+  };
+  function totals(t){
+    var m1 = t.cur + t.chk + (rule ? t.sav : 0);
+    return [t.cur + t.res, m1, t.cur + t.chk + t.sav + t.cd];
+  }
+  function drawMoney(say){
+    var tot = totals(T);
+    var parts = [[["cur", "c1"], ["res", "c5"]], rule ? [["cur", "c1"], ["chk", "c2"], ["sav", "c3"]] : [["cur", "c1"], ["chk", "c2"]],
+      [["cur", "c1"], ["chk", "c2"], ["sav", "c3"], ["cd", "c4"]]];
+    parts.forEach(function(p, i){
+      el("mv-" + i).innerHTML = p.map(function(q){ return '<span class="' + q[1] + '" style="width:' + (T[q[0]] / 1900 * 100) +
+        '%"></span>'; }).join("");
+      el("mv-" + i + "v").textContent = tot[i].toLocaleString("en-US");
+    });
+    ruleChips.forEach(function(c){ c.setAttribute("aria-pressed", String(+c.getAttribute("data-rule") === rule)); });
+    el("mv-say").innerHTML = say;
+  }
+  function restart(say){ T = JSON.parse(JSON.stringify(START)); drawMoney(say || "Guess, then press a button."); }
+  function word(d){ return d === 0 ? "does not change" : (d > 0 ? "<b>rises by " + d + "</b>" : "<b>falls by " + (-d) + "</b>"); }
+  [].slice.call(document.querySelectorAll("[data-mv]")).forEach(function(b){ b.addEventListener("click", function(){
+    var m = MOVE[b.getAttribute("data-mv")];
+    if (T[m[0]] < 50){ drawMoney("There is not enough left to move. Start again."); return; }
+    if (m[0] === "chk" && m[1] === "cur" && T.res < 50){ drawMoney("The banks have no reserves left to pay out as cash. Start again."); return; }
+    var a = totals(T);
+    T[m[0]] -= 50; T[m[1]] += 50;
+    if (m[1] === "cur") T.res -= 50;
+    if (m[0] === "cur") T.res += 50;
+    var z = totals(T);
+    drawMoney("$50 million of " + m[2] + ": M0 " + word(z[0] - a[0]) + ", M1 " + word(z[1] - a[1]) + ", M2 " + word(z[2] - a[2]) +
+      "." + (m[0] === "sav" ? (rule ? " Both accounts are inside M1." : " Under this rule savings are outside M1.") : ""));
+  }); });
+  ruleChips.forEach(function(c){ c.addEventListener("click", function(){
+    rule = +c.getAttribute("data-rule");
+    drawMoney(rule ? "Savings deposits are inside M1 now. M2 is the same." : "Savings deposits are only in M2.");
+  }); });
+  el("mv-reset").addEventListener("click", function(){ restart(); });
+  restart();
+
+  var SCEN = [
+    { t: "A $20 note in Ayla&rsquo;s pocket", a: "m1", w: "Currency held by the public." },
+    { t: "The balance in a checking account", a: "m1", w: "A demand deposit: you can pay with it at once." },
+    { t: "A one-year certificate of deposit of $5,000", a: "m2", w: "A small time deposit. Early withdrawal costs a penalty." },
+    { t: "Shares in a football club", a: "no", w: "You must sell them first, at a price that may have fallen." },
+    { t: "Your share in a money market fund", a: "m2", w: "A near-money." },
+    { t: "Unused credit on a credit card", a: "no", w: "It is a loan you may take, not an asset you own." },
+    { t: "Coins in the till of a bakery", a: "m1", w: "A firm is part of the public, so this is currency in circulation." },
+    { t: "Notes inside a bank&rsquo;s vault", a: "no", w: "They are bank reserves: part of M0, but not of M1 or M2." },
+    { t: "A ten-year government bond", a: "no", w: "A financial asset, but not money." },
+    { t: "A $300 certificate of deposit that ends next month", a: "m2", w: "Still a time deposit until it ends." }
+  ];
+  var LABELS = {"m1": "In M1 (and so in M2)", "m2": "Only in M2", "no": "In neither"};
+  var list = document.getElementById("sorter-list"), scoreEl = document.getElementById("sorter-score");
+  function build(){
+    list.innerHTML = "";
+    var answered = 0, right = 0;
+    SCEN.forEach(function(s, i){
+      var row = document.createElement("div");
+      row.className = "sortrow";
+      var opts = Object.keys(LABELS).map(function(k){
+        return '<button type="button" class="opt" data-a="' + k + '"><span>' + LABELS[k] + '</span></button>';
+      }).join("");
+      row.innerHTML = '<p class="stem"><span class="qn">' + (i + 1) + '</span> ' + s.t + '</p>' +
+        '<div class="opts">' + opts + '</div><p class="why" hidden></p>';
+      var btns = [].slice.call(row.querySelectorAll(".opt")), why = row.querySelector(".why");
+      btns.forEach(function(b){ b.addEventListener("click", function(){
+        if (row.getAttribute("data-done")) return;
+        row.setAttribute("data-done", "1");
+        var ok = b.getAttribute("data-a") === s.a;
+        btns.forEach(function(x){
+          x.disabled = true;
+          if (x.getAttribute("data-a") === s.a) x.setAttribute("data-state", "right");
+          else if (x === b) x.setAttribute("data-state", "wrong");
+        });
+        why.hidden = false;
+        why.innerHTML = (ok ? "\u2713 " : "\u2717 ") + s.w;
+        answered++; if (ok) right++;
+        scoreEl.textContent = right + " correct out of " + answered + " answered";
+      }); });
+      list.appendChild(row);
+    });
+    scoreEl.textContent = "0 of " + SCEN.length + " answered";
+  }
+  build();
+  document.getElementById("sorter-reset").addEventListener("click", build);
+
+  var mcqs = [].slice.call(document.querySelectorAll(".mcq[data-key]"));
+  var mcqScore = document.getElementById("mcqScore"), mDone = 0, mRight = 0;
+  mcqs.forEach(function(m){
+    var key = m.getAttribute("data-key"), opts = [].slice.call(m.querySelectorAll(".opt"));
+    opts.forEach(function(o){ o.addEventListener("click", function(){
+      if (m.getAttribute("data-done")) return;
+      m.setAttribute("data-done", "1");
+      opts.forEach(function(x){
+        x.disabled = true;
+        x.querySelector(".why").hidden = false;
+        if (x.getAttribute("data-l") === key) x.setAttribute("data-state", "right");
+        else if (x === o) x.setAttribute("data-state", "wrong");
+      });
+      mDone++; if (o.getAttribute("data-l") === key) mRight++;
+      mcqScore.textContent = mRight + " correct out of " + mDone + " answered";
+    }); });
+  });
+})();
+</script>
+
+<script id="entry-toggle-js">
+(function(){
+  var OPENKEY = "macro-mod23-progress-open";
+  var arts = [].slice.call(document.querySelectorAll("article.entry"));
+  function load(){ try { return JSON.parse(localStorage.getItem(OPENKEY) || "{}") || {}; } catch(e){ return {}; } }
+  function save(o){ try { localStorage.setItem(OPENKEY, JSON.stringify(o)); } catch(e){} }
+  function parts(a){ return { btn: a.querySelector(".entry-toggle"), sum: a.querySelector(".entry-sum"),
+                              body: a.querySelector(".entry-body") }; }
+  function set(a, open){
+    var p = parts(a);
+    if (!p.btn || !p.body) return;
+    if (open){ p.body.removeAttribute("hidden"); p.sum.setAttribute("hidden", "hidden"); a.classList.remove("closed"); }
+    else { p.body.setAttribute("hidden", "hidden"); p.sum.removeAttribute("hidden"); a.classList.add("closed"); }
+    p.btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function count(){
+    var n = arts.filter(function(a){ return !a.classList.contains("closed"); }).length;
+    var c = document.getElementById("entryCount");
+    if (c) c.textContent = n + " of " + arts.length + " open";
+  }
+  function remember(){
+    var o = {};
+    arts.forEach(function(a){ if (a.classList.contains("closed")) o[a.id] = 1; });
+    save(o);
+  }
+  var closed = load();
+  arts.forEach(function(a){
+    if (closed[a.id]) set(a, false);
+    var p = parts(a);
+    if (p.btn) p.btn.addEventListener("click", function(){
+      set(a, a.classList.contains("closed")); remember(); count();
+    });
+  });
+  function all(open){ arts.forEach(function(a){ set(a, open); }); remember(); count(); }
+  var ea = document.getElementById("expandAll"), ca = document.getElementById("collapseAll");
+  if (ea) ea.addEventListener("click", function(){ all(true); });
+  if (ca) ca.addEventListener("click", function(){ all(false); });
+  function openTarget(hash){
+    var m = /^#(e\d+)$/.exec(hash || "");
+    if (!m) return;
+    var a = document.getElementById(m[1]);
+    if (a && a.classList.contains("closed")){ set(a, true); remember(); count(); }
+  }
+  document.addEventListener("click", function(ev){
+    var l = ev.target.closest ? ev.target.closest('a[href^="#e"]') : null;
+    if (l) openTarget(l.getAttribute("href"));
+  }, true);
+  window.addEventListener("hashchange", function(){ openTarget(location.hash); });
+  openTarget(location.hash);
+  var rb = document.getElementById("resetBtn");
+  if (rb) rb.addEventListener("click", function(){ save({}); arts.forEach(function(a){ set(a, true); }); count(); });
+  count();
+})();
+</script>
+</main>
+<script>window.COURSE_NAV={"kicker": "Topic 4.3", "title": "Module 23 · The Definition and Measurement of Money", "map": [{"label": "Course", "items": [{"href": "index.html", "label": "Home", "current": false}, {"href": "spec.html", "label": "Course specification", "current": false}]}, {"label": "Unit 1 · Basic Economic Concepts", "items": [{"href": "m01-student.html", "label": "Module 1 · Student guide", "current": false}, {"href": "m01-notes.html", "label": "Module 1 · Teaching notes", "current": false}, {"href": "m01-test.html", "label": "Module 1 · Test", "current": false}, {"href": "m02-student.html", "label": "Module 2 · Student guide", "current": false}, {"href": "m02-notes.html", "label": "Module 2 · Teaching notes", "current": false}, {"href": "m02-test.html", "label": "Module 2 · Test", "current": false}, {"href": "m03-student.html", "label": "Module 3 · Student guide", "current": false}, {"href": "m03-notes.html", "label": "Module 3 · Teaching notes", "current": false}, {"href": "m03-test.html", "label": "Module 3 · Test", "current": false}, {"href": "m04-student.html", "label": "Module 4 · Student guide", "current": false}, {"href": "m04-notes.html", "label": "Module 4 · Teaching notes", "current": false}, {"href": "m04-test.html", "label": "Module 4 · Test", "current": false}, {"href": "m05-student.html", "label": "Module 5 · Student guide", "current": false}, {"href": "m05-notes.html", "label": "Module 5 · Teaching notes", "current": false}, {"href": "m05-test.html", "label": "Module 5 · Test", "current": false}, {"href": "m06-student.html", "label": "Module 6 · Student guide", "current": false}, {"href": "m06-notes.html", "label": "Module 6 · Teaching notes", "current": false}, {"href": "m06-test.html", "label": "Module 6 · Test", "current": false}, {"href": "m07-student.html", "label": "Module 7 · Student guide", "current": false}, {"href": "m07-notes.html", "label": "Module 7 · Teaching notes", "current": false}, {"href": "m07-test.html", "label": "Module 7 · Test", "current": false}]}, {"label": "Unit 2 · Economic Indicators and the Business Cycle", "items": [{"href": "m10-student.html", "label": "Module 10 · Student guide", "current": false}, {"href": "m10-notes.html", "label": "Module 10 · Teaching notes", "current": false}, {"href": "m10-test.html", "label": "Module 10 · Test", "current": false}, {"href": "m11-student.html", "label": "Module 11 · Student guide", "current": false}, {"href": "m11-notes.html", "label": "Module 11 · Teaching notes", "current": false}, {"href": "m11-test.html", "label": "Module 11 · Test", "current": false}, {"href": "m12-student.html", "label": "Module 12 · Student guide", "current": false}, {"href": "m12-notes.html", "label": "Module 12 · Teaching notes", "current": false}, {"href": "m12-test.html", "label": "Module 12 · Test", "current": false}, {"href": "m13-student.html", "label": "Module 13 · Student guide", "current": false}, {"href": "m13-notes.html", "label": "Module 13 · Teaching notes", "current": false}, {"href": "m13-test.html", "label": "Module 13 · Test", "current": false}, {"href": "m14-student.html", "label": "Module 14 · Student guide", "current": false}, {"href": "m14-notes.html", "label": "Module 14 · Teaching notes", "current": false}, {"href": "m14-test.html", "label": "Module 14 · Test", "current": false}, {"href": "m15-student.html", "label": "Module 15 · Student guide", "current": false}, {"href": "m15-notes.html", "label": "Module 15 · Teaching notes", "current": false}, {"href": "m15-test.html", "label": "Module 15 · Test", "current": false}, {"href": "u02-gap.html", "label": "Unit 2 · Gap analysis", "current": false}]}, {"label": "Unit 3 · National Income and Price Determination", "items": [{"href": "m16-student.html", "label": "Module 16 · Student guide", "current": false}, {"href": "m16-notes.html", "label": "Module 16 · Teaching notes", "current": false}, {"href": "m16-lecture.html", "label": "Module 16 · Lecture", "current": false}, {"href": "m16-test.html", "label": "Module 16 · Test", "current": false}, {"href": "m17-student.html", "label": "Module 17 · Student guide", "current": false}, {"href": "m17-notes.html", "label": "Module 17 · Teaching notes", "current": false}, {"href": "m17-test.html", "label": "Module 17 · Test", "current": false}, {"href": "m18-student.html", "label": "Module 18 · Student guide", "current": false}, {"href": "m18-notes.html", "label": "Module 18 · Teaching notes", "current": false}, {"href": "m18-test.html", "label": "Module 18 · Test", "current": false}, {"href": "m19-student.html", "label": "Module 19 · Student guide", "current": false}, {"href": "m19-notes.html", "label": "Module 19 · Teaching notes", "current": false}, {"href": "m19-test.html", "label": "Module 19 · Test", "current": false}, {"href": "m20-student.html", "label": "Module 20 · Student guide", "current": false}, {"href": "m20-notes.html", "label": "Module 20 · Teaching notes", "current": false}, {"href": "m20-test.html", "label": "Module 20 · Test", "current": false}, {"href": "m21-student.html", "label": "Module 21 · Fiscal Policy and the Multiplier", "current": false}, {"href": "m21-summary.html", "label": "Module 21 · Summary", "current": false}, {"href": "m21-notes.html", "label": "Module 21 · Teaching notes", "current": false}, {"href": "m21-test.html", "label": "Module 21 · Test", "current": false}, {"label": "Unit 3 · Gap analysis", "planned": true}]}, {"label": "Unit 4 · Financial Sector", "items": [{"href": "m22-student.html", "label": "Module 22 · Saving, Investment, and the Financial System", "current": false}, {"href": "m22-summary.html", "label": "Module 22 · Summary", "current": false}, {"href": "m22-lab.html", "label": "Module 22 · Lab", "current": false}, {"href": "m22-notes.html", "label": "Module 22 · Teaching notes", "current": false}, {"href": "m22-test.html", "label": "Module 22 · Test", "current": false}, {"href": "m23-student.html", "label": "Module 23 · The Definition and Measurement of Money", "current": true}, {"href": "m23-summary.html", "label": "Module 23 · Summary", "current": false}, {"href": "m23-lab.html", "label": "Module 23 · Lab", "current": false}, {"href": "m23-notes.html", "label": "Module 23 · Teaching notes", "current": false}, {"href": "m23-test.html", "label": "Module 23 · Test", "current": false}, {"label": "Module 24 · The Time Value of Money", "planned": true}, {"label": "Module 25 · Banking and Money Creation", "planned": true}, {"label": "Module 26 · The Federal Reserve System", "planned": true}, {"label": "Module 27 · The Federal Reserve: Monetary Policy", "planned": true}, {"label": "Module 28 · The Money Market", "planned": true}, {"label": "Module 29 · The Market for Loanable Funds", "planned": true}, {"label": "Unit 4 · Gap analysis", "planned": true}]}, {"label": "Unit 5 · Long-Run Consequences of Stabilization Policies", "items": [{"label": "Module 30 · Deficits and the Public Debt", "planned": true}, {"label": "Module 31 · Monetary Policy and the Interest Rate", "planned": true}, {"label": "Module 32 · Money, Output and Prices in the Long Run", "planned": true}, {"label": "Module 33 · Types of Inflation, Disinflation and Deflation", "planned": true}, {"href": "m34-student.html", "label": "Module 34 · Student guide", "current": false}, {"href": "m34-notes.html", "label": "Module 34 · Teaching notes", "current": false}, {"href": "m34-test.html", "label": "Module 34 · Test", "current": false}, {"label": "Modules 35–36 · Macroeconomic Schools of Thought", "planned": true}, {"label": "Modules 37–40 · Economic Growth", "planned": true}, {"label": "Unit 5 · Gap analysis", "planned": true}]}, {"label": "Unit 6 · Open Economy: International Trade and Finance", "items": [{"label": "Module 41 · Capital Flows and the Balance of Payments", "planned": true}, {"label": "Module 42 · The Foreign Exchange Market", "planned": true}, {"label": "Module 43 · Exchange Rate Policy", "planned": true}, {"label": "Modules 44–45 · Exchange Rates and Macroeconomic Policy", "planned": true}, {"label": "Unit 6 · Gap analysis", "planned": true}]}, {"label": "Practice exams", "items": [{"href": "practice-exam-units-1-2.html", "label": "Units 1–2 · Practice exam", "current": false}, {"label": "Units 3–4 · Practice exam", "planned": true}, {"label": "Units 5–6 · Practice exam", "planned": true}, {"label": "Full course · Practice exam", "planned": true}]}, {"label": "Interactive", "items": [{"label": "AD–AS explorer", "planned": true}, {"label": "Labour market rates", "planned": true}, {"label": "Money market and money creation", "planned": true}]}], "prev": {"href": "m22-test.html", "label": "Module 22 · Test"}, "next": {"href": "m23-summary.html", "label": "Module 23 · Summary"}, "variants": [{"href": "m23-student.html", "label": "Student", "current": true}, {"href": "m23-summary.html", "label": "Summary", "current": false}, {"href": "m23-lab.html", "label": "Lab", "current": false}, {"href": "m23-notes.html", "label": "Notes", "current": false}, {"href": "m23-test.html", "label": "Test", "current": false}]};</script>
+<script src="assets/course.js"></script>
+</body>
+</html>
